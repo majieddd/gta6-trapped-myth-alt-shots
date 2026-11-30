@@ -1,0 +1,860 @@
+window.ALT_SHOTS = {
+ "updated": "2026-11-30",
+ "shots": [
+  {
+   "id": "A1",
+   "comment": 3,
+   "timecode": "00:00:52;01",
+   "title": "Knife in flight",
+   "note": "(alt shot: AI broll action moment of the knife traveling through the Air)",
+   "timeline": "Real gameplay from 0:46 to 0:55. The character runs through marsh grass at Cottonmouth Lake toward a black bear, and by 0:54 the bear is down with a KNIFE pickup prompt. The knife in the air is the only missing beat.",
+   "plan": "He throws the knife overhand. The camera tracks beside the spinning blade over the grass until it reaches the bear, which drops.",
+   "refs": [
+    {
+     "src": "img/A1_0049.jpg",
+     "cap": "0:49 the run-up"
+    },
+    {
+     "src": "img/A1_0054.jpg",
+     "cap": "0:54 bear down"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A1_seedance25_v2_1080p",
+     "model": "Seedance 2.5",
+     "take": "v2",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A1_seedance25_v2_1080p.mp4",
+     "poster": "posters/A1_seedance25_v2_1080p.jpg",
+     "seconds": 6.0,
+     "res": "1920x1080",
+     "bytes": 10763293,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "Throw in the first second, about three seconds of the knife spinning in slow motion with the bear behind it, then the bear takes the hit and goes down. The HUD stays in place. The blade shape wobbles a little between frames.",
+     "assets": [
+      {
+       "file": "assets/A1_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 0:49 with the caption removed and the encode cleaned up (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the top-left corner and fill that area with the matching blue sky and treeline. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the same camera angle and framing, the shirtless man in red shorts running away from the camera, the small black bear on the dirt path ahead, the marsh grass and bushes, the sky and clouds, and the HUD (minimap bottom-left, distance marker at top, THROW button prompt bottom-right). Do not add, move or restyle anything.",
+       "platePromptFile": "prompts/A1_plate.txt"
+      },
+      {
+       "file": "assets/A1_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 0:49."
+      }
+     ],
+     "original": {
+      "file": "clips/A1_seedance25_v2_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 4762801
+     },
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Same bright midday swamp, same game engine look with in-game physics and animation.\n0 to 1 second: the shirtless man in red shorts, still sprinting through the marsh grass, whips his right arm forward and throws a hunting knife (wooden handle, short wide steel blade) overhand at the black bear standing on the sandy path ahead.\n1 to 4 seconds: slow motion. The camera leaves his shoulder and flies right alongside the knife as it spins end over end through the air above the tall grass. Hold on the spinning knife for the whole flight, sunlight flashing on the blade, the black bear standing still side-on on the path and slowly growing larger in the background.\n4 to 6 seconds: normal speed. The knife strikes the bear in the side of the neck and stays lodged there. The bear jolts, its legs give way, it collapses onto its side on the sandy path and lies still.\nOne continuous shot, no cuts. The bear never walks toward the camera. The game HUD (minimap bottom-left, button prompt bottom-right, distance marker at top) stays fixed on screen. No added text or captions. Sound: running footsteps in grass, a sharp whoosh of the spinning blade, a dull thud, a bear grunt, wind and insects.",
+     "promptFile": "prompts/A1_v2.txt"
+    },
+    {
+     "key": "A1_seedance25_v1_480p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "",
+     "status": "rejected",
+     "file": "clips/A1_seedance25_v1_480p.mp4",
+     "poster": "posters/A1_seedance25_v1_480p.jpg",
+     "seconds": 5.0,
+     "res": "854x480",
+     "bytes": 5290856,
+     "route": "native 480p",
+     "review": "Rejected. The throw and a short knife flight are there, but the bear walks toward the camera unharmed at the end.",
+     "assets": [
+      {
+       "file": "assets/A1_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 0:49 with the caption removed and the encode cleaned up (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the top-left corner and fill that area with the matching blue sky and treeline. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the same camera angle and framing, the shirtless man in red shorts running away from the camera, the small black bear on the dirt path ahead, the marsh grass and bushes, the sky and clouds, and the HUD (minimap bottom-left, distance marker at top, THROW button prompt bottom-right). Do not add, move or restyle anything.",
+       "platePromptFile": "prompts/A1_plate.txt"
+      },
+      {
+       "file": "assets/A1_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 0:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. The shirtless man in red shorts is sprinting through marsh grass toward a black bear standing on the dirt path ahead. Without stopping he whips his right arm back and throws a hunting knife overhand at the bear. The game camera pushes forward past his right shoulder and tracks alongside the knife as it spins end over end through the air in slow motion, low over the tall grass, sunlight flashing on the blade, the bear growing larger in the background. The knife reaches the bear and strikes its shoulder, the bear staggers and drops onto the dirt path. Same bright midday lighting, same swamp location, same game engine look with in-game physics and animation. One continuous shot, no cuts, no added text or captions. Sound: running footsteps in grass, a sharp whoosh of the spinning blade, a dull thud, the bear grunting, wind and insects.",
+     "promptFile": "prompts/A1_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "comment": 6,
+   "timecode": "00:01:37;20",
+   "title": "RPG at the mermaid tank",
+   "note": "(alt shot: AI shot with him holding rpg instead and using that instead and the mermaid cage still doesn't open)",
+   "timeline": "Real gameplay. From 1:33 to 1:38 he holds a pistol aim on the tank under the placeholder \"AI FOOTAGE OF ALAN HOLDING AN RPG\". A real explosion hits the tank at 1:39 and the tank is intact at 1:41.",
+   "plan": "Over the shoulder, he shoulders an RPG launcher, aims at the tank and fires. The clip ends as the rocket reaches the glass so it cuts into the real explosion.",
+   "refs": [
+    {
+     "src": "img/A2_0099.jpg",
+     "cap": "1:39 real explosion"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A2_seedance25_v2_1080p",
+     "model": "Seedance 2.5",
+     "take": "v2",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A2_seedance25_v2_1080p.mp4",
+     "poster": "posters/A2_seedance25_v2_1080p.jpg",
+     "seconds": 7.0,
+     "res": "1920x1080",
+     "bytes": 6975240,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "He steadies the launcher, fires with a backblast, a fireball fills the frame, the smoke clears and the tank is intact. The mermaid is a dim silhouette because Higgsfield's filter refused the clearer plate and flagged the first render.",
+     "assets": [
+      {
+       "file": "assets/A2_start_v2.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 1:41 with the facecam removed, the pistol swapped for a rocket launcher and the tank made murky (Nano Banana 2.1, two passes).",
+       "platePrompt": "Edit this video game screenshot. Make the liquid inside the tall glass tank much murkier and cloudier, a thick dark green haze, so that the mermaid figure inside is only a dim, soft-edged dark silhouette deep in the tank: the outline of her long hair and her fish tail can still be made out, but no skin, face or body detail is visible at all. Keep everything else exactly the same: the camera angle and framing, the shirtless player character seen from behind with the rocket launcher on his right shoulder, the riveted metal frame of the tank, the brass plaque, the green glow, the wooden crates, the red and green lighting, the crosshair and the HUD.",
+       "platePromptFile": "prompts/A2_plate_v2.txt"
+      },
+      {
+       "file": "assets/A2_start_v1.jpg",
+       "role": "Earlier plate, not used",
+       "note": "First pass with a clearer mermaid. Higgsfield refused it as a video reference.",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: the dark warehouse floor and wall, and the rest of the player character seen from behind in over-the-shoulder view (bare back and shoulder). Replace the pistol with a shoulder-fired rocket launcher (RPG style: olive green tube with wooden heat shield and a conical warhead at the front) resting on the character's right shoulder, both hands on its grips, aimed at the glowing green glass tank. Change the small weapon icon at the top-right from a pistol to a rocket launcher. Give the mermaid statue inside the tank a seashell bikini top so her chest is fully covered. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the tall green-lit tank with its riveted metal frame and brass plaque, the wooden crates, the red and green lighting, the crosshair, and the HUD bars, compass and ammo counter.",
+       "platePromptFile": "prompts/A2_plate.txt"
+      }
+     ],
+     "original": {
+      "file": "clips/A2_seedance25_v2_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 3087023
+     },
+     "prompt": "Third-person over-the-shoulder gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. In a dark warehouse lit red and green, the shirtless man holds a rocket launcher on his right shoulder, aimed at a tall glass display tank filled with thick, murky, glowing green liquid, with only a dim dark shape floating deep inside it. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he steadies the launcher, the crosshair settles on the middle of the tank.\n2 to 3 seconds: he fires. Backblast and smoke burst from the rear of the tube and the rocket streaks to the tank on a white smoke trail.\n3 to 4.5 seconds: the rocket explodes against the glass in a huge orange fireball that fills most of the frame, with black smoke and sparks, and the camera shakes.\n4.5 to 7 seconds: the smoke thins and clears. The tank is completely intact: the glass is unbroken and unscratched, still glowing green, the liquid inside just as thick and murky as before and the dim dark shape unchanged. He lowers the launcher a little.\nOne continuous shot, no cuts. The game HUD (bars top-left, compass at top, weapon icon and ammo top-right, crosshair) stays fixed on screen. No added text or captions. Sound: a metallic click, the roar of the rocket, a heavy explosion echoing in the warehouse, debris pattering, then a low hum from the tank.",
+     "promptFile": "prompts/A2_v2.txt"
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "comment": 8,
+   "timecode": "00:02:36;22",
+   "title": "ATM bursts, cash boxes shot open",
+   "note": "(alt shot: AI shot of the ATM exploding with the cash boxes and then character shooting open the cash boxes)",
+   "timeline": "Real gameplay from 2:19 to 2:38. A tow truck rips out an ATM and drags it to a gas station, where he shoots at the metal box. The placeholder \"ai safe breaking open\" sits at 2:34.",
+   "plan": "He fires at the torn-out ATM. The casing bursts with sparks and spills metal cash cassettes on the concrete. He shoots the cassettes open and notes scatter.",
+   "refs": [
+    {
+     "src": "img/A3_0141.jpg",
+     "cap": "2:21 tow hook"
+    },
+    {
+     "src": "img/A3_0152.jpg",
+     "cap": "2:32 aiming at the box"
+    },
+    {
+     "src": "img/A3_0157.jpg",
+     "cap": "2:37 the box"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A3_seedance25_v1_1080p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A3_seedance25_v1_1080p.mp4",
+     "poster": "posters/A3_seedance25_v1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 7738818,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "Two shotgun blasts, the ATM bursts, cash boxes tumble out, he shoots them open and notes spill. The camera drifts right in the second half.",
+     "assets": [
+      {
+       "file": "assets/A3_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 2:32 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALEX\" name tag in the bottom-left corner and fill that area with the scene behind it: the dark asphalt of the gas station forecourt and the rest of the player character (a shirtless man in red shorts seen from behind, crouched slightly as he aims a pump shotgun). Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game at night. Keep everything else exactly the same: the camera angle and framing, the torn-out grey metal ATM box with its blue front panel sitting on the ground in front of him, the tow truck with red and green chevrons on the left, the lit gas pumps and traffic cones, the people in the background, the night lighting, the crosshair, and the HUD (bar at top-left, shotgun icon, ammo count and money at top-right).",
+       "platePromptFile": "prompts/A3_plate.txt"
+      },
+      {
+       "file": "assets/A3_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 2:32."
+      }
+     ],
+     "original": {
+      "file": "clips/A3_seedance25_v1_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 3670913
+     },
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Night at a gas station forecourt. The shirtless man in red shorts aims a pump shotgun at a torn-out grey metal ATM box that sits on the asphalt beside a tow truck. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he fires the shotgun at the ATM twice. Muzzle flashes light the forecourt and sparks spray off the metal.\n2 to 4 seconds: the ATM casing bursts apart in a small explosion of sparks and smoke. Its front panel flies off and four grey metal cash boxes (cash cassettes) tumble out onto the asphalt in front of him.\n4 to 8 seconds: he steps closer, pumps the shotgun and shoots the cash boxes one after another. Each box bursts open and bundles of green banknotes spill out, loose bills fluttering up into the air and settling on the ground around him.\nOne continuous shot, no cuts. The tow truck, gas pumps and night lighting stay the same. The game HUD (bar top-left, shotgun icon, ammo count and money top-right, crosshair) stays fixed on screen. No added text or captions. Sound: loud shotgun blasts, the pump action, metal clanging, a small explosion, paper fluttering, distant city traffic.",
+     "promptFile": "prompts/A3_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "comment": 9,
+   "timecode": "00:03:00;21",
+   "title": "Mutated crab island",
+   "note": "(alt shot: AI Broll of an Island with a bunch of crabs that look mutated",
+   "timeline": "Black with a \"MYTH #X\" title. There is no crab or island footage anywhere in the cut, so this shot has no real footage to match and uses other scenes only for the look of the coast and water.",
+   "plan": "B-roll of a small mangrove island in shallow turquoise water, its beach covered in oversized crabs with uneven giant claws, extra legs and glowing green blotches.",
+   "refs": [
+    {
+     "src": "img/A4_0125.jpg",
+     "cap": "2:05 coast look"
+    },
+    {
+     "src": "img/A4_0303.jpg",
+     "cap": "5:03 water look"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A4_seedance25_v1_1080p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A4_seedance25_v1_1080p.mp4",
+     "poster": "posters/A4_seedance25_v1_1080p.jpg",
+     "seconds": 6.0,
+     "res": "1920x1080",
+     "bytes": 11990625,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "Slow low glide over the island, crabs shuffling and wading, barrels leaking. No HUD on purpose, since the note asks for B-roll.",
+     "assets": [
+      {
+       "file": "assets/A4_start.jpg",
+       "role": "Start frame",
+       "note": "Generated still (Nano Banana 2.1) in the look of the real sea capture. There is no crab or island footage in the cut.",
+       "platePrompt": "Create a new image in the exact visual style of this photorealistic open-world video game screenshot: the same tropical sea, sky, lighting and game engine rendering. A cinematic B-roll establishing shot with no HUD and no player character: a low aerial view approaching a tiny sandy island with a few mangrove trees and palms, surrounded by shallow turquoise water. The white sand beach is crowded with dozens of mutated crabs, each the size of a large dog: lopsided bodies with one oversized claw, extra legs, bulging mismatched eyes and patches of glowing toxic green on their shells. Some crabs wade in the shallows and a few rusty leaking barrels lie half buried in the sand. Clean, sharp, native game capture, 16:9. No text, no captions, no HUD.",
+       "platePromptFile": "prompts/A4_plate.txt"
+      },
+      {
+       "file": "assets/A4_style.jpg",
+       "role": "Style reference",
+       "note": "Real frame from the shark test capture, used for the sea, sky and island look."
+      }
+     ],
+     "original": {
+      "file": "clips/A4_seedance25_v1_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 4422940
+     },
+     "prompt": "Cinematic B-roll from a photorealistic modern open-world video game, continuing exactly from the start frame. A slow, low aerial glide toward the tiny sandy island and gently around it. The dozens of mutated crabs are alive and busy: they scuttle sideways across the white sand, raise and snap their oversized claws, climb over one another and wade in the shallows. The toxic green patches on their shells pulse with a faint glow and green sludge leaks from the rusty barrels onto the sand. Small waves wash up the beach and the palms sway in the breeze. Same bright daylight, same game engine look. One continuous shot, no cuts, no HUD, no text or captions. Sound: gentle surf, dry clicking and scraping of many claws, wind, a faint eerie hum.",
+     "promptFile": "prompts/A4_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "comment": 12,
+   "timecode": "00:04:51;26",
+   "title": "Bigfoot encounter",
+   "note": "(alt-shot: need real footage of the bigfoot scene, but might need AI-Modified version that make it look like alan's character with the camo pants and green shirt",
+   "timeline": "Real lead-in from 4:36 to 4:50: the truck drives into the swamp at dusk and he walks through mangroves. Then black with the placeholder \"PICKUPS FOR BIGFOOT KILL\". No creature appears in the cut.",
+   "plan": "He pushes through the mangroves at dusk and finds a huge shaggy bigfoot crouched over a deer in yellow-green haze. It rises and roars and he opens fire. Two endings are offered: it runs off unharmed, or it drops dead.",
+   "flags": [
+    "In the real game the Skunk Ape flees and cannot be killed, according to published guides. Both endings are here: pick the one the video should claim."
+   ],
+   "refs": [
+    {
+     "src": "img/A5_0277.jpg",
+     "cap": "4:37 truck in the swamp"
+    },
+    {
+     "src": "img/A5_0289.jpg",
+     "cap": "4:49 in the mangroves"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A5_hekillsit_seedance25_v5_480p",
+     "model": "Seedance 2.5",
+     "take": "v5",
+     "variant": "He kills it",
+     "status": "pick",
+     "file": "clips/A5_hekillsit_seedance25_v5_480p.mp4",
+     "poster": "posters/A5_hekillsit_seedance25_v5_480p.jpg",
+     "seconds": 8.0,
+     "res": "854x480",
+     "bytes": 8204095,
+     "route": "native 480p",
+     "review": "Opens on the real lead-in frame, it rises, he fires, it drops to its knees, falls and lies still.",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2 seconds: he pushes forward through the mangroves and the camera follows behind him. As he passes the last trees a small clearing comes into view, where a low yellow-green mist hangs over the mud and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature, still facing him, staggers backward with each hit.\n6 to 8 seconds: the creature does not run away. It drops to its knees right where it stands, falls face down in the mud with a heavy splash and lies completely still, dead. He keeps the pistol trained on the body and walks up to it slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
+     "promptFile": "prompts/A5_v5_kill.txt"
+    },
+    {
+     "key": "A5_hekillsit_seedance25_v2720p_720p",
+     "model": "Seedance 2.5",
+     "take": "v2 (720p)",
+     "variant": "He kills it",
+     "status": "alt",
+     "file": "clips/A5_hekillsit_seedance25_v2720p_720p.mp4",
+     "poster": "posters/A5_hekillsit_seedance25_v2720p_720p.jpg",
+     "seconds": 8.0,
+     "res": "1280x720",
+     "bytes": 15587409,
+     "route": "native 720p",
+     "review": "Rendered natively at 720p by accident. A clean kill sequence, but the creature reads as an orangutan.",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he moves forward through the mangroves. Ahead in a small clearing a low yellow-green mist hangs over the mud, and a huge shaggy ape-like swamp creature (a bigfoot, well over two metres tall, long matted dark reddish-brown fur, broad shoulders) crouches with its back to him over a dead deer.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature staggers backward with each hit.\n6 to 8 seconds: the creature drops to its knees and falls face down in the mud with a heavy splash, and lies still. He keeps the pistol trained on it and walks up slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
+     "promptFile": "prompts/A5_v2_kill.txt"
+    },
+    {
+     "key": "A5_hekillsit_seedance25_v3_480p",
+     "model": "Seedance 2.5",
+     "take": "v3",
+     "variant": "He kills it",
+     "status": "alt",
+     "file": "clips/A5_hekillsit_seedance25_v3_480p.mp4",
+     "poster": "posters/A5_hekillsit_seedance25_v3_480p.jpg",
+     "seconds": 8.0,
+     "res": "854x480",
+     "bytes": 8182083,
+     "route": "native 480p",
+     "review": "Dark bigfoot, shot, kneels and falls. Opens tight over his shoulder instead of on the real lead-in frame.",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he moves forward through the mangroves. Ahead in a small clearing a low yellow-green mist hangs over the mud, and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature, still facing him, staggers backward with each hit.\n6 to 8 seconds: the creature drops to its knees and falls face down in the mud with a heavy splash, and lies still. He keeps the pistol trained on it and walks up slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
+     "promptFile": "prompts/A5_v3_kill.txt"
+    },
+    {
+     "key": "A5_hekillsit_seedance25_v2_480p",
+     "model": "Seedance 2.5",
+     "take": "v2",
+     "variant": "He kills it",
+     "status": "rejected",
+     "file": "clips/A5_hekillsit_seedance25_v2_480p.mp4",
+     "poster": "posters/A5_hekillsit_seedance25_v2_480p.jpg",
+     "seconds": 8.0,
+     "res": "854x480",
+     "bytes": 8817400,
+     "route": "native 480p",
+     "review": "Rejected. Orangutan look, and it keeps its back to him while he shoots.",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he moves forward through the mangroves. Ahead in a small clearing a low yellow-green mist hangs over the mud, and a huge shaggy ape-like swamp creature (a bigfoot, well over two metres tall, long matted dark reddish-brown fur, broad shoulders) crouches with its back to him over a dead deer.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature staggers backward with each hit.\n6 to 8 seconds: the creature drops to its knees and falls face down in the mud with a heavy splash, and lies still. He keeps the pistol trained on it and walks up slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
+     "promptFile": "prompts/A5_v2_kill.txt"
+    },
+    {
+     "key": "A5_itgetsaway_seedance25_v4_1080p",
+     "model": "Seedance 2.5",
+     "take": "v4",
+     "variant": "It gets away",
+     "status": "pick",
+     "file": "clips/A5_itgetsaway_seedance25_v4_1080p.mp4",
+     "poster": "posters/A5_itgetsaway_seedance25_v4_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 20772537,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "Opens on the real lead-in frame, the clearing comes into view, it rises and roars, he fires, it runs off. This take was made with the kill prompt, but the creature flees, so it serves as the true-to-game ending.",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "original": {
+      "file": "clips/A5_itgetsaway_seedance25_v4_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 8449922
+     },
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2 seconds: he pushes forward through the mangroves and the camera follows behind him. As he passes the last trees a small clearing comes into view, where a low yellow-green mist hangs over the mud and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature, still facing him, staggers backward with each hit.\n6 to 8 seconds: the creature drops to its knees and falls face down in the mud with a heavy splash, and lies still. He keeps the pistol trained on it and walks up slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
+     "promptFile": "prompts/A5_v4_kill.txt"
+    },
+    {
+     "key": "A5_itgetsaway_seedance25_v3_480p",
+     "model": "Seedance 2.5",
+     "take": "v3",
+     "variant": "It gets away",
+     "status": "alt",
+     "file": "clips/A5_itgetsaway_seedance25_v3_480p.mp4",
+     "poster": "posters/A5_itgetsaway_seedance25_v3_480p.jpg",
+     "seconds": 8.0,
+     "res": "854x480",
+     "bytes": 8229781,
+     "route": "native 480p",
+     "review": "Dark bigfoot, rises, takes the shots and bolts. The first frame does not match the real lead-in frame, so the cut into it would jump.",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he moves forward through the mangroves. Ahead in a small clearing a low yellow-green mist hangs over the mud, and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires four quick shots. Muzzle flashes light the trees. The bullets hit the creature's chest and do nothing to it.\n6 to 8 seconds: the creature turns and bolts away on two legs, crashing through the branches, and vanishes into the mist and trees. He lowers the pistol and stands there.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, branches snapping.",
+     "promptFile": "prompts/A5_v3_flee.txt"
+    },
+    {
+     "key": "A5_itgetsaway_seedance25_v1_480p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "It gets away",
+     "status": "rejected",
+     "file": "clips/A5_itgetsaway_seedance25_v1_480p.mp4",
+     "poster": "posters/A5_itgetsaway_seedance25_v1_480p.jpg",
+     "seconds": 8.0,
+     "res": "854x480",
+     "bytes": 7822688,
+     "route": "native 480p",
+     "review": "Rejected. The beats are right, but the creature reads as an orangutan.",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he moves forward through the mangroves. Ahead in a small clearing a low yellow-green mist hangs over the mud, and a huge shaggy ape-like swamp creature (a bigfoot, well over two metres tall, long matted dark reddish-brown fur, broad shoulders) crouches with its back to him over a dead deer.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires four quick shots. Muzzle flashes light the trees. The bullets hit the creature's chest and do nothing to it.\n6 to 8 seconds: the creature turns and bolts away on two legs, crashing through the branches, and vanishes into the mist and trees. He lowers the pistol and stands there.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, branches snapping.",
+     "promptFile": "prompts/A5_v1_flee.txt"
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "comment": 16,
+   "timecode": "00:06:13;07",
+   "title": "Albino alligator wrestle",
+   "note": "(Alt-Shot: AI Generated footage of Alan's character finding an Albino Alligator in GTA 6 and then trying to wrestle it like it was a cutscene.",
+   "timeline": "Real gameplay at 6:08 to 6:12 (standing in marsh grass facing a stilt hut, then wading in), then black with the placeholder \"AI SHOT FOR ALBINE ALIGATOR\". Real alligators appear earlier in the cut at 1:46 to 2:00.",
+   "plan": "Wading through the marsh he spots a pure white alligator on a mud bank. The camera switches to cutscene framing with no HUD as he throws himself onto its back and wrestles it.",
+   "refs": [
+    {
+     "src": "img/A6_0370.jpg",
+     "cap": "6:10 the marsh"
+    },
+    {
+     "src": "img/A6_0107.jpg",
+     "cap": "1:47 real alligator"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A6_seedance25_v2_480p",
+     "model": "Seedance 2.5",
+     "take": "v2",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A6_seedance25_v2_480p.mp4",
+     "poster": "posters/A6_seedance25_v2_480p.jpg",
+     "seconds": 10.0,
+     "res": "854x480",
+     "bytes": 9110311,
+     "route": "native 480p",
+     "review": "The gameplay shot finds the white alligator on the bank, then the cutscene has him on its back holding the jaws. The alligator is still oversized in the cutscene.",
+     "assets": [
+      {
+       "file": "assets/A6_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 6:12 with the facecam, caption and edge glow removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: rippling shallow marsh water and reeds. Remove the yellow caption text \"MYTH #X GRAPHICS\" in the top-left corner and fill it with the matching overcast sky. Remove the orange glow at the right edge of the frame. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind wading waist-deep through the water (short dark hair, wet olive green t-shirt, camouflage trousers), the thatched stilt hut in the distance, the tall yellow marsh grass, the birds taking off, the trees, the cloudy sky, and the HUD (health bar at top-left, compass and house icon at top, waypoint marker with distance).",
+       "platePromptFile": "prompts/A6_plate.txt"
+      },
+      {
+       "file": "assets/A6_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 6:12."
+      }
+     ],
+     "prompt": "Footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. An overcast marsh with tall yellow grass and a thatched stilt hut in the distance. Same game engine look with in-game physics and animation.\nShot 1, 0 to 4 seconds, third-person gameplay camera behind the player with only the HUD elements that are in the start frame (do not add any weapon icon, gauge or other HUD element): the man in a wet olive green t-shirt and camouflage trousers wades waist-deep through the water. He slows and stops. Just ahead, half out of the water on a muddy bank among the reeds, lies an albino alligator of realistic size, about three and a half metres long, pure white with pale pink eyes. It turns its head toward him and opens its jaws.\nShot 2, 4 to 10 seconds, in-game cutscene: the HUD disappears and the camera cuts to a low cinematic side angle at water level. The man lunges forward and throws himself onto the back of the same white alligator, which stays the same realistic size,, locking his arms around its jaws. The alligator thrashes and rolls in the shallow water, spray and mud flying, as he hangs on and wrestles it, forcing its head down.\nNo added text or captions. Sound: sloshing water, marsh birds, a deep reptile hiss, heavy splashing and grunts of effort.",
+     "promptFile": "prompts/A6_v2.txt"
+    },
+    {
+     "key": "A6_seedance25_v1_480p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "",
+     "status": "rejected",
+     "file": "clips/A6_seedance25_v1_480p.mp4",
+     "poster": "posters/A6_seedance25_v1_480p.jpg",
+     "seconds": 10.0,
+     "res": "854x480",
+     "bytes": 8728895,
+     "route": "native 480p",
+     "review": "Rejected. The alligator is far too big in the cutscene and a weapon icon that is not in the game's HUD appears.",
+     "assets": [
+      {
+       "file": "assets/A6_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 6:12 with the facecam, caption and edge glow removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: rippling shallow marsh water and reeds. Remove the yellow caption text \"MYTH #X GRAPHICS\" in the top-left corner and fill it with the matching overcast sky. Remove the orange glow at the right edge of the frame. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind wading waist-deep through the water (short dark hair, wet olive green t-shirt, camouflage trousers), the thatched stilt hut in the distance, the tall yellow marsh grass, the birds taking off, the trees, the cloudy sky, and the HUD (health bar at top-left, compass and house icon at top, waypoint marker with distance).",
+       "platePromptFile": "prompts/A6_plate.txt"
+      },
+      {
+       "file": "assets/A6_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 6:12."
+      }
+     ],
+     "prompt": "Footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. An overcast marsh with tall yellow grass and a thatched stilt hut in the distance. Same game engine look with in-game physics and animation.\nShot 1, 0 to 4 seconds, third-person gameplay camera behind the player with the HUD on screen: the man in a wet olive green t-shirt and camouflage trousers wades waist-deep through the water. He slows and stops. Just ahead, half out of the water on a muddy bank among the reeds, lies a large albino alligator, pure white with pale pink eyes. It turns its head toward him and opens its jaws.\nShot 2, 4 to 10 seconds, in-game cutscene: the HUD disappears and the camera cuts to a low cinematic side angle at water level. The man lunges forward and throws himself onto the white alligator's back, locking his arms around its jaws. The alligator thrashes and rolls in the shallow water, spray and mud flying, as he hangs on and wrestles it, forcing its head down.\nNo added text or captions. Sound: sloshing water, marsh birds, a deep reptile hiss, heavy splashing and grunts of effort.",
+     "promptFile": "prompts/A6_v1.txt"
+    },
+    {
+     "key": "A6_seedance25_v3_480p",
+     "model": "Seedance 2.5",
+     "take": "v3",
+     "variant": "",
+     "status": "rejected",
+     "file": "clips/A6_seedance25_v3_480p.mp4",
+     "poster": "posters/A6_seedance25_v3_480p.jpg",
+     "seconds": 10.0,
+     "res": "854x480",
+     "bytes": 7923560,
+     "route": "native 480p",
+     "review": "Rejected. Starts at a believable scale, then the alligator rears up over him and it reads as an attack, not a wrestle.",
+     "assets": [
+      {
+       "file": "assets/A6_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 6:12 with the facecam, caption and edge glow removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: rippling shallow marsh water and reeds. Remove the yellow caption text \"MYTH #X GRAPHICS\" in the top-left corner and fill it with the matching overcast sky. Remove the orange glow at the right edge of the frame. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind wading waist-deep through the water (short dark hair, wet olive green t-shirt, camouflage trousers), the thatched stilt hut in the distance, the tall yellow marsh grass, the birds taking off, the trees, the cloudy sky, and the HUD (health bar at top-left, compass and house icon at top, waypoint marker with distance).",
+       "platePromptFile": "prompts/A6_plate.txt"
+      },
+      {
+       "file": "assets/A6_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 6:12."
+      }
+     ],
+     "prompt": "Footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. An overcast marsh with tall yellow grass and a thatched stilt hut in the distance. Same game engine look with in-game physics and animation.\nShot 1, 0 to 4 seconds, third-person gameplay camera behind the player with only the HUD elements that are in the start frame (do not add any weapon icon, gauge or other HUD element): the man in a wet olive green t-shirt and camouflage trousers wades waist-deep through the water. He slows and stops. Just ahead, half out of the water on a muddy bank among the reeds, lies an albino alligator of realistic size, about three and a half metres long, pure white with pale pink eyes. It turns its head toward him and opens its jaws.\nShot 2, 4 to 10 seconds, in-game cutscene: the HUD disappears and the camera cuts to a medium-wide cinematic side view from about six metres away, low over the water, that shows the whole man and the whole alligator from snout to tail at their true scale: the alligator's head is about as long as the man's arm. The camera never moves in for a close-up. The man lunges forward and throws himself onto the back of the same white alligator, which stays the same realistic size,, locking his arms around its jaws. The alligator thrashes and rolls in the shallow water, spray and mud flying, as he hangs on and wrestles it, forcing its head down.\nNo added text or captions. Sound: sloshing water, marsh birds, a deep reptile hiss, heavy splashing and grunts of effort.",
+     "promptFile": "prompts/A6_v3.txt"
+    }
+   ]
+  },
+  {
+   "id": "A7",
+   "comment": 17,
+   "timecode": "00:06:30;18",
+   "title": "Bench press goes wrong",
+   "note": "(alt-shot: AI Shot of character doing the bench press but then immediately drops it on themselves and ends up Dying from failing. Should like like GTA 6 and can use the footage We already got, but is just edited so that on the first rep basically doesn't do it right and dies from the bar falling on the character",
+   "timeline": "Black with facecam from 6:18 to 6:31. The bench press is not in the cut. The real capture is on the capture channel as \"Bench. Press take two.\"",
+   "plan": "On the first rep his arms shake and buckle, the bar drops onto his chest and he goes limp. The screen tints red and the death text comes up.",
+   "flags": [
+    "The real capture shows all ten reps completing and a strength gain. This insert shows a different outcome from the real test."
+   ],
+   "refs": [
+    {
+     "src": "img/A7_bench.jpg",
+     "cap": "Real capture, first rep"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A7_seedance25_v1_480p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A7_seedance25_v1_480p.mp4",
+     "poster": "posters/A7_seedance25_v1_480p.jpg",
+     "seconds": 8.0,
+     "res": "854x480",
+     "bytes": 2716698,
+     "route": "native 480p",
+     "review": "He lowers the bar, his arms shake and give way halfway up, the bar lands on his chest, he goes limp and the picture tints red. REPS stays at 0/10. The body snaps into the limp pose in a single frame, like a ragdoll.",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
+     "promptFile": "prompts/A7_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "A8",
+   "comment": 19,
+   "timecode": "00:07:03;12",
+   "title": "Off the boat, blood in the water, sharks",
+   "note": "(alt-shot: need shot of Alan getting shot at before jumping off of a boat and jumping into the water. When in the water should have visible blood-water cloud that is floating around with Sharks near. The sharks always goes near him but never actually attack him",
+   "timeline": "Black with a \"MYTH #X ON TIMER\" title at 7:00, then full-screen facecam. Related real footage exists elsewhere: a shark shape underwater at 0:20, an underwater swim and jet ski at 5:00, and the shark tests on the capture channel.",
+   "plan": "Two clips. First: in a small boat, rounds splash around him, he is hit and dives overboard. Second: underwater, a red cloud spreads and drifts while sharks circle within arm's reach and never bite.",
+   "refs": [
+    {
+     "src": "img/A8_0020.jpg",
+     "cap": "0:20 shark shape"
+    },
+    {
+     "src": "img/A8_0300.jpg",
+     "cap": "5:00 underwater"
+    },
+    {
+     "src": "img/A8_0305.jpg",
+     "cap": "5:05 open water"
+    },
+    {
+     "src": "img/A8_sharktest.jpg",
+     "cap": "Real shark test"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A8_bloodinthewater_seedance25_v1_480p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "Blood in the water",
+     "status": "pick",
+     "file": "clips/A8_bloodinthewater_seedance25_v1_480p.mp4",
+     "poster": "posters/A8_bloodinthewater_seedance25_v1_480p.jpg",
+     "seconds": 8.0,
+     "res": "854x480",
+     "bytes": 3196530,
+     "route": "native 480p",
+     "review": "Starts from a real frame of the shark test capture. A red cloud spreads around him and three sharks circle through it within arm's reach without biting. The HUD stays in place.",
+     "assets": [
+      {
+       "file": "assets/A8b_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the shark test capture, used as it is."
+      }
+     ],
+     "prompt": "Third-person underwater gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A man in an olive green t-shirt and camouflage trousers swims in open blue sea below the surface, with sharks in the distance. Same game engine look with in-game physics and animation.\n0 to 2 seconds: a dark red cloud of blood spreads from his left shoulder into the water around him and hangs there, drifting and curling slowly like smoke.\n2 to 8 seconds: three large sharks glide in from the blue and circle him closely, passing within arm's reach and through the edges of the red cloud. Each time one noses toward him it turns away at the last moment. They never bite him and never touch him. He treads water in the middle of the cloud, turning to watch them.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left, DIVE and SURFACE button prompts bottom-right) stays fixed on screen. No added text or captions. Sound: muffled underwater ambience, bubbles, a low heartbeat-like thump, water rushing as the sharks pass.",
+     "promptFile": "prompts/A8b_v1.txt"
+    },
+    {
+     "key": "A8_offtheboat_seedance25_v2_480p",
+     "model": "Seedance 2.5",
+     "take": "v2",
+     "variant": "Off the boat",
+     "status": "pick",
+     "file": "clips/A8_offtheboat_seedance25_v2_480p.mp4",
+     "poster": "posters/A8_offtheboat_seedance25_v2_480p.jpg",
+     "seconds": 6.0,
+     "res": "854x480",
+     "bytes": 4157685,
+     "route": "native 480p",
+     "review": "Stays on the wide gameplay camera: rounds splash around the boat, he is hit, he dives off the stern and the boat is left empty. The dive leaves the bottom of the frame.",
+     "assets": [
+      {
+       "file": "assets/A8a_start.jpg",
+       "role": "Start frame",
+       "note": "Generated still (Nano Banana 2.1) built from the real sea capture and the real character.",
+       "platePrompt": "Create a new screenshot from the same photorealistic open-world video game as the first image, at the same tropical sea location with the same water, sky, lighting, distant low island and the same HUD (bar top-left, compass at top, minimap bottom-left). Third-person gameplay camera a few metres behind and slightly above the player character, who is the same man as in the second image (short light brown hair, olive green t-shirt, camouflage trousers, seen from behind). He stands at the open stern of a small white fishing boat that drifts on the open water, knees slightly bent, looking back over his shoulder. About sixty metres behind the boat, a dark speedboat with two armed men is chasing him. Small white splashes from bullets hitting the water rise around his boat. Clean, sharp, native game capture, 16:9. No captions or text other than the game HUD.",
+       "platePromptFile": "prompts/A8_boat_plate.txt"
+      },
+      {
+       "file": "assets/A8_style.jpg",
+       "role": "Location reference",
+       "note": "Real frame from the shark test capture, used for the sea, the island and the HUD."
+      },
+      {
+       "file": "assets/A8_character.jpg",
+       "role": "Character reference",
+       "note": "The cleaned house frame, used for the character's look."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Open tropical sea in bright daylight. The man in an olive green t-shirt and camouflage trousers stands in a small white boat while a dark speedboat with two gunmen closes in behind him, firing. The video opens on the exact start frame and keeps that same wide third-person framing: the camera stays a few metres behind and above him, never moves in close, never shows his face and never cuts. Same game engine look with in-game physics and animation.\n0 to 2 seconds: bullets splash into the water all around the boat and punch splinters out of its hull. He ducks and looks back.\n2 to 3 seconds: a bullet clips his left shoulder with a small red puff. He flinches and grabs the shoulder.\n3 to 5 seconds: he takes two quick steps and dives head first over the side of the boat into the sea with a big splash.\n5 to 6 seconds: the camera, still wide, holds on the foaming splash and spreading ripples beside the empty boat. He is under the water.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left) stays fixed on screen. No added text or captions. Sound: automatic gunfire across water, bullets zipping and splashing, a grunt of pain, a heavy splash, the speedboat engine.",
+     "promptFile": "prompts/A8a_v2.txt"
+    },
+    {
+     "key": "A8_offtheboat_seedance25_v1_480p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "Off the boat",
+     "status": "alt",
+     "file": "clips/A8_offtheboat_seedance25_v1_480p.mp4",
+     "poster": "posters/A8_offtheboat_seedance25_v1_480p.jpg",
+     "seconds": 6.0,
+     "res": "854x480",
+     "bytes": 5249199,
+     "route": "native 480p",
+     "review": "Hit in the shoulder, then a clear dive over the side. The camera starts tight behind his head and shows a face that is not the game character's.",
+     "assets": [
+      {
+       "file": "assets/A8a_start.jpg",
+       "role": "Start frame",
+       "note": "Generated still (Nano Banana 2.1) built from the real sea capture and the real character.",
+       "platePrompt": "Create a new screenshot from the same photorealistic open-world video game as the first image, at the same tropical sea location with the same water, sky, lighting, distant low island and the same HUD (bar top-left, compass at top, minimap bottom-left). Third-person gameplay camera a few metres behind and slightly above the player character, who is the same man as in the second image (short light brown hair, olive green t-shirt, camouflage trousers, seen from behind). He stands at the open stern of a small white fishing boat that drifts on the open water, knees slightly bent, looking back over his shoulder. About sixty metres behind the boat, a dark speedboat with two armed men is chasing him. Small white splashes from bullets hitting the water rise around his boat. Clean, sharp, native game capture, 16:9. No captions or text other than the game HUD.",
+       "platePromptFile": "prompts/A8_boat_plate.txt"
+      },
+      {
+       "file": "assets/A8_style.jpg",
+       "role": "Location reference",
+       "note": "Real frame from the shark test capture, used for the sea, the island and the HUD."
+      },
+      {
+       "file": "assets/A8_character.jpg",
+       "role": "Character reference",
+       "note": "The cleaned house frame, used for the character's look."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Open tropical sea in bright daylight. The man in an olive green t-shirt and camouflage trousers stands in a small white boat while a dark speedboat with two gunmen closes in behind him, firing. Same game engine look with in-game physics and animation.\n0 to 2 seconds: bullets splash into the water all around the boat and punch splinters out of its hull. He ducks and looks back.\n2 to 3 seconds: a bullet clips his left shoulder with a small red puff. He flinches and grabs the shoulder.\n3 to 5 seconds: he takes two quick steps and dives head first over the side of the boat into the sea with a big splash.\n5 to 6 seconds: the camera holds on the foaming splash and spreading ripples beside the empty boat. He is under the water.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left) stays fixed on screen. No added text or captions. Sound: automatic gunfire across water, bullets zipping and splashing, a grunt of pain, a heavy splash, the speedboat engine.",
+     "promptFile": "prompts/A8a_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "A9",
+   "comment": 25,
+   "timecode": "00:09:02;12",
+   "title": "The twins answer the door",
+   "note": "(Alt-shot: We need an AI Generated shot in GTA 6 of Alan's character in the Camo pants and the green shirt going up to a version of their house in GTA 6. Then when he goes up to the door in-game, the moment where it looks like he meets himself and his brother and does the bit he is reacting to which is the twins opening the door, asking if you're subsscribed and then saying \"Oh You fucked uuuup!\" and then slamming the door on them.",
+   "timeline": "Black with facecam from 9:00 to 9:30. A real house approach sits just before it: at 8:37 to 8:40 he walks along the porch of a light-blue clapboard house and stops at its white front door.",
+   "plan": "He knocks. The door opens on two identical curly-haired young men, one in a red tropical shirt and one in blue. They ask if he is subscribed, tell him he messed up, and slam the door.",
+   "flags": [
+    "The house is the one already in the cut, not a model of the real house."
+   ],
+   "refs": [
+    {
+     "src": "img/A9_0516.jpg",
+     "cap": "8:36 the house"
+    },
+    {
+     "src": "img/A9_0520.jpg",
+     "cap": "8:40 at the door"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A9_seedance25_v2_480p",
+     "model": "Seedance 2.5",
+     "take": "v2",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A9_seedance25_v2_480p.mp4",
+     "poster": "posters/A9_seedance25_v2_480p.jpg",
+     "seconds": 12.0,
+     "res": "854x480",
+     "bytes": 4445714,
+     "route": "native 480p",
+     "review": "He knocks, the door opens on the twins in red and blue shirts, a close two-shot for the lines, both point at him, the door slams and he is left facing it. The spoken lines have not been listened to.",
+     "assets": [
+      {
+       "file": "assets/A9_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 8:40 with the caption removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the bottom-left corner and fill that area with the scene behind it: the light blue clapboard wall, the grey porch decking and the pale semi-transparent minimap panel of the game HUD. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind standing at the closed white front door (short hair, olive green t-shirt, camouflage trousers), the light blue wooden house, the red parrot wall decoration, the hanging flower basket, the mailbox, the porch post and white railing, the sunny yard and fence, and the compass at the top.",
+       "platePromptFile": "prompts/A9_plate.txt"
+      },
+      {
+       "file": "assets/A9_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 8:40."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A sunny afternoon on the porch of a light blue wooden house. The man in an olive green t-shirt and camouflage trousers stands at the closed white front door. The video opens on the exact start frame and keeps that same wide third-person framing for the whole shot: the camera stays a few metres behind and to the right of the man, it does not move closer and it never cuts. Same game engine look with in-game animation.\n0 to 2 seconds: he steps up to the door and knocks three times.\n2 to 4 seconds: the door swings open inward. Two identical twin brothers stand side by side in the doorway, video game characters in the same art style: slim young men about twenty years old, clean-shaven, light tan skin, with thick loose curly dark brown hair of medium length falling over their foreheads (not afros), one in a red tropical print shirt, the other in a blue tropical print shirt.\n4 to 7 seconds: the twin in red leans forward and asks, \"Are you subscribed?\" The man at the door shakes his head.\n7 to 10 seconds: both twins point at him and shout together, \"Oh, you fucked uuup!\"\n10 to 12 seconds: they step back and slam the door shut in his face. He stays standing there, facing the closed door.\nOne continuous shot, no cuts. The game HUD (compass at top, minimap bottom-left) stays fixed on screen. No added text, captions or subtitles. Sound: knocking on wood, the door opening, the two voices, a loud door slam, birds and a light breeze.",
+     "promptFile": "prompts/A9_v2.txt"
+    },
+    {
+     "key": "A9_seedance25_v1_480p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "",
+     "status": "rejected",
+     "file": "clips/A9_seedance25_v1_480p.mp4",
+     "poster": "posters/A9_seedance25_v1_480p.jpg",
+     "seconds": 12.0,
+     "res": "854x480",
+     "bytes": 4797529,
+     "route": "native 480p",
+     "review": "Rejected. The bit plays out, but the twins have afros and look older, and the camera sits tight behind his head.",
+     "assets": [
+      {
+       "file": "assets/A9_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 8:40 with the caption removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the bottom-left corner and fill that area with the scene behind it: the light blue clapboard wall, the grey porch decking and the pale semi-transparent minimap panel of the game HUD. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind standing at the closed white front door (short hair, olive green t-shirt, camouflage trousers), the light blue wooden house, the red parrot wall decoration, the hanging flower basket, the mailbox, the porch post and white railing, the sunny yard and fence, and the compass at the top.",
+       "platePromptFile": "prompts/A9_plate.txt"
+      },
+      {
+       "file": "assets/A9_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 8:40."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A sunny afternoon on the porch of a light blue wooden house. The man in an olive green t-shirt and camouflage trousers stands at the closed white front door. The camera stays behind him the whole time. Same game engine look with in-game animation.\n0 to 2 seconds: he steps up to the door and knocks three times.\n2 to 4 seconds: the door swings open inward. Two identical twin brothers stand side by side in the doorway, video game characters in the same art style: young men with thick curly dark hair, one in a red tropical print shirt, the other in a blue tropical print shirt.\n4 to 7 seconds: the twin in red leans forward and asks, \"Are you subscribed?\" The man at the door shakes his head.\n7 to 10 seconds: both twins point at him and shout together, \"Oh, you fucked uuup!\"\n10 to 12 seconds: they step back and slam the door shut in his face. He stays standing there, facing the closed door.\nOne continuous shot, no cuts. The game HUD (compass at top, minimap bottom-left) stays fixed on screen. No added text, captions or subtitles. Sound: knocking on wood, the door opening, the two voices, a loud door slam, birds and a light breeze.",
+     "promptFile": "prompts/A9_v1.txt"
+    }
+   ]
+  }
+ ]
+};
