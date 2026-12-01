@@ -150,7 +150,7 @@ window.ALT_SHOTS = {
      "res": "1920x1080",
      "bytes": 6355664,
      "route": "native 1080p",
-     "review": "Native 1080p. He steadies the launcher, fires with a backblast, the fireball fills the frame, the smoke clears and the tank is intact with the silhouette unchanged. The HUD stays in place. A rocket is still sitting in the launcher after the shot. Same text as the Seedance take without the word \"shirtless\", which MAGI-2's filter refused.",
+     "review": "Native 1080p. He steadies the launcher, fires with a backblast, the fireball fills the frame, the smoke clears and the tank is intact with the silhouette unchanged. The HUD stays in place. For about half a second in the flash the room is drawn differently, with pale walls and door-like panels beside the tank, and a rocket is still sitting in the launcher after the shot. Same text as the Seedance take without the word \"shirtless\", which MAGI-2's filter refused.",
      "cost": "17.5 credits",
      "fps": "25",
      "assets": [
