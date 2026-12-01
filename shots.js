@@ -21,11 +21,43 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
+     "key": "A1_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A1_magi2_1_1080p.mp4",
+     "poster": "posters/A1_magi2_1_1080p.jpg",
+     "seconds": 6.2,
+     "res": "1920x1080",
+     "bytes": 9086365,
+     "route": "native 1080p",
+     "review": "Native 1080p. He throws in the first second, the camera flies beside the spinning knife for about two and a half seconds with the bear ahead, the knife lodges in its neck and the bear goes down on the path. The minimap and THROW prompt stay in place. The last two seconds sit much closer to the bear than a gameplay camera would. MAGI-2's filter refused the original prompt, so this is the same text without the word \"shirtless\".",
+     "cost": "15 credits",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A1_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 0:49 with the caption removed and the encode cleaned up (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the top-left corner and fill that area with the matching blue sky and treeline. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the same camera angle and framing, the shirtless man in red shorts running away from the camera, the small black bear on the dirt path ahead, the marsh grass and bushes, the sky and clouds, and the HUD (minimap bottom-left, distance marker at top, THROW button prompt bottom-right). Do not add, move or restyle anything.",
+       "platePromptFile": "prompts/A1_plate.txt"
+      },
+      {
+       "file": "assets/A1_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 0:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Same bright midday swamp, same game engine look with in-game physics and animation.\n0 to 1 second: the man in red shorts, still sprinting through the marsh grass, whips his right arm forward and throws a hunting knife (wooden handle, short wide steel blade) overhand at the black bear standing on the sandy path ahead.\n1 to 4 seconds: slow motion. The camera leaves his shoulder and flies right alongside the knife as it spins end over end through the air above the tall grass. Hold on the spinning knife for the whole flight, sunlight flashing on the blade, the black bear standing still side-on on the path and slowly growing larger in the background.\n4 to 6 seconds: normal speed. The knife strikes the bear in the side of the neck and stays lodged there. The bear jolts, its legs give way, it collapses onto its side on the sandy path and lies still.\nOne continuous shot, no cuts. The bear never walks toward the camera. The game HUD (minimap bottom-left, button prompt bottom-right, distance marker at top) stays fixed on screen. No added text or captions. Sound: running footsteps in grass, a sharp whoosh of the spinning blade, a dull thud, a bear grunt, wind and insects.",
+     "promptFile": "prompts/A1_v3.txt"
+    },
+    {
      "key": "A1_seedance25_v2_1080p",
      "model": "Seedance 2.5",
      "take": "v2",
      "variant": "",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/A1_seedance25_v2_1080p.mp4",
      "poster": "posters/A1_seedance25_v2_1080p.jpg",
      "seconds": 6.0,
@@ -107,11 +139,38 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
+     "key": "A2_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A2_magi2_1_1080p.mp4",
+     "poster": "posters/A2_magi2_1_1080p.jpg",
+     "seconds": 7.1,
+     "res": "1920x1080",
+     "bytes": 6355664,
+     "route": "native 1080p",
+     "review": "Native 1080p. He steadies the launcher, fires with a backblast, the fireball fills the frame, the smoke clears and the tank is intact with the silhouette unchanged. The HUD stays in place. A rocket is still sitting in the launcher after the shot. Same text as the Seedance take without the word \"shirtless\", which MAGI-2's filter refused.",
+     "cost": "17.5 credits",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A2_start_v2.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 1:41 with the facecam removed, the pistol swapped for a rocket launcher and the tank made murky (Nano Banana 2.1, two passes).",
+       "platePrompt": "Edit this video game screenshot. Make the liquid inside the tall glass tank much murkier and cloudier, a thick dark green haze, so that the mermaid figure inside is only a dim, soft-edged dark silhouette deep in the tank: the outline of her long hair and her fish tail can still be made out, but no skin, face or body detail is visible at all. Keep everything else exactly the same: the camera angle and framing, the shirtless player character seen from behind with the rocket launcher on his right shoulder, the riveted metal frame of the tank, the brass plaque, the green glow, the wooden crates, the red and green lighting, the crosshair and the HUD.",
+       "platePromptFile": "prompts/A2_plate_v2.txt"
+      }
+     ],
+     "prompt": "Third-person over-the-shoulder gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. In a dark warehouse lit red and green, the man holds a rocket launcher on his right shoulder, aimed at a tall glass display tank filled with thick, murky, glowing green liquid, with only a dim dark shape floating deep inside it. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he steadies the launcher, the crosshair settles on the middle of the tank.\n2 to 3 seconds: he fires. Backblast and smoke burst from the rear of the tube and the rocket streaks to the tank on a white smoke trail.\n3 to 4.5 seconds: the rocket explodes against the glass in a huge orange fireball that fills most of the frame, with black smoke and sparks, and the camera shakes.\n4.5 to 7 seconds: the smoke thins and clears. The tank is completely intact: the glass is unbroken and unscratched, still glowing green, the liquid inside just as thick and murky as before and the dim dark shape unchanged. He lowers the launcher a little.\nOne continuous shot, no cuts. The game HUD (bars top-left, compass at top, weapon icon and ammo top-right, crosshair) stays fixed on screen. No added text or captions. Sound: a metallic click, the roar of the rocket, a heavy explosion echoing in the warehouse, debris pattering, then a low hum from the tank.",
+     "promptFile": "prompts/A2_v3.txt"
+    },
+    {
      "key": "A2_seedance25_v2_1080p",
      "model": "Seedance 2.5",
      "take": "v2",
      "variant": "",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/A2_seedance25_v2_1080p.mp4",
      "poster": "posters/A2_seedance25_v2_1080p.jpg",
      "seconds": 7.0,
@@ -171,11 +230,43 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
+     "key": "A3_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A3_magi2_1_1080p.mp4",
+     "poster": "posters/A3_magi2_1_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 8982203,
+     "route": "native 1080p",
+     "review": "Native 1080p. Two shotgun blasts, the ATM bursts and its panel flies off, three cash boxes land on the asphalt, he pumps and fires and the notes burst out into a pile. The camera holds steadier than the Seedance take and the money counter stays in place. The framing jumps a little during the muzzle flashes. Same text as the Seedance take without the word \"shirtless\", which MAGI-2's filter refused.",
+     "cost": "20 credits",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A3_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 2:32 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALEX\" name tag in the bottom-left corner and fill that area with the scene behind it: the dark asphalt of the gas station forecourt and the rest of the player character (a shirtless man in red shorts seen from behind, crouched slightly as he aims a pump shotgun). Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game at night. Keep everything else exactly the same: the camera angle and framing, the torn-out grey metal ATM box with its blue front panel sitting on the ground in front of him, the tow truck with red and green chevrons on the left, the lit gas pumps and traffic cones, the people in the background, the night lighting, the crosshair, and the HUD (bar at top-left, shotgun icon, ammo count and money at top-right).",
+       "platePromptFile": "prompts/A3_plate.txt"
+      },
+      {
+       "file": "assets/A3_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 2:32."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Night at a gas station forecourt. The man in red shorts aims a pump shotgun at a torn-out grey metal ATM box that sits on the asphalt beside a tow truck. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he fires the shotgun at the ATM twice. Muzzle flashes light the forecourt and sparks spray off the metal.\n2 to 4 seconds: the ATM casing bursts apart in a small explosion of sparks and smoke. Its front panel flies off and four grey metal cash boxes (cash cassettes) tumble out onto the asphalt in front of him.\n4 to 8 seconds: he steps closer, pumps the shotgun and shoots the cash boxes one after another. Each box bursts open and bundles of green banknotes spill out, loose bills fluttering up into the air and settling on the ground around him.\nOne continuous shot, no cuts. The tow truck, gas pumps and night lighting stay the same. The game HUD (bar top-left, shotgun icon, ammo count and money top-right, crosshair) stays fixed on screen. No added text or captions. Sound: loud shotgun blasts, the pump action, metal clanging, a small explosion, paper fluttering, distant city traffic.",
+     "promptFile": "prompts/A3_v2.txt"
+    },
+    {
      "key": "A3_seedance25_v1_1080p",
      "model": "Seedance 2.5",
      "take": "v1",
      "variant": "",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/A3_seedance25_v1_1080p.mp4",
      "poster": "posters/A3_seedance25_v1_1080p.jpg",
      "seconds": 8.0,
@@ -229,11 +320,43 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
+     "key": "A4_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A4_magi2_1_1080p.mp4",
+     "poster": "posters/A4_magi2_1_1080p.jpg",
+     "seconds": 6.2,
+     "res": "1920x1080",
+     "bytes": 10940799,
+     "route": "native 1080p",
+     "review": "Native 1080p. A low glide in to the beach and around the leaking barrels, crabs shifting their claws and legs, surf washing in. Sharper than the Seedance take and the camera travels further. No HUD on purpose, since the note asks for B-roll.",
+     "cost": "15 credits",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A4_start.jpg",
+       "role": "Start frame",
+       "note": "Generated still (Nano Banana 2.1) in the look of the real sea capture. There is no crab or island footage in the cut.",
+       "platePrompt": "Create a new image in the exact visual style of this photorealistic open-world video game screenshot: the same tropical sea, sky, lighting and game engine rendering. A cinematic B-roll establishing shot with no HUD and no player character: a low aerial view approaching a tiny sandy island with a few mangrove trees and palms, surrounded by shallow turquoise water. The white sand beach is crowded with dozens of mutated crabs, each the size of a large dog: lopsided bodies with one oversized claw, extra legs, bulging mismatched eyes and patches of glowing toxic green on their shells. Some crabs wade in the shallows and a few rusty leaking barrels lie half buried in the sand. Clean, sharp, native game capture, 16:9. No text, no captions, no HUD.",
+       "platePromptFile": "prompts/A4_plate.txt"
+      },
+      {
+       "file": "assets/A4_style.jpg",
+       "role": "Style reference",
+       "note": "Real frame from the shark test capture, used for the sea, sky and island look."
+      }
+     ],
+     "prompt": "Cinematic B-roll from a photorealistic modern open-world video game, continuing exactly from the start frame. A slow, low aerial glide toward the tiny sandy island and gently around it. The dozens of mutated crabs are alive and busy: they scuttle sideways across the white sand, raise and snap their oversized claws, climb over one another and wade in the shallows. The toxic green patches on their shells pulse with a faint glow and green sludge leaks from the rusty barrels onto the sand. Small waves wash up the beach and the palms sway in the breeze. Same bright daylight, same game engine look. One continuous shot, no cuts, no HUD, no text or captions. Sound: gentle surf, dry clicking and scraping of many claws, wind, a faint eerie hum.",
+     "promptFile": "prompts/A4_v1.txt"
+    },
+    {
      "key": "A4_seedance25_v1_1080p",
      "model": "Seedance 2.5",
      "take": "v1",
      "variant": "",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/A4_seedance25_v1_1080p.mp4",
      "poster": "posters/A4_seedance25_v1_1080p.jpg",
      "seconds": 6.0,
@@ -540,11 +663,43 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
+     "key": "A6_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A6_magi2_1_1080p.mp4",
+     "poster": "posters/A6_magi2_1_1080p.jpg",
+     "seconds": 10.0,
+     "res": "1920x1080",
+     "bytes": 12460726,
+     "route": "native 1080p",
+     "review": "Native 1080p, new prompt. Gameplay half: he wades toward the bank where the white alligator lies, and the HUD holds. Cutscene half: he climbs onto its back, clamps the jaws shut and stays on top while it thrashes. The alligator is still bigger than a real one, but this is the first take that reads as a wrestle. The cutscene shows his face, which the real footage never does, so that face is invented.",
+     "cost": "One of the plan's free generations (25 credits otherwise)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A6_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 6:12 with the facecam, caption and edge glow removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: rippling shallow marsh water and reeds. Remove the yellow caption text \"MYTH #X GRAPHICS\" in the top-left corner and fill it with the matching overcast sky. Remove the orange glow at the right edge of the frame. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind wading waist-deep through the water (short dark hair, wet olive green t-shirt, camouflage trousers), the thatched stilt hut in the distance, the tall yellow marsh grass, the birds taking off, the trees, the cloudy sky, and the HUD (health bar at top-left, compass and house icon at top, waypoint marker with distance).",
+       "platePromptFile": "prompts/A6_plate.txt"
+      },
+      {
+       "file": "assets/A6_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 6:12."
+      }
+     ],
+     "prompt": "Footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. An overcast marsh with tall yellow grass and a thatched stilt hut in the distance. Same game engine look with in-game physics and animation.\nShot 1, 0 to 4 seconds, third-person gameplay camera behind the player with only the HUD elements that are in the start frame (do not add any weapon icon, gauge or other HUD element): the man in a wet olive green t-shirt and camouflage trousers wades waist-deep through the water. He slows and stops. Just ahead, half out of the water on a muddy bank among the reeds, lies an albino alligator of realistic size, about three metres long, no longer than a small rowing boat, pure white with pale pink eyes. It turns its head toward him and opens its jaws.\nShot 2, 4 to 10 seconds, in-game cutscene: the HUD disappears and the camera cuts to a low cinematic side angle at water level, wide enough to show the whole man and the whole alligator. It is the same animal at the same size: its body is about as wide as the man's shoulders and its head is as long as his forearm. The man lunges forward, lands on the alligator's back and stays on top of it the whole time, his knees pinning its body and both hands clamping its jaws shut. The alligator thrashes its tail and twists in the shallow water, spray and mud flying, but it never gets on top of him and never opens its jaws again. He hangs on and forces its head down into the mud.\nNo added text or captions. Sound: sloshing water, marsh birds, a deep reptile hiss, heavy splashing and grunts of effort.",
+     "promptFile": "prompts/A6_v4.txt"
+    },
+    {
      "key": "A6_seedance25_v2_1080p",
      "model": "Seedance 2.5",
      "take": "v2",
      "variant": "",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/A6_seedance25_v2_1080p.mp4",
      "poster": "posters/A6_seedance25_v2_1080p.jpg",
      "seconds": 10.0,
@@ -945,11 +1100,36 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
+     "key": "A8_bloodinthewater_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Blood in the water",
+     "status": "pick",
+     "file": "clips/A8_bloodinthewater_magi2_1_1080p.mp4",
+     "poster": "posters/A8_bloodinthewater_magi2_1_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 6305515,
+     "route": "native 1080p",
+     "review": "Native 1080p, from the same real shark-test frame. A red cloud grows around him and three sharks pass within arm's reach and turn away each time. Nothing bites. The DIVE and SURFACE prompts and the minimap stay in place. A shark crosses in front of him twice and hides him for a moment.",
+     "cost": "20 credits",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A8b_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the shark test capture, used as it is."
+      }
+     ],
+     "prompt": "Third-person underwater gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A man in an olive green t-shirt and camouflage trousers swims in open blue sea below the surface, with sharks in the distance. Same game engine look with in-game physics and animation.\n0 to 2 seconds: a dark red cloud of blood spreads from his left shoulder into the water around him and hangs there, drifting and curling slowly like smoke.\n2 to 8 seconds: three large sharks glide in from the blue and circle him closely, passing within arm's reach and through the edges of the red cloud. Each time one noses toward him it turns away at the last moment. They never bite him and never touch him. He treads water in the middle of the cloud, turning to watch them.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left, DIVE and SURFACE button prompts bottom-right) stays fixed on screen. No added text or captions. Sound: muffled underwater ambience, bubbles, a low heartbeat-like thump, water rushing as the sharks pass.",
+     "promptFile": "prompts/A8b_v1.txt"
+    },
+    {
      "key": "A8_bloodinthewater_seedance25_v1_1080p",
      "model": "Seedance 2.5",
      "take": "v1",
      "variant": "Blood in the water",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/A8_bloodinthewater_seedance25_v1_1080p.mp4",
      "poster": "posters/A8_bloodinthewater_seedance25_v1_1080p.jpg",
      "seconds": 8.0,
@@ -975,20 +1155,20 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A8b_v1.txt"
     },
     {
-     "key": "A8_offtheboat_seedance25_v2_480p",
-     "model": "Seedance 2.5",
-     "take": "v2",
+     "key": "A8_offtheboat_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
      "variant": "Off the boat",
      "status": "pick",
-     "file": "clips/A8_offtheboat_seedance25_v2_480p.mp4",
-     "poster": "posters/A8_offtheboat_seedance25_v2_480p.jpg",
-     "seconds": 6.0,
-     "res": "854x480",
-     "bytes": 4157685,
-     "route": "native 480p",
-     "review": "Stays on the wide gameplay camera: rounds splash around the boat, he is hit, he dives off the stern and the boat is left empty. The dive leaves the bottom of the frame.",
-     "cost": "",
-     "fps": "24",
+     "file": "clips/A8_offtheboat_magi2_1_1080p.mp4",
+     "poster": "posters/A8_offtheboat_magi2_1_1080p.jpg",
+     "seconds": 6.2,
+     "res": "1920x1080",
+     "bytes": 7199657,
+     "route": "native 1080p",
+     "review": "Native 1080p. Rounds splash around the boat, he ducks, takes a hit in the left shoulder, clutches it and dives over the side, leaving the empty boat and the foam. The camera stays wide, the dive stays in frame and the HUD holds.",
+     "cost": "15 credits",
+     "fps": "25",
      "assets": [
       {
        "file": "assets/A8a_start.jpg",
@@ -1047,6 +1227,43 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Open tropical sea in bright daylight. The man in an olive green t-shirt and camouflage trousers stands in a small white boat while a dark speedboat with two gunmen closes in behind him, firing. Same game engine look with in-game physics and animation.\n0 to 2 seconds: bullets splash into the water all around the boat and punch splinters out of its hull. He ducks and looks back.\n2 to 3 seconds: a bullet clips his left shoulder with a small red puff. He flinches and grabs the shoulder.\n3 to 5 seconds: he takes two quick steps and dives head first over the side of the boat into the sea with a big splash.\n5 to 6 seconds: the camera holds on the foaming splash and spreading ripples beside the empty boat. He is under the water.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left) stays fixed on screen. No added text or captions. Sound: automatic gunfire across water, bullets zipping and splashing, a grunt of pain, a heavy splash, the speedboat engine.",
      "promptFile": "prompts/A8a_v1.txt"
+    },
+    {
+     "key": "A8_offtheboat_seedance25_v2_480p",
+     "model": "Seedance 2.5",
+     "take": "v2",
+     "variant": "Off the boat",
+     "status": "alt",
+     "file": "clips/A8_offtheboat_seedance25_v2_480p.mp4",
+     "poster": "posters/A8_offtheboat_seedance25_v2_480p.jpg",
+     "seconds": 6.0,
+     "res": "854x480",
+     "bytes": 4157685,
+     "route": "native 480p",
+     "review": "Stays on the wide gameplay camera: rounds splash around the boat, he is hit, he dives off the stern and the boat is left empty. The dive leaves the bottom of the frame.",
+     "cost": "",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A8a_start.jpg",
+       "role": "Start frame",
+       "note": "Generated still (Nano Banana 2.1) built from the real sea capture and the real character.",
+       "platePrompt": "Create a new screenshot from the same photorealistic open-world video game as the first image, at the same tropical sea location with the same water, sky, lighting, distant low island and the same HUD (bar top-left, compass at top, minimap bottom-left). Third-person gameplay camera a few metres behind and slightly above the player character, who is the same man as in the second image (short light brown hair, olive green t-shirt, camouflage trousers, seen from behind). He stands at the open stern of a small white fishing boat that drifts on the open water, knees slightly bent, looking back over his shoulder. About sixty metres behind the boat, a dark speedboat with two armed men is chasing him. Small white splashes from bullets hitting the water rise around his boat. Clean, sharp, native game capture, 16:9. No captions or text other than the game HUD.",
+       "platePromptFile": "prompts/A8_boat_plate.txt"
+      },
+      {
+       "file": "assets/A8_style.jpg",
+       "role": "Location reference",
+       "note": "Real frame from the shark test capture, used for the sea, the island and the HUD."
+      },
+      {
+       "file": "assets/A8_character.jpg",
+       "role": "Character reference",
+       "note": "The cleaned house frame, used for the character's look."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Open tropical sea in bright daylight. The man in an olive green t-shirt and camouflage trousers stands in a small white boat while a dark speedboat with two gunmen closes in behind him, firing. The video opens on the exact start frame and keeps that same wide third-person framing: the camera stays a few metres behind and above him, never moves in close, never shows his face and never cuts. Same game engine look with in-game physics and animation.\n0 to 2 seconds: bullets splash into the water all around the boat and punch splinters out of its hull. He ducks and looks back.\n2 to 3 seconds: a bullet clips his left shoulder with a small red puff. He flinches and grabs the shoulder.\n3 to 5 seconds: he takes two quick steps and dives head first over the side of the boat into the sea with a big splash.\n5 to 6 seconds: the camera, still wide, holds on the foaming splash and spreading ripples beside the empty boat. He is under the water.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left) stays fixed on screen. No added text or captions. Sound: automatic gunfire across water, bullets zipping and splashing, a grunt of pain, a heavy splash, the speedboat engine.",
+     "promptFile": "prompts/A8a_v2.txt"
     }
    ]
   },
@@ -1073,11 +1290,43 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
+     "key": "A9_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A9_magi2_1_1080p.mp4",
+     "poster": "posters/A9_magi2_1_1080p.jpg",
+     "seconds": 12.2,
+     "res": "1920x1080",
+     "bytes": 9320046,
+     "route": "native 1080p",
+     "review": "Native 1080p. He knocks, the door opens, the twins step out in the red and blue shirts, the one in red leans in, both point at him, they go back in and the door shuts. The camera keeps the wide gameplay framing the whole time. MAGI-2's filter refused the prompt with the swear word in it, so the second line was written as \"Oh, you messed uuup!\" and needs dubbing. The spoken lines have not been listened to.",
+     "cost": "30 credits",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A9_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 8:40 with the caption removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the bottom-left corner and fill that area with the scene behind it: the light blue clapboard wall, the grey porch decking and the pale semi-transparent minimap panel of the game HUD. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind standing at the closed white front door (short hair, olive green t-shirt, camouflage trousers), the light blue wooden house, the red parrot wall decoration, the hanging flower basket, the mailbox, the porch post and white railing, the sunny yard and fence, and the compass at the top.",
+       "platePromptFile": "prompts/A9_plate.txt"
+      },
+      {
+       "file": "assets/A9_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 8:40."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A sunny afternoon on the porch of a light blue wooden house. The man in an olive green t-shirt and camouflage trousers stands at the closed white front door. The video opens on the exact start frame and keeps that same wide third-person framing for the whole shot: the camera stays a few metres behind and to the right of the man, it does not move closer and it never cuts. Same game engine look with in-game animation.\n0 to 2 seconds: he steps up to the door and knocks three times.\n2 to 4 seconds: the door swings open inward. Two identical twin brothers stand side by side in the doorway, video game characters in the same art style: slim young men about twenty years old, clean-shaven, light tan skin, with thick loose curly dark brown hair of medium length falling over their foreheads (not afros), one in a red tropical print shirt, the other in a blue tropical print shirt.\n4 to 7 seconds: the twin in red leans forward and asks, \"Are you subscribed?\" The man at the door shakes his head.\n7 to 10 seconds: both twins point at him and shout together, \"Oh, you messed uuup!\"\n10 to 12 seconds: they step back and slam the door shut in his face. He stays standing there, facing the closed door.\nOne continuous shot, no cuts. The game HUD (compass at top, minimap bottom-left) stays fixed on screen. No added text, captions or subtitles. Sound: knocking on wood, the door opening, the two voices, a loud door slam, birds and a light breeze.",
+     "promptFile": "prompts/A9_v3.txt"
+    },
+    {
      "key": "A9_seedance25_v2_480p",
      "model": "Seedance 2.5",
      "take": "v2",
      "variant": "",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/A9_seedance25_v2_480p.mp4",
      "poster": "posters/A9_seedance25_v2_480p.jpg",
      "seconds": 12.0,

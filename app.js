@@ -248,8 +248,16 @@
   g2.appendChild(shown);
   filters.appendChild(g2);
 
+  // which generators the picks come from, most picks first
+  var pickCount = {};
+  data.shots.forEach(function (s) {
+    (s.takes || []).forEach(function (t) { if (t.status === 'pick') pickCount[t.model] = (pickCount[t.model] || 0) + 1; });
+  });
+  var pickModels = Object.keys(pickCount).sort(function (a, b) { return pickCount[b] - pickCount[a]; })
+    .map(function (m) { return m + ' ' + pickCount[m]; }).join(', ');
+
   var stats = document.getElementById('stats');
-  [['Alt-shot notes', data.shots.length], ['Takes', total], ['Picks', picks], ['Models', models.join(', ') || 'none yet']].forEach(function (pair) {
+  [['Alt-shot notes', data.shots.length], ['Takes', total], ['Picks', picks], ['Picks by generator', pickModels || 'none yet'], ['Generators tried', models.join(', ') || 'none yet']].forEach(function (pair) {
     var d = el('div');
     d.appendChild(el('dt', null, pair[0]));
     d.appendChild(el('dd', null, String(pair[1])));
