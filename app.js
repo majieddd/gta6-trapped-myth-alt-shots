@@ -2,8 +2,8 @@
   var data = window.ALT_SHOTS || { shots: [] };
   var root = document.getElementById('shots');
   var jump = document.getElementById('jump');
-  var PALETTE = ['#ffe600', '#4dd9ff', '#c58bff', '#ff9a5c', '#7dffa8', '#ff7aa8'];
-  var STATUS = { pick: 'Pick', alt: 'Alternative', rejected: 'Rejected' };
+  var PALETTE = ['#ffe600', '#4dd9ff', '#c58bff', '#ff9a5c', '#7dffa8', '#ff7aa8', '#9db4ff', '#e8c07a', '#5fe0c4', '#ff6b6b', '#b8e05a', '#d0d0d8'];
+  var STATUS = { pick: 'Pick', alt: 'Alternative', rejected: 'Rejected', refused: 'Refused by the model' };
   var view = { model: 'all', level: 'alt' };
 
   function el(tag, cls, text) {
@@ -65,13 +65,17 @@
     box.dataset.status = take.status;
     box.style.setProperty('--model', colour(take.model));
 
-    var v = document.createElement('video');
-    v.controls = true;
-    v.preload = 'none';
-    v.playsInline = true;
-    v.poster = take.poster;
-    v.src = take.file;
-    box.appendChild(v);
+    if (take.file) {
+      var v = document.createElement('video');
+      v.controls = true;
+      v.preload = 'none';
+      v.playsInline = true;
+      v.poster = take.poster;
+      v.src = take.file;
+      box.appendChild(v);
+    } else {
+      box.appendChild(el('div', 'no-video', 'No clip from this model'));
+    }
 
     var head = el('div', 'take-head');
     head.appendChild(el('span', 'model', take.model));
@@ -79,15 +83,20 @@
     head.appendChild(el('span', 'status ' + take.status, STATUS[take.status]));
     box.appendChild(head);
 
-    box.appendChild(el('div', 'meta', [take.seconds + ' s', take.res, fmtSize(take.bytes)].join(' · ')));
-    box.appendChild(el('div', 'meta', take.route));
+    if (take.file) {
+      box.appendChild(el('div', 'meta', [take.seconds + ' s', take.res, take.fps + ' fps', fmtSize(take.bytes)].join(' · ')));
+      box.appendChild(el('div', 'meta', take.route));
+    }
+    if (take.cost) box.appendChild(el('div', 'meta', 'Cost: ' + take.cost));
     if (take.settings) box.appendChild(el('div', 'meta', take.settings));
     box.appendChild(el('p', 'review', take.review));
 
-    var row = el('div', 'take-row');
-    row.appendChild(link(take.file, 'Download MP4', 'dl', true));
-    if (take.original) row.appendChild(link(take.original.file, take.original.label + ' (' + fmtSize(take.original.bytes) + ')', 'dl2', true));
-    box.appendChild(row);
+    if (take.file) {
+      var row = el('div', 'take-row');
+      row.appendChild(link(take.file, 'Download MP4', 'dl', true));
+      if (take.original) row.appendChild(link(take.original.file, take.original.label + ' (' + fmtSize(take.original.bytes) + ')', 'dl2', true));
+      box.appendChild(row);
+    }
 
     if (take.prompt) {
       var d = document.createElement('details');
@@ -182,7 +191,7 @@
     document.querySelectorAll('.take').forEach(function (t) {
       var okModel = view.model === 'all' || t.dataset.model === view.model;
       var s = t.dataset.status;
-      var okLevel = view.level === 'all' || s === 'pick' || (view.level === 'alt' && s === 'alt');
+      var okLevel = view.level === 'all' || s === 'pick' || (view.level === 'alt' && (s === 'alt' || s === 'refused'));
       t.hidden = !(okModel && okLevel);
       if (!t.hidden) shown += 1; else { var v = t.querySelector('video'); if (v) v.pause(); }
     });
@@ -246,6 +255,22 @@
     d.appendChild(el('dd', null, String(pair[1])));
     stats.appendChild(d);
   });
+  // call out the shot that was run through the most generators
+  var best = null;
+  data.shots.forEach(function (shot) {
+    var ms = [];
+    (shot.takes || []).forEach(function (t) { if (ms.indexOf(t.model) < 0) ms.push(t.model); });
+    if (!best || ms.length > best.n) best = { shot: shot, n: ms.length };
+  });
+  var test = document.getElementById('model-test');
+  if (best && best.n > 1 && test) {
+    test.hidden = false;
+    test.appendChild(el('strong', null, 'Generator test: '));
+    test.appendChild(document.createTextNode('one shot run through ' + best.n + ' video generators with the same start frame and prompt. '));
+    var jumpTo = el('a', null, 'See ' + best.shot.id + ' ' + best.shot.title);
+    jumpTo.href = '#' + best.shot.id;
+    test.appendChild(jumpTo);
+  }
   document.getElementById('updated').textContent = 'Updated ' + (data.updated || '');
   apply();
 })();

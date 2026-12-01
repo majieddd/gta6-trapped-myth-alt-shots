@@ -33,6 +33,8 @@ window.ALT_SHOTS = {
      "bytes": 10763293,
      "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
      "review": "Throw in the first second, about three seconds of the knife spinning in slow motion with the bear behind it, then the bear takes the hit and goes down. The HUD stays in place. The blade shape wobbles a little between frames.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A1_start.jpg",
@@ -68,6 +70,8 @@ window.ALT_SHOTS = {
      "bytes": 5290856,
      "route": "native 480p",
      "review": "Rejected. The throw and a short knife flight are there, but the bear walks toward the camera unharmed at the end.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A1_start.jpg",
@@ -115,6 +119,8 @@ window.ALT_SHOTS = {
      "bytes": 6975240,
      "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
      "review": "He steadies the launcher, fires with a backblast, a fireball fills the frame, the smoke clears and the tank is intact. The mermaid is a dim silhouette because Higgsfield's filter refused the clearer plate and flagged the first render.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A2_start_v2.jpg",
@@ -177,6 +183,8 @@ window.ALT_SHOTS = {
      "bytes": 7738818,
      "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
      "review": "Two shotgun blasts, the ATM bursts, cash boxes tumble out, he shoots them open and notes spill. The camera drifts right in the second half.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A3_start.jpg",
@@ -233,6 +241,8 @@ window.ALT_SHOTS = {
      "bytes": 11990625,
      "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
      "review": "Slow low glide over the island, crabs shuffling and wading, barrels leaking. No HUD on purpose, since the note asks for B-roll.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A4_start.jpg",
@@ -292,6 +302,8 @@ window.ALT_SHOTS = {
      "bytes": 8204095,
      "route": "native 480p",
      "review": "Opens on the real lead-in frame, it rises, he fires, it drops to its knees, falls and lies still.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -322,6 +334,8 @@ window.ALT_SHOTS = {
      "bytes": 15587409,
      "route": "native 720p",
      "review": "Rendered natively at 720p by accident. A clean kill sequence, but the creature reads as an orangutan.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -352,6 +366,8 @@ window.ALT_SHOTS = {
      "bytes": 8182083,
      "route": "native 480p",
      "review": "Dark bigfoot, shot, kneels and falls. Opens tight over his shoulder instead of on the real lead-in frame.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -382,6 +398,8 @@ window.ALT_SHOTS = {
      "bytes": 8817400,
      "route": "native 480p",
      "review": "Rejected. Orangutan look, and it keeps its back to him while he shoots.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -412,6 +430,8 @@ window.ALT_SHOTS = {
      "bytes": 20772537,
      "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
      "review": "Opens on the real lead-in frame, the clearing comes into view, it rises and roars, he fires, it runs off. This take was made with the kill prompt, but the creature flees, so it serves as the true-to-game ending.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -447,6 +467,8 @@ window.ALT_SHOTS = {
      "bytes": 8229781,
      "route": "native 480p",
      "review": "Dark bigfoot, rises, takes the shots and bolts. The first frame does not match the real lead-in frame, so the cut into it would jump.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -477,6 +499,8 @@ window.ALT_SHOTS = {
      "bytes": 7822688,
      "route": "native 480p",
      "review": "Rejected. The beats are right, but the creature reads as an orangutan.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -516,18 +540,20 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
-     "key": "A6_seedance25_v2_480p",
+     "key": "A6_seedance25_v2_1080p",
      "model": "Seedance 2.5",
      "take": "v2",
      "variant": "",
      "status": "pick",
-     "file": "clips/A6_seedance25_v2_480p.mp4",
-     "poster": "posters/A6_seedance25_v2_480p.jpg",
+     "file": "clips/A6_seedance25_v2_1080p.mp4",
+     "poster": "posters/A6_seedance25_v2_1080p.jpg",
      "seconds": 10.0,
-     "res": "854x480",
-     "bytes": 9110311,
-     "route": "native 480p",
+     "res": "1920x1080",
+     "bytes": 22281608,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
      "review": "The gameplay shot finds the white alligator on the bank, then the cutscene has him on its back holding the jaws. The alligator is still oversized in the cutscene.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A6_start.jpg",
@@ -542,6 +568,11 @@ window.ALT_SHOTS = {
        "note": "The real frame from the cut at 6:12."
       }
      ],
+     "original": {
+      "file": "clips/A6_seedance25_v2_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 9110311
+     },
      "prompt": "Footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. An overcast marsh with tall yellow grass and a thatched stilt hut in the distance. Same game engine look with in-game physics and animation.\nShot 1, 0 to 4 seconds, third-person gameplay camera behind the player with only the HUD elements that are in the start frame (do not add any weapon icon, gauge or other HUD element): the man in a wet olive green t-shirt and camouflage trousers wades waist-deep through the water. He slows and stops. Just ahead, half out of the water on a muddy bank among the reeds, lies an albino alligator of realistic size, about three and a half metres long, pure white with pale pink eyes. It turns its head toward him and opens its jaws.\nShot 2, 4 to 10 seconds, in-game cutscene: the HUD disappears and the camera cuts to a low cinematic side angle at water level. The man lunges forward and throws himself onto the back of the same white alligator, which stays the same realistic size,, locking his arms around its jaws. The alligator thrashes and rolls in the shallow water, spray and mud flying, as he hangs on and wrestles it, forcing its head down.\nNo added text or captions. Sound: sloshing water, marsh birds, a deep reptile hiss, heavy splashing and grunts of effort.",
      "promptFile": "prompts/A6_v2.txt"
     },
@@ -558,6 +589,8 @@ window.ALT_SHOTS = {
      "bytes": 8728895,
      "route": "native 480p",
      "review": "Rejected. The alligator is far too big in the cutscene and a weapon icon that is not in the game's HUD appears.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A6_start.jpg",
@@ -588,6 +621,8 @@ window.ALT_SHOTS = {
      "bytes": 7923560,
      "route": "native 480p",
      "review": "Rejected. Starts at a believable scale, then the alligator rears up over him and it reads as an attack, not a wrestle.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A6_start.jpg",
@@ -626,18 +661,20 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
-     "key": "A7_seedance25_v1_480p",
-     "model": "Seedance 2.5",
-     "take": "v1",
+     "key": "A7_magi2_test_1080p",
+     "model": "MAGI-2",
+     "take": "test",
      "variant": "",
      "status": "pick",
-     "file": "clips/A7_seedance25_v1_480p.mp4",
-     "poster": "posters/A7_seedance25_v1_480p.jpg",
-     "seconds": 8.0,
-     "res": "854x480",
-     "bytes": 2716698,
-     "route": "native 480p",
-     "review": "He lowers the bar, his arms shake and give way halfway up, the bar lands on his chest, he goes limp and the picture tints red. REPS stays at 0/10. The body snaps into the limp pose in a single frame, like a ragdoll.",
+     "file": "clips/A7_magi2_test_1080p.mp4",
+     "poster": "posters/A7_magi2_test_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 6496046,
+     "route": "native 1080p",
+     "review": "Recommended for this shot. He lowers the bar, fails halfway, the bar lands across his chest and he goes limp, then a strong red tint. Native 1080p, the HUD stays exactly in place and the button glyphs stay readable.",
+     "cost": "20 credits",
+     "fps": "25",
      "assets": [
       {
        "file": "assets/A7_start.jpg",
@@ -647,6 +684,230 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
      "promptFile": "prompts/A7_v1.txt"
+    },
+    {
+     "key": "A7_flux3video_test_1088p",
+     "model": "FLUX.3 Video",
+     "take": "test",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_flux3video_test_1088p.mp4",
+     "poster": "posters/A7_flux3video_test_1088p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1088",
+     "bytes": 7512008,
+     "route": "native 1088p",
+     "review": "The original wording was flagged NSFW and refunded. With softer wording: he lowers the bar, it comes to rest on his chest and the picture fades to grey. Sharp, HUD readable. The file is 1920x1088.",
+     "cost": "64 credits",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble and give out.\n4 to 5 seconds: the barbell sinks back down and comes to rest across his chest. He lets go of the bar and his arms flop out to the sides.\n5 to 8 seconds: he lies still on the bench, beaten by the weight. The picture fades toward grey with a red tint and the camera drifts slowly upward and away, like the \"mission failed\" screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic clank, then a low muffled drone.",
+     "promptFile": "prompts/A7_soft.txt"
+    },
+    {
+     "key": "A7_googleveo31_test_720p",
+     "model": "Google Veo 3.1",
+     "take": "test",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_googleveo31_test_720p.mp4",
+     "poster": "posters/A7_googleveo31_test_720p.jpg",
+     "seconds": 8.0,
+     "res": "1280x720",
+     "bytes": 2958256,
+     "route": "native 720p",
+     "review": "Accepted the original wording. Good collapse, a real upward camera drift and a red tint, HUD in place. The file came back at 1280x720, the cyclist in the background changes shirt colour, and it is the most expensive of the set.",
+     "cost": "80 credits",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
+     "promptFile": "prompts/A7_v1.txt"
+    },
+    {
+     "key": "A7_grokimagine15_test_720p",
+     "model": "Grok Imagine 1.5",
+     "take": "test",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_grokimagine15_test_720p.mp4",
+     "poster": "posters/A7_grokimagine15_test_720p.jpg",
+     "seconds": 8.0,
+     "res": "1280x720",
+     "bytes": 2771964,
+     "route": "native 720p",
+     "review": "720p is its ceiling here. The collapse happens, but the barbell comes apart into a thin bar and loose plates. Heavy red tint.",
+     "cost": "36 credits",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
+     "promptFile": "prompts/A7_v1.txt"
+    },
+    {
+     "key": "A7_happyhorse_test_1080p",
+     "model": "HappyHorse",
+     "take": "test",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_happyhorse_test_1080p.mp4",
+     "poster": "posters/A7_happyhorse_test_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 5330446,
+     "route": "native 1080p",
+     "review": "Lowers, fails and goes limp with a mild red tint. The framing zooms in a little, so the HUD grows and shifts. Native 1080p.",
+     "cost": "36 credits",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
+     "promptFile": "prompts/A7_v1.txt"
+    },
+    {
+     "key": "A7_kling40_test_1080p",
+     "model": "Kling 4.0",
+     "take": "test",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_kling40_test_1080p.mp4",
+     "poster": "posters/A7_kling40_test_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 8483888,
+     "route": "native 1080p",
+     "review": "Same beats with clean motion. The picture greys out and then tints red. Native 1080p, HUD in place and readable.",
+     "cost": "30 credits",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
+     "promptFile": "prompts/A7_v1.txt"
+    },
+    {
+     "key": "A7_minimaxh3_test_1440p",
+     "model": "MiniMax H3",
+     "take": "test",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_minimaxh3_test_1440p.mp4",
+     "poster": "posters/A7_minimaxh3_test_1440p.jpg",
+     "seconds": 8.0,
+     "res": "2560x1440",
+     "bytes": 3461959,
+     "route": "native 1440p",
+     "review": "The original wording was flagged NSFW and refunded. With softer wording: lowers, fails, arms out, then the camera pulls far overhead and the bench disappears from under him. The file is 2560x1440.",
+     "cost": "16 credits",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble and give out.\n4 to 5 seconds: the barbell sinks back down and comes to rest across his chest. He lets go of the bar and his arms flop out to the sides.\n5 to 8 seconds: he lies still on the bench, beaten by the weight. The picture fades toward grey with a red tint and the camera drifts slowly upward and away, like the \"mission failed\" screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic clank, then a low muffled drone.",
+     "promptFile": "prompts/A7_soft.txt"
+    },
+    {
+     "key": "A7_seedance25_v1_1080p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_seedance25_v1_1080p.mp4",
+     "poster": "posters/A7_seedance25_v1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 8196514,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "He lowers the bar, his arms shake and give way halfway up, the bar lands on his chest, he goes limp and the picture tints red. REPS stays at 0/10, but the framing creeps and the upscale smears the small L2 and R2 glyphs. The body snaps into the limp pose in a single frame.",
+     "cost": "24 credits at 480p plus 14 for the upscale (128 if rendered natively at 1080p)",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "original": {
+      "file": "clips/A7_seedance25_v1_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 2716698
+     },
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
+     "promptFile": "prompts/A7_v1.txt"
+    },
+    {
+     "key": "A7_wan30prime_test_1080p",
+     "model": "Wan 3.0 Prime",
+     "take": "test",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_wan30prime_test_1080p.mp4",
+     "poster": "posters/A7_wan30prime_test_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 22469966,
+     "route": "native 1080p",
+     "review": "The lift and collapse work, but the gym-goer at the left edge turns into a different figure and the last second jumps to a different gym layout. Native 1080p at 30 fps.",
+     "cost": "44 credits",
+     "fps": "30",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
+     "promptFile": "prompts/A7_v1.txt"
+    },
+    {
+     "key": "A7_geminiomniflash12_test_none",
+     "model": "Gemini Omni Flash 1.2",
+     "take": "test",
+     "variant": "",
+     "status": "refused",
+     "file": null,
+     "review": "No clip. Flagged NSFW and refunded with the original wording and again with the softer wording.",
+     "cost": "0 credits (refunded)",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble and give out.\n4 to 5 seconds: the barbell sinks back down and comes to rest across his chest. He lets go of the bar and his arms flop out to the sides.\n5 to 8 seconds: he lies still on the bench, beaten by the weight. The picture fades toward grey with a red tint and the camera drifts slowly upward and away, like the \"mission failed\" screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic clank, then a low muffled drone.",
+     "promptFile": "prompts/A7_soft.txt"
     }
    ]
   },
@@ -690,6 +951,8 @@ window.ALT_SHOTS = {
      "bytes": 3196530,
      "route": "native 480p",
      "review": "Starts from a real frame of the shark test capture. A red cloud spreads around him and three sharks circle through it within arm's reach without biting. The HUD stays in place.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A8b_start.jpg",
@@ -713,6 +976,8 @@ window.ALT_SHOTS = {
      "bytes": 4157685,
      "route": "native 480p",
      "review": "Stays on the wide gameplay camera: rounds splash around the boat, he is hit, he dives off the stern and the boat is left empty. The dive leaves the bottom of the frame.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A8a_start.jpg",
@@ -748,6 +1013,8 @@ window.ALT_SHOTS = {
      "bytes": 5249199,
      "route": "native 480p",
      "review": "Hit in the shoulder, then a clear dive over the side. The camera starts tight behind his head and shows a face that is not the game character's.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A8a_start.jpg",
@@ -807,6 +1074,8 @@ window.ALT_SHOTS = {
      "bytes": 4445714,
      "route": "native 480p",
      "review": "He knocks, the door opens on the twins in red and blue shirts, a close two-shot for the lines, both point at him, the door slams and he is left facing it. The spoken lines have not been listened to.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A9_start.jpg",
@@ -837,6 +1106,8 @@ window.ALT_SHOTS = {
      "bytes": 4797529,
      "route": "native 480p",
      "review": "Rejected. The bit plays out, but the twins have afros and look older, and the camera sits tight behind his head.",
+     "cost": "",
+     "fps": "24",
      "assets": [
       {
        "file": "assets/A9_start.jpg",

@@ -124,3 +124,7 @@ details pre { white-space: pre-wrap; word-break: break-word; margin: 6px 0; padd
 
 .foot { color: var(--muted); font-size: 13px; padding: 16px 16px 48px; }
 .foot p { margin: 4px 0; }
+
+.notice.test { border-left-color: #4dd9ff; }
+.no-video { width: 100%; aspect-ratio: 16 / 9; border: 1px dashed var(--line); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 14px; background: var(--bg); }
+.status.refused { color: #ffb020; border-color: #7a5a1a; }
