@@ -137,13 +137,13 @@
     var head = el('div', 'shot-head');
     head.appendChild(el('span', 'id', shot.id));
     head.appendChild(el('h2', null, shot.title));
-    head.appendChild(el('span', 'tc', shot.timecode + '  ·  note #' + shot.comment));
+    head.appendChild(el('span', 'tc', shot.comment ? (shot.timecode + '  ·  note #' + shot.comment) : (shot.origin || '')));
     card.appendChild(head);
 
     var info = el('div', 'shot-info');
     var left = el('div');
     var q = el('blockquote', 'note', shot.note);
-    q.appendChild(el('cite', null, 'Frame.io note #' + shot.comment + ' at ' + shot.timecode));
+    q.appendChild(el('cite', null, shot.comment ? ('Frame.io note #' + shot.comment + ' at ' + shot.timecode) : (shot.cite || '')));
     left.appendChild(q);
     left.appendChild(el('p', 'label', 'On the timeline now'));
     left.appendChild(el('p', null, shot.timeline));
@@ -257,7 +257,7 @@
     .map(function (m) { return m + ' ' + pickCount[m]; }).join(', ');
 
   var stats = document.getElementById('stats');
-  [['Alt-shot notes', data.shots.length], ['Takes', total], ['Picks', picks], ['Picks by generator', pickModels || 'none yet'], ['Generators tried', models.join(', ') || 'none yet']].forEach(function (pair) {
+  [['Alt shots', data.shots.length], ['Takes', total], ['Picks', picks], ['Picks by generator', pickModels || 'none yet'], ['Generators tried', models.join(', ') || 'none yet']].forEach(function (pair) {
     var d = el('div');
     d.appendChild(el('dt', null, pair[0]));
     d.appendChild(el('dd', null, String(pair[1])));

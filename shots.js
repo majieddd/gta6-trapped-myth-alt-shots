@@ -53,6 +53,38 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A1_v3.txt"
     },
     {
+     "key": "A1_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A1_kling40_1_1080p.mp4",
+     "poster": "posters/A1_kling40_1_1080p.jpg",
+     "seconds": 6.0,
+     "res": "1920x1080",
+     "bytes": 9404291,
+     "route": "native 1080p",
+     "review": "Kling 4.0 from the same start frame and prompt as the MAGI-2 pick. He throws overhand at 1.3 seconds, the camera flies with the spinning knife from 2 to 3.7 seconds, and the bear staggers and drops on the sandy path by 5. The minimap and the distance marker stay put and the THROW prompt goes once the knife is thrown. Flaws: the knife reads longer than a hunting knife, closer to a machete, it is not visible in the bear at the end, and the camera finishes very close to the bear. Sound is present (not listened to).",
+     "cost": "22.5 credits (6 seconds, native 1080p)",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A1_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 0:49 with the caption removed and the encode cleaned up (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the top-left corner and fill that area with the matching blue sky and treeline. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the same camera angle and framing, the shirtless man in red shorts running away from the camera, the small black bear on the dirt path ahead, the marsh grass and bushes, the sky and clouds, and the HUD (minimap bottom-left, distance marker at top, THROW button prompt bottom-right). Do not add, move or restyle anything.",
+       "platePromptFile": "prompts/A1_plate.txt"
+      },
+      {
+       "file": "assets/A1_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 0:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Same bright midday swamp, same game engine look with in-game physics and animation.\n0 to 1 second: the man in red shorts, still sprinting through the marsh grass, whips his right arm forward and throws a hunting knife (wooden handle, short wide steel blade) overhand at the black bear standing on the sandy path ahead.\n1 to 4 seconds: slow motion. The camera leaves his shoulder and flies right alongside the knife as it spins end over end through the air above the tall grass. Hold on the spinning knife for the whole flight, sunlight flashing on the blade, the black bear standing still side-on on the path and slowly growing larger in the background.\n4 to 6 seconds: normal speed. The knife strikes the bear in the side of the neck and stays lodged there. The bear jolts, its legs give way, it collapses onto its side on the sandy path and lies still.\nOne continuous shot, no cuts. The bear never walks toward the camera. The game HUD (minimap bottom-left, button prompt bottom-right, distance marker at top) stays fixed on screen. No added text or captions. Sound: running footsteps in grass, a sharp whoosh of the spinning blade, a dull thud, a bear grunt, wind and insects.",
+     "promptFile": "prompts/A1_v3.txt"
+    },
+    {
      "key": "A1_seedance25_v2_1080p",
      "model": "Seedance 2.5",
      "take": "v2",
@@ -2355,6 +2387,232 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A sunny afternoon on the porch of a light blue wooden house. The man in an olive green t-shirt and camouflage trousers stands at the closed white front door. The camera stays behind him the whole time. Same game engine look with in-game animation.\n0 to 2 seconds: he steps up to the door and knocks three times.\n2 to 4 seconds: the door swings open inward. Two identical twin brothers stand side by side in the doorway, video game characters in the same art style: young men with thick curly dark hair, one in a red tropical print shirt, the other in a blue tropical print shirt.\n4 to 7 seconds: the twin in red leans forward and asks, \"Are you subscribed?\" The man at the door shakes his head.\n7 to 10 seconds: both twins point at him and shout together, \"Oh, you fucked uuup!\"\n10 to 12 seconds: they step back and slam the door shut in his face. He stays standing there, facing the closed door.\nOne continuous shot, no cuts. The game HUD (compass at top, minimap bottom-left) stays fixed on screen. No added text, captions or subtitles. Sound: knocking on wood, the door opening, the two voices, a loud door slam, birds and a light breeze.",
      "promptFile": "prompts/A9_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "comment": null,
+   "timecode": "",
+   "origin": "requested in chat, 2026-12-01",
+   "cite": "Requested on 2026-12-01 (not a Frame.io note)",
+   "title": "Pregnant Mandy, Lucia walks in",
+   "note": "a shot of Mandy looking pregnant with Lucia walking into the scene looking at her saying \"What the fuck?\"",
+   "timeline": "Not placed in the cut yet. The cut shows Mandy's house and yard from 8:29 to 8:52 (\"There's a myth that your neighbor Mandy is a secret serial...\") without Mandy herself, and Lucia from 1:13 to 1:30.",
+   "plan": "Cutscene framing with no HUD. Mandy stands by her fence, heavily pregnant, rubbing her belly. Lucia walks in from the right, sees the belly, stops short and says the line. Mandy shrugs.",
+   "flags": [
+    "Mandy's look comes from a reference image supplied by the team, Lucia's from the cut at 1:13. The supplied image is not on this page."
+   ],
+   "refs": [
+    {
+     "src": "img/A10_0073.jpg",
+     "cap": "1:13 Lucia in the cut"
+    },
+    {
+     "src": "img/A10_0518.jpg",
+     "cap": "8:38 Mandy's house in the cut"
+    }
+   ],
+   "takes": [
+    {
+     "key": "A10_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A10_kling40_1_1080p.mp4",
+     "poster": "posters/A10_kling40_1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 7816030,
+     "route": "native 1080p",
+     "review": "The only generator that accepted the real line. Lucia walks in from the right at 1.5 seconds, stops right beside Mandy and stares down at the belly, says \"What the fuck?\" at 4.8 to 5.6 seconds (checked by transcript), then turns with her hands out while Mandy laughs. Flaws: Lucia stands closer than two steps and is seen from the side with her hair over her face while she speaks, so her mouth is hardly visible on the line.",
+     "cost": "30 credits (8 seconds, native 1080p)",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A10_mandy_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a reference image of Mandy supplied by the team (not shown here): she is made heavily pregnant, the two men are removed and the letterbox bars are filled in.",
+       "platePrompt": "Edit this image. Keep the same photorealistic open-world video game cutscene look, and keep the same woman exactly: same face, same wavy dark-blonde hair, same white knotted crop top with the black strap, same denim shorts, same bracelets and wrist tattoo. Keep the same yard exactly: the chain-link fence, the potted plants, the owl statue, the yellow wooden house on the left, the palm tree, the yellow flowering tree, the red car behind the fence, and the same warm sunny lighting.\nChange 1: she is now heavily pregnant, about eight months. She has a large round pregnant belly between the knotted top and the shorts. Her right hand rests on top of the belly and her left hand supports her lower back. She stands relaxed and looks toward the right side of the frame with a calm little smile.\nChange 2: remove the large man in the white tank top from the right foreground completely, and remove the man standing by the house in the background. Fill the right side with the continuation of the same yard: fence, plants, sandy ground and the street beyond. The right third of the frame is empty ground, so another person could walk in from the right.\nChange 3: remove the black bars at the top and bottom. The picture fills the whole 16:9 frame.\nNo text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_plate.txt"
+      },
+      {
+       "file": "assets/A10_mandy_end.jpg",
+       "role": "End frame",
+       "note": "The start frame with Lucia added (Nano Banana 2.1), using her look from the cut at 1:13.",
+       "platePrompt": "Edit the first image by adding one person and changing nothing else. Add the woman from the second image as a character of the same photorealistic video game, keeping her face, her shoulder-length dark wavy hair, her orange triangle bikini top, her off-white gym shorts with a red side stripe and her grey canvas sneakers. She has just walked in from the right and now stands in the right third of the frame, two steps away from the pregnant woman, at the same distance from the camera and the same scale as her, lit by the same sun. Her body is turned toward the pregnant woman and she is seen from the front and slightly from the side, so her whole face is clearly visible. She stares down at the pregnant belly in disbelief: eyes wide, eyebrows raised, mouth a little open, one hand half raised with the palm up. The pregnant woman looks back at her with the same calm little smile. Keep the pregnant woman, her pose, the yard, the fence, the plants, the house, the lighting and the framing exactly as they are in the first image. No text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "prompt": "Cutscene footage from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Same game engine look, same warm afternoon sunlight, in-game facial animation. The camera stays where it is for the whole shot with only a very slight handheld drift. No cuts, no zoom.\n0 to 1.5 seconds: the heavily pregnant blonde woman in the white knotted top and denim shorts stands by the chain-link fence, one hand on her lower back, the other slowly rubbing her round belly. She looks off to the right.\n1.5 to 4 seconds: a second woman walks into the frame from the right at a relaxed pace. She has shoulder-length dark wavy hair and looks and is dressed exactly as in the end frame. She glances at the blonde woman, then her eyes drop to the pregnant belly and she stops short two steps away.\n4 to 5 seconds: she stares at the belly, eyes wide, eyebrows up, and lifts both hands with the palms up.\nAt exactly 5 seconds the dark-haired woman says, stunned and loud, \"What the fuck?\" She finishes by 6.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only.\n6.2 to 8 seconds: the pregnant woman gives a small shrug and a calm little smile and pats her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. No game HUD, no text, no captions, no subtitles. Sound: footsteps on sandy ground, the one spoken line, birds, a light breeze and distant traffic.",
+     "promptFile": "prompts/A10_mandy_v1.txt"
+    },
+    {
+     "key": "A10_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A10_magi2_1_1080p.mp4",
+     "poster": "posters/A10_magi2_1_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 8842466,
+     "route": "native 1080p",
+     "review": "As generated. MAGI-2 refused the prompt with the real line (flagged, credits refunded), so this take says \"What the hell?\" at 5.0 to 5.8 seconds. Lucia walks in at 1.5 seconds facing the camera three-quarters on, sees the belly, stops, lifts both hands and says the line. Mandy keeps a calm smile and does not shrug.",
+     "cost": "20 credits (8 seconds, native 1080p)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A10_mandy_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a reference image of Mandy supplied by the team (not shown here): she is made heavily pregnant, the two men are removed and the letterbox bars are filled in.",
+       "platePrompt": "Edit this image. Keep the same photorealistic open-world video game cutscene look, and keep the same woman exactly: same face, same wavy dark-blonde hair, same white knotted crop top with the black strap, same denim shorts, same bracelets and wrist tattoo. Keep the same yard exactly: the chain-link fence, the potted plants, the owl statue, the yellow wooden house on the left, the palm tree, the yellow flowering tree, the red car behind the fence, and the same warm sunny lighting.\nChange 1: she is now heavily pregnant, about eight months. She has a large round pregnant belly between the knotted top and the shorts. Her right hand rests on top of the belly and her left hand supports her lower back. She stands relaxed and looks toward the right side of the frame with a calm little smile.\nChange 2: remove the large man in the white tank top from the right foreground completely, and remove the man standing by the house in the background. Fill the right side with the continuation of the same yard: fence, plants, sandy ground and the street beyond. The right third of the frame is empty ground, so another person could walk in from the right.\nChange 3: remove the black bars at the top and bottom. The picture fills the whole 16:9 frame.\nNo text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_plate.txt"
+      },
+      {
+       "file": "assets/A10_mandy_end.jpg",
+       "role": "End frame",
+       "note": "The start frame with Lucia added (Nano Banana 2.1), using her look from the cut at 1:13.",
+       "platePrompt": "Edit the first image by adding one person and changing nothing else. Add the woman from the second image as a character of the same photorealistic video game, keeping her face, her shoulder-length dark wavy hair, her orange triangle bikini top, her off-white gym shorts with a red side stripe and her grey canvas sneakers. She has just walked in from the right and now stands in the right third of the frame, two steps away from the pregnant woman, at the same distance from the camera and the same scale as her, lit by the same sun. Her body is turned toward the pregnant woman and she is seen from the front and slightly from the side, so her whole face is clearly visible. She stares down at the pregnant belly in disbelief: eyes wide, eyebrows raised, mouth a little open, one hand half raised with the palm up. The pregnant woman looks back at her with the same calm little smile. Keep the pregnant woman, her pose, the yard, the fence, the plants, the house, the lighting and the framing exactly as they are in the first image. No text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "prompt": "Cutscene footage from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Same game engine look, same warm afternoon sunlight, in-game facial animation. The camera stays where it is for the whole shot with only a very slight handheld drift. No cuts, no zoom.\n0 to 1.5 seconds: the heavily pregnant blonde woman in the white knotted top and denim shorts stands by the chain-link fence, one hand on her lower back, the other slowly rubbing her round belly. She looks off to the right.\n1.5 to 4 seconds: a second woman walks into the frame from the right at a relaxed pace. She has shoulder-length dark wavy hair and looks and is dressed exactly as in the end frame. She glances at the blonde woman, then her eyes drop to the pregnant belly and she stops short two steps away.\n4 to 5 seconds: she stares at the belly, eyes wide, eyebrows up, and lifts both hands with the palms up.\nAt exactly 5 seconds the dark-haired woman says, stunned and loud, \"What the hell?\" She finishes by 6.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only.\n6.2 to 8 seconds: the pregnant woman gives a small shrug and a calm little smile and pats her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. No game HUD, no text, no captions, no subtitles. Sound: footsteps on sandy ground, the one spoken line, birds, a light breeze and distant traffic.",
+     "promptFile": "prompts/A10_mandy_v1_hell.txt"
+    },
+    {
+     "key": "A10_magi2_1reallinedubbedin_1080p",
+     "model": "MAGI-2",
+     "take": "1 (real line dubbed in)",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A10_magi2_1reallinedubbedin_1080p.mp4",
+     "poster": "posters/A10_magi2_1reallinedubbedin_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 8907248,
+     "route": "native 1080p",
+     "review": "MAGI-2 take 1 with its spoken line replaced by the \"What the fuck?\" from the Kling take, laid in at 4.97 seconds where her mouth starts. The picture is untouched. Her face is turned to the camera on the line, which the Kling take lacks. The mouth was generated saying \"hell\", so the last word does not match exactly, and the voice is the Kling take's.",
+     "cost": "No new generation (audio edit of MAGI-2 take 1)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A10_mandy_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a reference image of Mandy supplied by the team (not shown here): she is made heavily pregnant, the two men are removed and the letterbox bars are filled in.",
+       "platePrompt": "Edit this image. Keep the same photorealistic open-world video game cutscene look, and keep the same woman exactly: same face, same wavy dark-blonde hair, same white knotted crop top with the black strap, same denim shorts, same bracelets and wrist tattoo. Keep the same yard exactly: the chain-link fence, the potted plants, the owl statue, the yellow wooden house on the left, the palm tree, the yellow flowering tree, the red car behind the fence, and the same warm sunny lighting.\nChange 1: she is now heavily pregnant, about eight months. She has a large round pregnant belly between the knotted top and the shorts. Her right hand rests on top of the belly and her left hand supports her lower back. She stands relaxed and looks toward the right side of the frame with a calm little smile.\nChange 2: remove the large man in the white tank top from the right foreground completely, and remove the man standing by the house in the background. Fill the right side with the continuation of the same yard: fence, plants, sandy ground and the street beyond. The right third of the frame is empty ground, so another person could walk in from the right.\nChange 3: remove the black bars at the top and bottom. The picture fills the whole 16:9 frame.\nNo text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_plate.txt"
+      },
+      {
+       "file": "assets/A10_mandy_end.jpg",
+       "role": "End frame",
+       "note": "The start frame with Lucia added (Nano Banana 2.1), using her look from the cut at 1:13.",
+       "platePrompt": "Edit the first image by adding one person and changing nothing else. Add the woman from the second image as a character of the same photorealistic video game, keeping her face, her shoulder-length dark wavy hair, her orange triangle bikini top, her off-white gym shorts with a red side stripe and her grey canvas sneakers. She has just walked in from the right and now stands in the right third of the frame, two steps away from the pregnant woman, at the same distance from the camera and the same scale as her, lit by the same sun. Her body is turned toward the pregnant woman and she is seen from the front and slightly from the side, so her whole face is clearly visible. She stares down at the pregnant belly in disbelief: eyes wide, eyebrows raised, mouth a little open, one hand half raised with the palm up. The pregnant woman looks back at her with the same calm little smile. Keep the pregnant woman, her pose, the yard, the fence, the plants, the house, the lighting and the framing exactly as they are in the first image. No text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "prompt": "Cutscene footage from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Same game engine look, same warm afternoon sunlight, in-game facial animation. The camera stays where it is for the whole shot with only a very slight handheld drift. No cuts, no zoom.\n0 to 1.5 seconds: the heavily pregnant blonde woman in the white knotted top and denim shorts stands by the chain-link fence, one hand on her lower back, the other slowly rubbing her round belly. She looks off to the right.\n1.5 to 4 seconds: a second woman walks into the frame from the right at a relaxed pace. She has shoulder-length dark wavy hair and looks and is dressed exactly as in the end frame. She glances at the blonde woman, then her eyes drop to the pregnant belly and she stops short two steps away.\n4 to 5 seconds: she stares at the belly, eyes wide, eyebrows up, and lifts both hands with the palms up.\nAt exactly 5 seconds the dark-haired woman says, stunned and loud, \"What the hell?\" She finishes by 6.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only.\n6.2 to 8 seconds: the pregnant woman gives a small shrug and a calm little smile and pats her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. No game HUD, no text, no captions, no subtitles. Sound: footsteps on sandy ground, the one spoken line, birds, a light breeze and distant traffic.",
+     "promptFile": "prompts/A10_mandy_v1_hell.txt"
+    },
+    {
+     "key": "A10_seedance25_v1_1080p",
+     "model": "Seedance 2.5",
+     "take": "v1",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A10_seedance25_v1_1080p.mp4",
+     "poster": "posters/A10_seedance25_v1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 7860302,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "As generated, scaled from 480p to 1080p on this machine. Seedance refused the prompt with the real line (flagged, credits refunded), so this take says \"What the hell?!\" at 5.0 to 6.0 seconds. Lucia walks in at 2.5 seconds, looks down at the belly, lifts her hands and says the line. The Higgsfield upscaler refused this clip (flagged, credits refunded), so there is no sharpened 1080p version: a native 720p render would cost 56 credits and a native 1080p render 128.",
+     "cost": "24 credits at 480p",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A10_mandy_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a reference image of Mandy supplied by the team (not shown here): she is made heavily pregnant, the two men are removed and the letterbox bars are filled in.",
+       "platePrompt": "Edit this image. Keep the same photorealistic open-world video game cutscene look, and keep the same woman exactly: same face, same wavy dark-blonde hair, same white knotted crop top with the black strap, same denim shorts, same bracelets and wrist tattoo. Keep the same yard exactly: the chain-link fence, the potted plants, the owl statue, the yellow wooden house on the left, the palm tree, the yellow flowering tree, the red car behind the fence, and the same warm sunny lighting.\nChange 1: she is now heavily pregnant, about eight months. She has a large round pregnant belly between the knotted top and the shorts. Her right hand rests on top of the belly and her left hand supports her lower back. She stands relaxed and looks toward the right side of the frame with a calm little smile.\nChange 2: remove the large man in the white tank top from the right foreground completely, and remove the man standing by the house in the background. Fill the right side with the continuation of the same yard: fence, plants, sandy ground and the street beyond. The right third of the frame is empty ground, so another person could walk in from the right.\nChange 3: remove the black bars at the top and bottom. The picture fills the whole 16:9 frame.\nNo text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_plate.txt"
+      },
+      {
+       "file": "assets/A10_mandy_end.jpg",
+       "role": "End frame",
+       "note": "The start frame with Lucia added (Nano Banana 2.1), using her look from the cut at 1:13.",
+       "platePrompt": "Edit the first image by adding one person and changing nothing else. Add the woman from the second image as a character of the same photorealistic video game, keeping her face, her shoulder-length dark wavy hair, her orange triangle bikini top, her off-white gym shorts with a red side stripe and her grey canvas sneakers. She has just walked in from the right and now stands in the right third of the frame, two steps away from the pregnant woman, at the same distance from the camera and the same scale as her, lit by the same sun. Her body is turned toward the pregnant woman and she is seen from the front and slightly from the side, so her whole face is clearly visible. She stares down at the pregnant belly in disbelief: eyes wide, eyebrows raised, mouth a little open, one hand half raised with the palm up. The pregnant woman looks back at her with the same calm little smile. Keep the pregnant woman, her pose, the yard, the fence, the plants, the house, the lighting and the framing exactly as they are in the first image. No text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "original": {
+      "file": "clips/A10_seedance25_v1_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 2541567
+     },
+     "prompt": "Cutscene footage from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Same game engine look, same warm afternoon sunlight, in-game facial animation. The camera stays where it is for the whole shot with only a very slight handheld drift. No cuts, no zoom.\n0 to 1.5 seconds: the heavily pregnant blonde woman in the white knotted top and denim shorts stands by the chain-link fence, one hand on her lower back, the other slowly rubbing her round belly. She looks off to the right.\n1.5 to 4 seconds: a second woman walks into the frame from the right at a relaxed pace. She has shoulder-length dark wavy hair and looks and is dressed exactly as in the end frame. She glances at the blonde woman, then her eyes drop to the pregnant belly and she stops short two steps away.\n4 to 5 seconds: she stares at the belly, eyes wide, eyebrows up, and lifts both hands with the palms up.\nAt exactly 5 seconds the dark-haired woman says, stunned and loud, \"What the hell?\" She finishes by 6.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only.\n6.2 to 8 seconds: the pregnant woman gives a small shrug and a calm little smile and pats her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. No game HUD, no text, no captions, no subtitles. Sound: footsteps on sandy ground, the one spoken line, birds, a light breeze and distant traffic.",
+     "promptFile": "prompts/A10_mandy_v1_hell.txt"
+    },
+    {
+     "key": "A10_seedance25_v1reallinedubbedin_1080p",
+     "model": "Seedance 2.5",
+     "take": "v1 (real line dubbed in)",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A10_seedance25_v1reallinedubbedin_1080p.mp4",
+     "poster": "posters/A10_seedance25_v1reallinedubbedin_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 7920937,
+     "route": "native 1080p",
+     "review": "Seedance v1 with its spoken line replaced by the \"What the fuck?\" from the Kling take, slowed 15 percent to cover her mouth movement from 5.0 to 5.9 seconds. The picture is the 480p render scaled to 1080p on this machine, so it is soft.",
+     "cost": "No new generation (audio edit of Seedance v1)",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A10_mandy_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a reference image of Mandy supplied by the team (not shown here): she is made heavily pregnant, the two men are removed and the letterbox bars are filled in.",
+       "platePrompt": "Edit this image. Keep the same photorealistic open-world video game cutscene look, and keep the same woman exactly: same face, same wavy dark-blonde hair, same white knotted crop top with the black strap, same denim shorts, same bracelets and wrist tattoo. Keep the same yard exactly: the chain-link fence, the potted plants, the owl statue, the yellow wooden house on the left, the palm tree, the yellow flowering tree, the red car behind the fence, and the same warm sunny lighting.\nChange 1: she is now heavily pregnant, about eight months. She has a large round pregnant belly between the knotted top and the shorts. Her right hand rests on top of the belly and her left hand supports her lower back. She stands relaxed and looks toward the right side of the frame with a calm little smile.\nChange 2: remove the large man in the white tank top from the right foreground completely, and remove the man standing by the house in the background. Fill the right side with the continuation of the same yard: fence, plants, sandy ground and the street beyond. The right third of the frame is empty ground, so another person could walk in from the right.\nChange 3: remove the black bars at the top and bottom. The picture fills the whole 16:9 frame.\nNo text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_plate.txt"
+      },
+      {
+       "file": "assets/A10_mandy_end.jpg",
+       "role": "End frame",
+       "note": "The start frame with Lucia added (Nano Banana 2.1), using her look from the cut at 1:13.",
+       "platePrompt": "Edit the first image by adding one person and changing nothing else. Add the woman from the second image as a character of the same photorealistic video game, keeping her face, her shoulder-length dark wavy hair, her orange triangle bikini top, her off-white gym shorts with a red side stripe and her grey canvas sneakers. She has just walked in from the right and now stands in the right third of the frame, two steps away from the pregnant woman, at the same distance from the camera and the same scale as her, lit by the same sun. Her body is turned toward the pregnant woman and she is seen from the front and slightly from the side, so her whole face is clearly visible. She stares down at the pregnant belly in disbelief: eyes wide, eyebrows raised, mouth a little open, one hand half raised with the palm up. The pregnant woman looks back at her with the same calm little smile. Keep the pregnant woman, her pose, the yard, the fence, the plants, the house, the lighting and the framing exactly as they are in the first image. No text, no game HUD, no watermark.",
+       "platePromptFile": "prompts/A10_mandy_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "prompt": "Cutscene footage from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Same game engine look, same warm afternoon sunlight, in-game facial animation. The camera stays where it is for the whole shot with only a very slight handheld drift. No cuts, no zoom.\n0 to 1.5 seconds: the heavily pregnant blonde woman in the white knotted top and denim shorts stands by the chain-link fence, one hand on her lower back, the other slowly rubbing her round belly. She looks off to the right.\n1.5 to 4 seconds: a second woman walks into the frame from the right at a relaxed pace. She has shoulder-length dark wavy hair and looks and is dressed exactly as in the end frame. She glances at the blonde woman, then her eyes drop to the pregnant belly and she stops short two steps away.\n4 to 5 seconds: she stares at the belly, eyes wide, eyebrows up, and lifts both hands with the palms up.\nAt exactly 5 seconds the dark-haired woman says, stunned and loud, \"What the hell?\" She finishes by 6.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only.\n6.2 to 8 seconds: the pregnant woman gives a small shrug and a calm little smile and pats her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. No game HUD, no text, no captions, no subtitles. Sound: footsteps on sandy ground, the one spoken line, birds, a light breeze and distant traffic.",
+     "promptFile": "prompts/A10_mandy_v1_hell.txt"
     }
    ]
   }
