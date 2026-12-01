@@ -1829,18 +1829,184 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
-     "key": "A9_magi2_1_1080p",
+     "key": "A9_attheirhousethreeshots_magi2_shot1_1080p",
+     "model": "MAGI-2",
+     "take": "shot 1",
+     "variant": "At their house (three shots)",
+     "status": "pick",
+     "file": "clips/A9_attheirhousethreeshots_magi2_shot1_1080p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_magi2_shot1_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 16008352,
+     "route": "native 1080p",
+     "review": "Native 1080p. For 9:02 to 9:10 of the cut: \"our house is literally right there... I'm just gonna break into the house.\" He stands looking at the house, jogs across the court past the palms and the sphere planter, goes up the steps and puts a hand on the black front door. The house is built from the team's three photos. The minimap stays to the last frame and scrolls as he moves.",
+     "cost": "20 credits plus 6 for the still and two HUD fixes (a first take, where he ran through the planter, cost another 20)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A9_house_ext_start.jpg",
+       "role": "Start frame (shot 1)",
+       "note": "Generated still (Nano Banana 2.1): the twins' house rebuilt as an in-game location from three photos the team supplied (kept off this page), with the game character and HUD taken from the real frame. A coloured bar the image model added under the minimap was removed with ffmpeg, because the real HUD has none.",
+       "platePrompt": "Create a third-person gameplay screenshot from the same photorealistic open-world video game as the first image, with the same game-engine look, the same player character seen from behind (short dark hair, olive green t-shirt, camouflage trousers) and the same HUD in the same positions (compass at top, minimap bottom-left). Replace the location: he now stands on the grey paver motor court of the modern mansion shown in the second and third images, about fifteen metres from its front entrance, facing it, with the game camera a few metres behind him. Reproduce that house faithfully as an in-game building: two storeys, flat roofs with white fascia, grey stucco and stacked-stone walls, glass balcony railings, the tall recessed entrance with its big black pivot front door and glass sidelights at the top of a few wide steps, the two tall date palms and the round stone planter with dark sphere sculptures in the middle of the court, and the garage wings with dark glass garage doors on both sides. Sunny Southern California afternoon light, blue sky with a few clouds, hills in the distance. No people other than the player, no cars, no text other than the HUD.",
+       "platePromptFile": "prompts/A9_house_ext_plate.txt"
+      },
+      {
+       "file": "assets/A9_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 8:40 with the caption removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the bottom-left corner and fill that area with the scene behind it: the light blue clapboard wall, the grey porch decking and the pale semi-transparent minimap panel of the game HUD. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind standing at the closed white front door (short hair, olive green t-shirt, camouflage trousers), the light blue wooden house, the red parrot wall decoration, the hanging flower basket, the mailbox, the porch post and white railing, the sunny yard and fence, and the compass at the top.",
+       "platePromptFile": "prompts/A9_plate.txt"
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A sunny afternoon on the paver motor court of a modern hillside mansion. The player, a man in an olive green t-shirt and camouflage trousers, faces the house. Same game engine look with in-game animation. The house, the two palms, the round planter and the HUD stay exactly as they are in the start frame.\n0 to 3 seconds: he stands looking up at the house while the game camera drifts slowly around his shoulder.\n3 to 8 seconds: he jogs across the court toward the front entrance. He passes to the left of the round stone planter with the two palms and the sphere sculptures, keeping to the paving the whole way: he never steps onto the planter and never runs through it. He goes up the wide steps to the big black front door and puts his hand on it. The camera follows behind him at the same distance.\nOne continuous shot, no cuts. The game HUD (compass at top, translucent minimap in the bottom-left corner) stays fixed on screen from the first frame to the last. No other people, no added text or captions. Sound: footsteps on stone pavers, birds, a light breeze, a distant city hum.",
+     "promptFile": "prompts/A9_s1_exterior_v2.txt"
+    },
+    {
+     "key": "A9_attheirhousethreeshots_magi2_shot2_1080p",
+     "model": "MAGI-2",
+     "take": "shot 2",
+     "variant": "At their house (three shots)",
+     "status": "pick",
+     "file": "clips/A9_attheirhousethreeshots_magi2_shot2_1080p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_magi2_shot2_1080p.jpg",
+     "seconds": 10.0,
+     "res": "1920x1080",
+     "bytes": 10809821,
+     "route": "native 1080p",
+     "review": "Native 1080p. For 9:10 to 9:21 of the cut: \"we even have our ring lights and camera here... Sean's snakeskin high heel boots right there on the ground.\" He steps into the doorway and looks across the two ring lights and the camera, then the camera tilts down to the snakeskin boots and he crouches by them. The entrance hall is invented, because there was no interior reference. His hair reads lighter here than in shots 1 and 3.",
+     "cost": "25 credits plus 2 for the still",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A9_foyer_start.jpg",
+       "role": "Start frame (shot 2)",
+       "note": "Generated still (Nano Banana 2.1) from the exterior still: the open front door and an entrance hall with two ring lights, a camera and snakeskin boots. The hall is invented, since no interior reference was supplied.",
+       "platePrompt": "Create the next third-person gameplay screenshot from the same photorealistic open-world video game as the first image, with the same game-engine look, the same player character (short dark hair, olive green t-shirt, camouflage trousers) and the same HUD in the same positions. He now stands in the open front doorway of the same modern mansion, the big black pivot door swung open beside him, seen from behind with the game camera just over his right shoulder, looking into the bright entrance hall: polished pale stone floor, white walls, a floating staircase with a glass railing, daylight from tall windows. Set up in the hall, facing the door, are two ring lights on tripods and a video camera on a tripod, as if a shoot is ready to start. On the floor a few steps inside, clearly visible in the lower middle of the frame, lies a pair of snakeskin-pattern high-heeled boots, one standing and one tipped over. No other people. No text other than the HUD.",
+       "platePromptFile": "prompts/A9_foyer_plate.txt"
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. The player, a man in an olive green t-shirt and camouflage trousers, stands in the open front doorway of a modern mansion, seen from behind over his right shoulder, looking into the bright entrance hall where two ring lights and a video camera stand on tripods and a pair of snakeskin high-heeled boots lies on the floor. Same game engine look with in-game animation. The hall and everything in it stay exactly as in the start frame.\n0 to 1 second: he pushes the big black door fully open and steps onto the threshold.\n1 to 4.5 seconds: he looks from one ring light to the other and then at the video camera on its tripod. The game camera pans slowly across them with him.\n4.5 to 10 seconds: he looks down. The camera tilts down and moves in on the pair of snakeskin high-heeled boots on the floor, which fill the middle of the frame, and he crouches beside them to look.\nOne continuous shot, no cuts. The game HUD stays fixed on screen. No other people, no added text or captions. Sound: the heavy door swinging, footsteps on stone, a quiet room tone, birds outside.",
+     "promptFile": "prompts/A9_s2_entrance.txt"
+    },
+    {
+     "key": "A9_attheirhousethreeshots_magi2_shot3retimed_1080p",
+     "model": "MAGI-2",
+     "take": "shot 3 (retimed)",
+     "variant": "At their house (three shots)",
+     "status": "pick",
+     "file": "clips/A9_attheirhousethreeshots_magi2_shot3retimed_1080p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_magi2_shot3retimed_1080p.jpg",
+     "seconds": 14.9,
+     "res": "1920x1080",
+     "bytes": 12590551,
+     "route": "native 1080p",
+     "review": "Shot 3 with two sections sped up by about 20 percent so its beats land on the cut's audio when it starts at 9:20.7: the question at 4.2 seconds, the first line at 7.6, the second at 10.8 and the door at 13.7. Checked by transcribing it. Lay the cut's own audio over it: the generated voices say stand-in words.",
+     "cost": "No new generation (shot 3 retimed)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A9_twins_door_start.jpg",
+       "role": "Start frame (shot 3)",
+       "note": "Generated still (Nano Banana 2.1) from the entrance still and the twins' two-shot in the cut: both as game characters in the doorway, with YES and NO prompts bottom-right.",
+       "platePrompt": "Create a still from an in-game dialogue scene of the same photorealistic open-world video game as the first image, in the same game-engine style, lighting and colour. Camera: an over-the-shoulder shot from behind the player character (only the back of his head with short dark brown hair and his right shoulder in the olive green t-shirt are visible, out of focus, at the left edge of the frame), who stands just outside the open black front door of the same modern mansion. In the doorway, facing him, stand two young men side by side, framed from the waist up. They are the two people in the second image, turned into characters of this video game while keeping their real faces, hairstyles and builds exactly: on the left the man in the red palm-print short-sleeved shirt (slim face, tousled dark wavy hair), on the right the man in the blue palm-print short-sleeved shirt (rounder face, the same tousled dark wavy hair). No headphones, no microphones, no chairs. Behind them is the same bright entrance hall with a ring light on a tripod. In the bottom-right corner of the frame are two small white HUD button prompts in the game's style, one above the other: the word YES followed by a small round button icon with a cross in it, and below it the word NO followed by a small round button icon with a circle in it. No other text.",
+       "platePromptFile": "prompts/A9_twins_door_plate.txt"
+      },
+      {
+       "file": "assets/A9_twins_ref.jpg",
+       "role": "Likeness reference",
+       "note": "Frame from the cut at 9:40, used for the twins' faces, hair and shirts."
+      }
+     ],
+     "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The camera stays locked on this over-the-shoulder framing for the whole shot. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look with in-game facial animation.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\n4 to 5 seconds: the brother in red leans forward and asks, \"Are you subscribed?\"\n5 to 7.5 seconds: they wait for his answer with raised eyebrows. At 6.5 seconds the player slowly shakes his head.\n7.5 to 11 seconds: both brothers point at him and say together, long and drawn out, \"Ohhh, you messed uuuup!\"\n11 to 13.7 seconds: both point past him toward the street and shout, \"Get the heck out of here now!\"\n13.7 to 16 seconds: they step back inside and slam the big black door shut in his face. He stays standing there, facing the closed door.\nThe two small HUD prompts YES and NO in the bottom-right corner stay fixed on screen until second 7.5 and then disappear. One continuous shot, no cuts, no added text, captions or subtitles. Sound: the two voices, a heavy door slam, birds and a light breeze.",
+     "promptFile": "prompts/A9_s3_twins.txt"
+    },
+    {
+     "key": "A9_attheirhousethreeshots_magi2_allthreejoined_1080p",
+     "model": "MAGI-2",
+     "take": "all three joined",
+     "variant": "At their house (three shots)",
+     "status": "alt",
+     "file": "clips/A9_attheirhousethreeshots_magi2_allthreejoined_1080p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_magi2_allthreejoined_1080p.jpg",
+     "seconds": 34.2,
+     "res": "1920x1080",
+     "bytes": 40298066,
+     "route": "native 1080p",
+     "review": "The three shots joined as generated, with their generated sound, to watch the sequence in one go (34 seconds). For the edit use the three separate shots.",
+     "cost": "No new generation (three shots joined)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A9_house_ext_start.jpg",
+       "role": "Start frame (shot 1)",
+       "note": "Generated still (Nano Banana 2.1): the twins' house rebuilt as an in-game location from three photos the team supplied (kept off this page), with the game character and HUD taken from the real frame. A coloured bar the image model added under the minimap was removed with ffmpeg, because the real HUD has none.",
+       "platePrompt": "Create a third-person gameplay screenshot from the same photorealistic open-world video game as the first image, with the same game-engine look, the same player character seen from behind (short dark hair, olive green t-shirt, camouflage trousers) and the same HUD in the same positions (compass at top, minimap bottom-left). Replace the location: he now stands on the grey paver motor court of the modern mansion shown in the second and third images, about fifteen metres from its front entrance, facing it, with the game camera a few metres behind him. Reproduce that house faithfully as an in-game building: two storeys, flat roofs with white fascia, grey stucco and stacked-stone walls, glass balcony railings, the tall recessed entrance with its big black pivot front door and glass sidelights at the top of a few wide steps, the two tall date palms and the round stone planter with dark sphere sculptures in the middle of the court, and the garage wings with dark glass garage doors on both sides. Sunny Southern California afternoon light, blue sky with a few clouds, hills in the distance. No people other than the player, no cars, no text other than the HUD.",
+       "platePromptFile": "prompts/A9_house_ext_plate.txt"
+      },
+      {
+       "file": "assets/A9_foyer_start.jpg",
+       "role": "Start frame (shot 2)",
+       "note": "Generated still (Nano Banana 2.1) from the exterior still: the open front door and an entrance hall with two ring lights, a camera and snakeskin boots. The hall is invented, since no interior reference was supplied.",
+       "platePrompt": "Create the next third-person gameplay screenshot from the same photorealistic open-world video game as the first image, with the same game-engine look, the same player character (short dark hair, olive green t-shirt, camouflage trousers) and the same HUD in the same positions. He now stands in the open front doorway of the same modern mansion, the big black pivot door swung open beside him, seen from behind with the game camera just over his right shoulder, looking into the bright entrance hall: polished pale stone floor, white walls, a floating staircase with a glass railing, daylight from tall windows. Set up in the hall, facing the door, are two ring lights on tripods and a video camera on a tripod, as if a shoot is ready to start. On the floor a few steps inside, clearly visible in the lower middle of the frame, lies a pair of snakeskin-pattern high-heeled boots, one standing and one tipped over. No other people. No text other than the HUD.",
+       "platePromptFile": "prompts/A9_foyer_plate.txt"
+      },
+      {
+       "file": "assets/A9_twins_door_start.jpg",
+       "role": "Start frame (shot 3)",
+       "note": "Generated still (Nano Banana 2.1) from the entrance still and the twins' two-shot in the cut: both as game characters in the doorway, with YES and NO prompts bottom-right.",
+       "platePrompt": "Create a still from an in-game dialogue scene of the same photorealistic open-world video game as the first image, in the same game-engine style, lighting and colour. Camera: an over-the-shoulder shot from behind the player character (only the back of his head with short dark brown hair and his right shoulder in the olive green t-shirt are visible, out of focus, at the left edge of the frame), who stands just outside the open black front door of the same modern mansion. In the doorway, facing him, stand two young men side by side, framed from the waist up. They are the two people in the second image, turned into characters of this video game while keeping their real faces, hairstyles and builds exactly: on the left the man in the red palm-print short-sleeved shirt (slim face, tousled dark wavy hair), on the right the man in the blue palm-print short-sleeved shirt (rounder face, the same tousled dark wavy hair). No headphones, no microphones, no chairs. Behind them is the same bright entrance hall with a ring light on a tripod. In the bottom-right corner of the frame are two small white HUD button prompts in the game's style, one above the other: the word YES followed by a small round button icon with a cross in it, and below it the word NO followed by a small round button icon with a circle in it. No other text.",
+       "platePromptFile": "prompts/A9_twins_door_plate.txt"
+      }
+     ],
+     "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The camera stays locked on this over-the-shoulder framing for the whole shot. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look with in-game facial animation.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\n4 to 5 seconds: the brother in red leans forward and asks, \"Are you subscribed?\"\n5 to 7.5 seconds: they wait for his answer with raised eyebrows. At 6.5 seconds the player slowly shakes his head.\n7.5 to 11 seconds: both brothers point at him and say together, long and drawn out, \"Ohhh, you messed uuuup!\"\n11 to 13.7 seconds: both point past him toward the street and shout, \"Get the heck out of here now!\"\n13.7 to 16 seconds: they step back inside and slam the big black door shut in his face. He stays standing there, facing the closed door.\nThe two small HUD prompts YES and NO in the bottom-right corner stay fixed on screen until second 7.5 and then disappear. One continuous shot, no cuts, no added text, captions or subtitles. Sound: the two voices, a heavy door slam, birds and a light breeze.",
+     "promptFile": "prompts/A9_s3_twins.txt"
+    },
+    {
+     "key": "A9_attheirhousethreeshots_magi2_shot3_1080p",
+     "model": "MAGI-2",
+     "take": "shot 3",
+     "variant": "At their house (three shots)",
+     "status": "alt",
+     "file": "clips/A9_attheirhousethreeshots_magi2_shot3_1080p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_magi2_shot3_1080p.jpg",
+     "seconds": 16.1,
+     "res": "1920x1080",
+     "bytes": 13419866,
+     "route": "native 1080p",
+     "review": "Native 1080p, 16 seconds, as generated. The twins step into the doorway and look him over, the one in red asks \"Are you subscribed?\" with YES and NO prompts bottom-right, he shakes his head, both point and say the first line drawn out, then point to the street for the second, step back and the door slams. Their faces come from the two-shot in the cut and hold for the whole shot. MAGI-2 refuses the swear word, so the lines were generated as \"Ohhh, you messed uuuup!\" and \"Get the heck out of here now!\". As generated, the second line and the door come 0.6 and 1.2 seconds later than in the cut.",
+     "cost": "40 credits plus 2 for the still",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A9_twins_door_start.jpg",
+       "role": "Start frame (shot 3)",
+       "note": "Generated still (Nano Banana 2.1) from the entrance still and the twins' two-shot in the cut: both as game characters in the doorway, with YES and NO prompts bottom-right.",
+       "platePrompt": "Create a still from an in-game dialogue scene of the same photorealistic open-world video game as the first image, in the same game-engine style, lighting and colour. Camera: an over-the-shoulder shot from behind the player character (only the back of his head with short dark brown hair and his right shoulder in the olive green t-shirt are visible, out of focus, at the left edge of the frame), who stands just outside the open black front door of the same modern mansion. In the doorway, facing him, stand two young men side by side, framed from the waist up. They are the two people in the second image, turned into characters of this video game while keeping their real faces, hairstyles and builds exactly: on the left the man in the red palm-print short-sleeved shirt (slim face, tousled dark wavy hair), on the right the man in the blue palm-print short-sleeved shirt (rounder face, the same tousled dark wavy hair). No headphones, no microphones, no chairs. Behind them is the same bright entrance hall with a ring light on a tripod. In the bottom-right corner of the frame are two small white HUD button prompts in the game's style, one above the other: the word YES followed by a small round button icon with a cross in it, and below it the word NO followed by a small round button icon with a circle in it. No other text.",
+       "platePromptFile": "prompts/A9_twins_door_plate.txt"
+      },
+      {
+       "file": "assets/A9_twins_ref.jpg",
+       "role": "Likeness reference",
+       "note": "Frame from the cut at 9:40, used for the twins' faces, hair and shirts."
+      }
+     ],
+     "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The camera stays locked on this over-the-shoulder framing for the whole shot. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look with in-game facial animation.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\n4 to 5 seconds: the brother in red leans forward and asks, \"Are you subscribed?\"\n5 to 7.5 seconds: they wait for his answer with raised eyebrows. At 6.5 seconds the player slowly shakes his head.\n7.5 to 11 seconds: both brothers point at him and say together, long and drawn out, \"Ohhh, you messed uuuup!\"\n11 to 13.7 seconds: both point past him toward the street and shout, \"Get the heck out of here now!\"\n13.7 to 16 seconds: they step back inside and slam the big black door shut in his face. He stays standing there, facing the closed door.\nThe two small HUD prompts YES and NO in the bottom-right corner stay fixed on screen until second 7.5 and then disappear. One continuous shot, no cuts, no added text, captions or subtitles. Sound: the two voices, a heavy door slam, birds and a light breeze.",
+     "promptFile": "prompts/A9_s3_twins.txt"
+    },
+    {
+     "key": "A9_earliertakesbluehousefromthecut_magi2_1_1080p",
      "model": "MAGI-2",
      "take": "1",
-     "variant": "",
-     "status": "pick",
-     "file": "clips/A9_magi2_1_1080p.mp4",
-     "poster": "posters/A9_magi2_1_1080p.jpg",
+     "variant": "Earlier takes (blue house from the cut)",
+     "status": "alt",
+     "file": "clips/A9_earliertakesbluehousefromthecut_magi2_1_1080p.mp4",
+     "poster": "posters/A9_earliertakesbluehousefromthecut_magi2_1_1080p.jpg",
      "seconds": 12.2,
      "res": "1920x1080",
      "bytes": 9320046,
      "route": "native 1080p",
-     "review": "Native 1080p. He knocks, the door opens, the twins step out in the red and blue shirts, the one in red leans in, both point at him, they go back in and the door shuts. The camera keeps the wide gameplay framing the whole time. MAGI-2's filter refused the prompt with the swear word in it, so the second line was written as \"Oh, you messed uuup!\" and needs dubbing. The spoken lines have not been listened to.",
+     "review": "Native 1080p. He knocks, the door opens, the twins step out in the red and blue shirts, the one in red leans in, both point at him, they go back in and the door shuts. The camera keeps the wide gameplay framing the whole time. MAGI-2's filter refused the prompt with the swear word in it, so the second line was written as \"Oh, you messed uuup!\" and needs dubbing. The spoken lines have not been listened to. Superseded by the three shots at their real house, with their faces and the lines from the cut.",
      "cost": "30 credits",
      "fps": "25",
      "assets": [
@@ -1861,13 +2027,13 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A9_v3.txt"
     },
     {
-     "key": "A9_magi2_2_1080p",
+     "key": "A9_earliertakesbluehousefromthecut_magi2_2_1080p",
      "model": "MAGI-2",
      "take": "2",
-     "variant": "",
+     "variant": "Earlier takes (blue house from the cut)",
      "status": "alt",
-     "file": "clips/A9_magi2_2_1080p.mp4",
-     "poster": "posters/A9_magi2_2_1080p.jpg",
+     "file": "clips/A9_earliertakesbluehousefromthecut_magi2_2_1080p.mp4",
+     "poster": "posters/A9_earliertakesbluehousefromthecut_magi2_2_1080p.jpg",
      "seconds": 8.1,
      "res": "1920x1080",
      "bytes": 6056952,
@@ -1900,13 +2066,13 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A9_v4_doorway.txt"
     },
     {
-     "key": "A9_seedance25_v2_480p",
+     "key": "A9_earliertakesbluehousefromthecut_seedance25_v2_480p",
      "model": "Seedance 2.5",
      "take": "v2",
-     "variant": "",
+     "variant": "Earlier takes (blue house from the cut)",
      "status": "alt",
-     "file": "clips/A9_seedance25_v2_480p.mp4",
-     "poster": "posters/A9_seedance25_v2_480p.jpg",
+     "file": "clips/A9_earliertakesbluehousefromthecut_seedance25_v2_480p.mp4",
+     "poster": "posters/A9_earliertakesbluehousefromthecut_seedance25_v2_480p.jpg",
      "seconds": 12.0,
      "res": "854x480",
      "bytes": 4445714,
@@ -1932,13 +2098,13 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A9_v2.txt"
     },
     {
-     "key": "A9_seedance25_v1_480p",
+     "key": "A9_earliertakesbluehousefromthecut_seedance25_v1_480p",
      "model": "Seedance 2.5",
      "take": "v1",
-     "variant": "",
+     "variant": "Earlier takes (blue house from the cut)",
      "status": "rejected",
-     "file": "clips/A9_seedance25_v1_480p.mp4",
-     "poster": "posters/A9_seedance25_v1_480p.jpg",
+     "file": "clips/A9_earliertakesbluehousefromthecut_seedance25_v1_480p.mp4",
+     "poster": "posters/A9_earliertakesbluehousefromthecut_seedance25_v1_480p.jpg",
      "seconds": 12.0,
      "res": "854x480",
      "bytes": 4797529,
