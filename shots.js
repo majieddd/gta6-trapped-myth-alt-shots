@@ -413,20 +413,52 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
-     "key": "A5_hekillsit_seedance25_v5_480p",
-     "model": "Seedance 2.5",
-     "take": "v5",
+     "key": "A5_hekillsit_magi2_2_1080p",
+     "model": "MAGI-2",
+     "take": "2",
      "variant": "He kills it",
      "status": "pick",
-     "file": "clips/A5_hekillsit_seedance25_v5_480p.mp4",
-     "poster": "posters/A5_hekillsit_seedance25_v5_480p.jpg",
-     "seconds": 8.0,
-     "res": "854x480",
-     "bytes": 8204095,
-     "route": "native 480p",
-     "review": "Opens on the real lead-in frame, it rises, he fires, it drops to its knees, falls and lies still.",
-     "cost": "",
-     "fps": "24",
+     "file": "clips/A5_hekillsit_magi2_2_1080p.mp4",
+     "poster": "posters/A5_hekillsit_magi2_2_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 17449573,
+     "route": "native 1080p",
+     "review": "Native 1080p, with a stricter description of the creature. Opens on the real lead-in frame, it rises and roars, he fires, it sinks to its knees, falls and lies still in the mud while he keeps the pistol on it. The HUD holds. A shaggy reddish-brown figure with a pointed head, closer to a bigfoot, though its face and bare chest are still ape-like.",
+     "cost": "20 credits",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2 seconds: he pushes forward through the mangroves and the camera follows behind him. As he passes the last trees a small clearing comes into view, where a low yellow-green mist hangs over the mud and a bigfoot (sasquatch) crouches side-on to him over a dead deer. The bigfoot is a tall, lean, man-shaped creature about two and a half metres tall with human proportions, long legs and a narrow waist, covered head to toe in long, shaggy, matted reddish-brown hair that hangs off its arms and shoulders, with a pointed cone-shaped head and a flat face mostly hidden by hair. It stands and walks fully upright like a very tall man in a fur suit. It is not a gorilla and not an orangutan: no broad barrel chest, no bare black face, no knuckle-walking.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature, still facing him, staggers backward with each hit.\n6 to 8 seconds: the creature does not run away. It drops to its knees right where it stands, falls face down in the mud with a heavy splash and lies completely still, dead. He keeps the pistol trained on the body and walks up to it slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
+     "promptFile": "prompts/A5_v6_kill.txt"
+    },
+    {
+     "key": "A5_hekillsit_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "He kills it",
+     "status": "alt",
+     "file": "clips/A5_hekillsit_magi2_1_1080p.mp4",
+     "poster": "posters/A5_hekillsit_magi2_1_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 17577184,
+     "route": "native 1080p",
+     "review": "Native 1080p. Opens on the real lead-in frame, it rises, he fires, it drops to its knees and falls face down by the deer while he keeps the pistol on it. The HUD holds. The creature reads as a black gorilla standing upright, not a bigfoot. Higgsfield held this result behind a rights confirmation before releasing it.",
+     "cost": "20 credits",
+     "fps": "25",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -509,6 +541,38 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A5_v3_kill.txt"
     },
     {
+     "key": "A5_hekillsit_seedance25_v5_480p",
+     "model": "Seedance 2.5",
+     "take": "v5",
+     "variant": "He kills it",
+     "status": "alt",
+     "file": "clips/A5_hekillsit_seedance25_v5_480p.mp4",
+     "poster": "posters/A5_hekillsit_seedance25_v5_480p.jpg",
+     "seconds": 8.0,
+     "res": "854x480",
+     "bytes": 8204095,
+     "route": "native 480p",
+     "review": "Opens on the real lead-in frame, it rises, he fires, it drops to its knees, falls and lies still.",
+     "cost": "",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2 seconds: he pushes forward through the mangroves and the camera follows behind him. As he passes the last trees a small clearing comes into view, where a low yellow-green mist hangs over the mud and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature, still facing him, staggers backward with each hit.\n6 to 8 seconds: the creature does not run away. It drops to its knees right where it stands, falls face down in the mud with a heavy splash and lies completely still, dead. He keeps the pistol trained on the body and walks up to it slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
+     "promptFile": "prompts/A5_v5_kill.txt"
+    },
+    {
      "key": "A5_hekillsit_seedance25_v2_480p",
      "model": "Seedance 2.5",
      "take": "v2",
@@ -541,20 +605,20 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A5_v2_kill.txt"
     },
     {
-     "key": "A5_itgetsaway_seedance25_v4_1080p",
-     "model": "Seedance 2.5",
-     "take": "v4",
+     "key": "A5_itgetsaway_magi2_2_1080p",
+     "model": "MAGI-2",
+     "take": "2",
      "variant": "It gets away",
      "status": "pick",
-     "file": "clips/A5_itgetsaway_seedance25_v4_1080p.mp4",
-     "poster": "posters/A5_itgetsaway_seedance25_v4_1080p.jpg",
-     "seconds": 8.0,
+     "file": "clips/A5_itgetsaway_magi2_2_1080p.mp4",
+     "poster": "posters/A5_itgetsaway_magi2_2_1080p.jpg",
+     "seconds": 8.1,
      "res": "1920x1080",
-     "bytes": 20772537,
-     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
-     "review": "Opens on the real lead-in frame, the clearing comes into view, it rises and roars, he fires, it runs off. This take was made with the kill prompt, but the creature flees, so it serves as the true-to-game ending.",
-     "cost": "",
-     "fps": "24",
+     "bytes": 15604548,
+     "route": "native 1080p",
+     "review": "Native 1080p, with a stricter description of the creature. Opens on the real lead-in frame, the clearing and the mist come into view, it rises from the deer and roars, he fires and a hit sparks on its chest, it turns and runs off upright into the mist. The HUD holds. The creature is now a shaggy reddish-brown figure with a pointed head, closer to a bigfoot, though its face and bare chest are still ape-like.",
+     "cost": "20 credits",
+     "fps": "25",
      "assets": [
       {
        "file": "assets/A5_start.jpg",
@@ -569,13 +633,40 @@ window.ALT_SHOTS = {
        "note": "The real frame from the cut at 4:49."
       }
      ],
-     "original": {
-      "file": "clips/A5_itgetsaway_seedance25_v4_480p_original.mp4",
-      "label": "480p original",
-      "bytes": 8449922
-     },
-     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2 seconds: he pushes forward through the mangroves and the camera follows behind him. As he passes the last trees a small clearing comes into view, where a low yellow-green mist hangs over the mud and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature, still facing him, staggers backward with each hit.\n6 to 8 seconds: the creature drops to its knees and falls face down in the mud with a heavy splash, and lies still. He keeps the pistol trained on it and walks up slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
-     "promptFile": "prompts/A5_v4_kill.txt"
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2 seconds: he pushes forward through the mangroves and the camera follows behind him. As he passes the last trees a small clearing comes into view, where a low yellow-green mist hangs over the mud and a bigfoot (sasquatch) crouches side-on to him over a dead deer. The bigfoot is a tall, lean, man-shaped creature about two and a half metres tall with human proportions, long legs and a narrow waist, covered head to toe in long, shaggy, matted reddish-brown hair that hangs off its arms and shoulders, with a pointed cone-shaped head and a flat face mostly hidden by hair. It stands and walks fully upright like a very tall man in a fur suit. It is not a gorilla and not an orangutan: no broad barrel chest, no bare black face, no knuckle-walking.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires four quick shots. Muzzle flashes light the trees. The bullets hit the creature's chest and do nothing to it.\n6 to 8 seconds: the creature turns and strides away fast on two long legs, arms swinging, crashing through the branches, and vanishes into the mist and trees. He lowers the pistol and stands there.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, branches snapping.",
+     "promptFile": "prompts/A5_v6_flee.txt"
+    },
+    {
+     "key": "A5_itgetsaway_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "It gets away",
+     "status": "alt",
+     "file": "clips/A5_itgetsaway_magi2_1_1080p.mp4",
+     "poster": "posters/A5_itgetsaway_magi2_1_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 16215380,
+     "route": "native 1080p",
+     "review": "Native 1080p. Opens on the real lead-in frame, the clearing comes into view, it rises, he aims and fires, it runs off and he lowers the pistol. The HUD holds. The creature reads as a black gorilla standing upright, not a bigfoot. Higgsfield held this result behind a rights confirmation before releasing it.",
+     "cost": "One of the plan's free generations (20 credits otherwise)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2 seconds: he pushes forward through the mangroves and the camera follows behind him. As he passes the last trees a small clearing comes into view, where a low yellow-green mist hangs over the mud and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires four quick shots. Muzzle flashes light the trees. The bullets hit the creature's chest and do nothing to it.\n6 to 8 seconds: the creature turns and bolts away on two legs, crashing through the branches, and vanishes into the mist and trees. He lowers the pistol and stands there.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, branches snapping.",
+     "promptFile": "prompts/A5_v4_flee.txt"
     },
     {
      "key": "A5_itgetsaway_seedance25_v3_480p",
@@ -608,6 +699,43 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he moves forward through the mangroves. Ahead in a small clearing a low yellow-green mist hangs over the mud, and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires four quick shots. Muzzle flashes light the trees. The bullets hit the creature's chest and do nothing to it.\n6 to 8 seconds: the creature turns and bolts away on two legs, crashing through the branches, and vanishes into the mist and trees. He lowers the pistol and stands there.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, branches snapping.",
      "promptFile": "prompts/A5_v3_flee.txt"
+    },
+    {
+     "key": "A5_itgetsaway_seedance25_v4_1080p",
+     "model": "Seedance 2.5",
+     "take": "v4",
+     "variant": "It gets away",
+     "status": "alt",
+     "file": "clips/A5_itgetsaway_seedance25_v4_1080p.mp4",
+     "poster": "posters/A5_itgetsaway_seedance25_v4_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 20772537,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "Opens on the real lead-in frame, the clearing comes into view, it rises and roars, he fires, it runs off. This take was made with the kill prompt, but the creature flees, so it serves as the true-to-game ending.",
+     "cost": "",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "original": {
+      "file": "clips/A5_itgetsaway_seedance25_v4_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 8449922
+     },
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2 seconds: he pushes forward through the mangroves and the camera follows behind him. As he passes the last trees a small clearing comes into view, where a low yellow-green mist hangs over the mud and a huge bigfoot (sasquatch) crouches side-on to him over a dead deer: an upright humanoid ape well over two metres tall, covered head to toe in shaggy dark brown, almost black fur, with long arms, a dark leathery face and a heavy brow. It is not an orangutan and has no cheek pads.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs, turns to face him and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature, still facing him, staggers backward with each hit.\n6 to 8 seconds: the creature drops to its knees and falls face down in the mud with a heavy splash, and lies still. He keeps the pistol trained on it and walks up slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
+     "promptFile": "prompts/A5_v4_kill.txt"
     },
     {
      "key": "A5_itgetsaway_seedance25_v1_480p",
