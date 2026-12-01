@@ -1750,6 +1750,45 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A9_v3.txt"
     },
     {
+     "key": "A9_magi2_2_1080p",
+     "model": "MAGI-2",
+     "take": "2",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A9_magi2_2_1080p.mp4",
+     "poster": "posters/A9_magi2_2_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 6056952,
+     "route": "native 1080p",
+     "review": "Likeness test, native 1080p, in an over-the-shoulder cutscene framing. The twins are built from their two-shot in the cut and keep their faces: the one in red leans in and asks, they glance at each other, both point and shout, they step back and the door slams. Still to change: the house (waiting for a reference of the real one), the exact lines (the second line was generated as \"messed\"), and the player's hair, which came out lighter than the game character's. There is no approach or knock in this shot; it is meant to follow one.",
+     "cost": "20 credits plus 2 for the still",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A9_twins_start.jpg",
+       "role": "Start frame",
+       "note": "Generated still (Nano Banana 2.1): the twins as game characters in the open doorway, built from the real house frame and their two-shot in the cut.",
+       "platePrompt": "Create a still from an in-game cutscene of a photorealistic open-world video game, in the same game-engine style, lighting and colour as the first image. Camera: an over-the-shoulder shot from behind the man in the olive green t-shirt (the player character from the first image: only the back of his head and his right shoulder are visible, out of focus, at the left edge of the frame), looking at the open white front door of the same light blue wooden house on the same sunny porch. In the open doorway stand two young men side by side, framed from the waist up, facing him. They are the two people in the second image, turned into characters of this video game while keeping their real faces, hairstyles and builds exactly: on the left the man in the red palm-print short-sleeved shirt (slim face, tousled dark wavy hair), on the right the man in the blue palm-print short-sleeved shirt (rounder face, the same tousled dark wavy hair). No headphones, no microphones, no chairs. The one in red leans forward slightly with a questioning look. No HUD, no text.",
+       "platePromptFile": "prompts/A9_twins_plate.txt"
+      },
+      {
+       "file": "assets/A9_twins_ref.jpg",
+       "role": "Likeness reference",
+       "note": "Frame from the cut at 9:40, used for the twins' faces, hair and shirts."
+      },
+      {
+       "file": "assets/A9_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 8:40 with the caption removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the yellow caption text \"MYTH #X ON TIMER\" in the bottom-left corner and fill that area with the scene behind it: the light blue clapboard wall, the grey porch decking and the pale semi-transparent minimap panel of the game HUD. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the player character seen from behind standing at the closed white front door (short hair, olive green t-shirt, camouflage trousers), the light blue wooden house, the red parrot wall decoration, the hanging flower basket, the mailbox, the porch post and white railing, the sunny yard and fence, and the compass at the top.",
+       "platePromptFile": "prompts/A9_plate.txt"
+      }
+     ],
+     "prompt": "Footage from an in-game cutscene of a photorealistic modern open-world action video game, continuing exactly from the start frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open front door of a light blue wooden house on a sunny porch: one in a red palm-print shirt, one in a blue palm-print shirt. The camera stays locked on this over-the-shoulder framing. The two brothers keep exactly the faces, hair and builds they have in the start frame for the whole shot. Same game engine look with in-game facial animation.\n0 to 2.5 seconds: the brother in red leans forward and asks, \"Are you subscribed?\"\n2.5 to 4 seconds: the player slowly shakes his head. The brothers glance at each other.\n4 to 6.5 seconds: both brothers point at him and shout together, \"Oh, you messed uuup!\"\n6.5 to 8 seconds: they step back inside and slam the white door shut in his face. He stays there, facing the closed door.\nOne continuous shot, no cuts, no HUD, no added text, captions or subtitles. Sound: the two voices, a loud door slam, birds and a light breeze.",
+     "promptFile": "prompts/A9_v4_doorway.txt"
+    },
+    {
      "key": "A9_seedance25_v2_480p",
      "model": "Seedance 2.5",
      "take": "v2",
