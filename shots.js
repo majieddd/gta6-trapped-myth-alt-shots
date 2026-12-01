@@ -139,19 +139,19 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
-     "key": "A2_magi2_3_1080p",
+     "key": "A2_magi2_4_1080p",
      "model": "MAGI-2",
-     "take": "3",
+     "take": "4",
      "variant": "",
      "status": "pick",
-     "file": "clips/A2_magi2_3_1080p.mp4",
-     "poster": "posters/A2_magi2_3_1080p.jpg",
-     "seconds": 4.0,
+     "file": "clips/A2_magi2_4_1080p.mp4",
+     "poster": "posters/A2_magi2_4_1080p.jpg",
+     "seconds": 6.0,
      "res": "1920x1080",
-     "bytes": 2751357,
+     "bytes": 3244156,
      "route": "native 1080p",
-     "review": "Native 1080p from the faithful plate. Three seconds of steady over-the-shoulder aim at the real tank and mermaid, then he fires and the rocket streaks to the glass. Trimmed to 4.0 seconds, ending as the rocket arrives, because the model redraws the room once its own explosion starts. It is meant to cut straight into the explosion and the intact tank that are already in the edit at 1:39. The backblast lights the wall behind him for one frame.",
-     "cost": "12.5 credits (a first attempt was refused and refunded)",
+     "review": "Take 3 with the aiming section slowed from three seconds to five by frame blending, so he fires five seconds in. In the cut he is meant to hold the launcher from 1:33 and says \"Here we go!\" at 1:38, so placed at 1:33 the shot lands on that line and the rocket arrives at 1:39, where the edit's own explosion starts. A native seven second version was refused twice by Higgsfield's filter.",
+     "cost": "No new generation (take 3 retimed)",
      "fps": "25",
      "assets": [
       {
@@ -191,6 +191,33 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Third-person over-the-shoulder gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A dark warehouse lit red and green. The man holds a rocket launcher on his right shoulder, aimed at the tall glass display tank ahead. Same game engine look with in-game physics and animation. The over-the-shoulder aiming camera stays locked exactly as in the start frame for the whole shot. The room, the crates, the lighting, the tank and everything inside the tank stay exactly as they are in the start frame and never change.\n0 to 2.5 seconds: he holds his aim with the slight sway of the game's aiming animation. The crosshair rests on the middle of the tank.\n2.5 to 3.5 seconds: he fires. A burst of backblast and grey smoke behind him, the launcher kicks, and the rocket flies straight to the tank on a thin white smoke trail.\n3.5 to 5 seconds: the rocket bursts against the glass in a compact orange fireball with black smoke and sparks, the kind of explosion the game uses, and the camera shakes briefly.\n5 to 7 seconds: the smoke thins. The tank stands exactly as before: glass unbroken, the same green glow, the same figure inside in the same place. The launcher tube is now empty, with no rocket in it. He lowers it a little.\nOne continuous shot, no cuts. The game HUD (bars top-left, compass at top, weapon icon and ammo top-right, crosshair) stays fixed on screen. No added text or captions. Sound: a metallic click, the roar of the rocket, a heavy explosion echoing in the warehouse, debris pattering, then a low hum from the tank.",
      "promptFile": "prompts/A2_v4.txt"
+    },
+    {
+     "key": "A2_magi2_3_1080p",
+     "model": "MAGI-2",
+     "take": "3",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A2_magi2_3_1080p.mp4",
+     "poster": "posters/A2_magi2_3_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 2751357,
+     "route": "native 1080p",
+     "review": "Native 1080p from the faithful plate. Three seconds of steady over-the-shoulder aim at the real tank and mermaid, then he fires and the rocket streaks to the glass. Trimmed to 4.0 seconds, ending as the rocket arrives, because the model redraws the room once its own explosion starts. It is meant to cut straight into the explosion and the intact tank that are already in the edit at 1:39. The backblast lights the wall behind him for one frame. Take 4 is this take retimed to the narration.",
+     "cost": "12.5 credits (a first attempt was refused and refunded)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A2_start_v1.jpg",
+       "role": "Start frame (real mermaid)",
+       "note": "Real frame at 1:41 with the facecam removed and the pistol swapped for a rocket launcher. The tank and the mermaid are untouched. Seedance's upload refused it; MAGI-2 accepts it.",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: the dark warehouse floor and wall, and the rest of the player character seen from behind in over-the-shoulder view (bare back and shoulder). Replace the pistol with a shoulder-fired rocket launcher (RPG style: olive green tube with wooden heat shield and a conical warhead at the front) resting on the character's right shoulder, both hands on its grips, aimed at the glowing green glass tank. Change the small weapon icon at the top-right from a pistol to a rocket launcher. Give the mermaid statue inside the tank a seashell bikini top so her chest is fully covered. Remove the blocky video compression artifacts so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the tall green-lit tank with its riveted metal frame and brass plaque, the wooden crates, the red and green lighting, the crosshair, and the HUD bars, compass and ammo counter.",
+       "platePromptFile": "prompts/A2_plate.txt"
+      }
+     ],
+     "prompt": "Third-person over-the-shoulder gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A dark warehouse lit red and green. The man holds a rocket launcher on his right shoulder, aimed at the tall glass display tank ahead. Same game engine look with in-game physics and animation. The over-the-shoulder aiming camera stays locked exactly as in the start frame for the whole shot. The room, the crates, the dark red and green lighting, the tank and everything inside the tank stay exactly as they are in the start frame. The walls stay dark the whole time and are never lit up brightly.\n0 to 3 seconds: he holds his aim with the slight sway of the game's aiming animation. The crosshair rests on the middle of the tank. Nothing else moves.\n3 to 4 seconds: he fires. A burst of backblast and grey smoke behind him, the launcher kicks, and the rocket flies straight to the tank on a thin white smoke trail.\n4 to 5 seconds: the rocket strikes the glass and a compact orange burst with thick dark smoke and sparks swells over the front of the tank. The shot ends there, on the burst.\nOne continuous shot, no cuts. The game HUD (bars top-left, compass at top, weapon icon and ammo top-right, crosshair) stays fixed on screen. No added text or captions. Sound: a metallic click, the roar of the rocket, the start of a heavy explosion echoing in the warehouse.",
+     "promptFile": "prompts/A2_v5.txt"
     },
     {
      "key": "A2_seedance25_v2_1080p",
@@ -406,18 +433,45 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
+     "key": "A4_magi2_3_1080p",
+     "model": "MAGI-2",
+     "take": "3",
+     "variant": "",
+     "status": "pick",
+     "file": "clips/A4_magi2_3_1080p.mp4",
+     "poster": "posters/A4_magi2_3_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 9684322,
+     "route": "native 1080p",
+     "review": "Native 1080p. A slow glide over a foggy swamp at dusk toward an abandoned grey research shack with a boathouse. Mutated crabs crawl over the mud, the dock and the walls, and one giant crab on the roof raises its claws. Built from two real frames of Crab Island, because the narration calls it \"an abandoned swamp lab that hides a giant mutant crab\". No HUD on purpose. The real game shows a single giant crab indoors; the swarm outside is what the note asks for.",
+     "cost": "20 credits plus 2 for the still",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A4_start_v3.jpg",
+       "role": "Start frame",
+       "note": "Generated still (Nano Banana 2.1) built from two real gameplay frames of Crab Island: the research facility's exterior and the monster crab. Source frames: youtube.com/watch?v=gcEeJaT-ibU at 0:18 and 0:59 (not republished here).",
+       "platePrompt": "Create a still in the style of a photorealistic open-world video game: a low aerial establishing shot of a small swamp island at dusk, in a horror mood. Murky brown-green water with reeds and lily pads, mangroves and cypress trees with hanging moss around the shore, low fog over the water, a heavy cloudy sky with the last light on the horizon. In the middle of the island stands a large abandoned research shack: the same weathered dark grey clapboard building as in the first image, long and low with a rusty tin roof, dark dirty windows, plastic water tanks beside it, a NO TRESPASSING sign by the door and a sagging wooden boathouse with a short dock at the water's edge. One dim light glows in a window. The shore, the dock and the walls of the shack are crawling with heavily mutated crabs of the same kind as the creature in the second image: brown, lumpy, barnacle-crusted shells with swollen growths, pale glowing eyes and grotesquely oversized, lopsided claws. Their sizes vary wildly, from dog-sized up to one giant crab the size of a car that sits half on the roof of the shack with its huge claws raised. No people, no HUD, no text other than the sign. Use the first image for the building and the night swamp mood and the second image only for the look of the crabs. Do not copy the people or the HUD from them.",
+       "platePromptFile": "prompts/A4_plate_v3.txt"
+      }
+     ],
+     "prompt": "Cinematic B-roll from a photorealistic modern open-world video game, continuing exactly from the start frame. Dusk in a foggy swamp, horror mood. A slow, low aerial glide over the murky water toward the small island and its abandoned grey wooden research shack, drifting gently to one side. Fog rolls across the water. The heavily mutated crabs are alive: the smaller ones crawl sideways over the mud, the dock and the walls of the shack, and the giant crab on the roof slowly shifts its weight, raises its huge lopsided claws and snaps them, making the rusty tin roof sag. The dim light in the window flickers. Hanging moss sways and ripples spread across the water. Same lighting, colour and game engine look as the start frame. One continuous shot, no cuts, no HUD, no people, no text or captions. Sound: frogs and insects, slow water, heavy clicking and scraping of claws, creaking tin and wood, a low eerie drone.",
+     "promptFile": "prompts/A4_v3.txt"
+    },
+    {
      "key": "A4_magi2_2_1080p",
      "model": "MAGI-2",
      "take": "2",
      "variant": "",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/A4_magi2_2_1080p.mp4",
      "poster": "posters/A4_magi2_2_1080p.jpg",
      "seconds": 6.2,
      "res": "1920x1080",
      "bytes": 12857670,
      "route": "native 1080p",
-     "review": "Native 1080p from the new still. A low glide in toward the big weathered shack and its jetty, past the leaking barrels. The crabs range from dog-sized to car-sized, with huge lopsided claws that they raise and snap, and glowing green growths. No HUD on purpose. No real reference exists for this place, so it follows the review's description.",
+     "review": "Native 1080p from the new still. A low glide in toward the big weathered shack and its jetty, past the leaking barrels. The crabs range from dog-sized to car-sized, with huge lopsided claws that they raise and snap, and glowing green growths. No HUD on purpose. No real reference exists for this place, so it follows the review's description. Superseded by take 3: the narration calls Crab Island an abandoned swamp lab, and the real location is a dark swamp shack, not a bright beach.",
      "cost": "15 credits plus 2 for the still",
      "fps": "25",
      "assets": [
@@ -782,6 +836,38 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he moves forward through the mangroves. Ahead in a small clearing a low yellow-green mist hangs over the mud, and a huge shaggy ape-like swamp creature (a bigfoot, well over two metres tall, long matted dark reddish-brown fur, broad shoulders) crouches with its back to him over a dead deer.\n2 to 4 seconds: the creature hears him, snaps its head around, rises to its full height on two legs and lets out a roar.\n4 to 6 seconds: he raises the pistol and fires five quick shots. Muzzle flashes light the trees. The creature staggers backward with each hit.\n6 to 8 seconds: the creature drops to its knees and falls face down in the mud with a heavy splash, and lies still. He keeps the pistol trained on it and walks up slowly.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a deep animal roar, pistol shots, a heavy body hitting mud.",
      "promptFile": "prompts/A5_v2_kill.txt"
+    },
+    {
+     "key": "A5_itgetsaway_magi2_3_1080p",
+     "model": "MAGI-2",
+     "take": "3",
+     "variant": "It gets away",
+     "status": "pick",
+     "file": "clips/A5_itgetsaway_magi2_3_1080p.mp4",
+     "poster": "posters/A5_itgetsaway_magi2_3_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 11734868,
+     "route": "native 1080p",
+     "review": "Native 1080p, continuing from the real lead-in frame. A dark, hunched, man-sized creature with moss on its head and shoulders appears between the trees, the edges of the picture blur as if he is dizzy, he half raises the pistol, it lopes off behind the trunks and he is left looking around. This fits the narration already in the cut: \"I see Bigfoot... it feels like I'm in a dream right now. Where the hell did he go?\" Size and fur follow the real skunk ape. It drops to all fours as it leaves, which the real footage does not show.",
+     "cost": "20 credits (a first attempt was refused over wording and refunded)",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A5_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame at 4:49 with the facecam removed (Nano Banana 2.1).",
+       "platePrompt": "Edit this video game screenshot. Remove the streamer webcam box with its \"ALAN\" name tag in the bottom-left corner and fill that area with the scene behind it: mangrove undergrowth, roots and dark muddy ground, and the rest of the player character seen from behind (olive green t-shirt, camouflage cargo trousers, boots). Remove the blocky video compression artifacts and the blur so the frame is a clean, sharp, native capture of a modern open-world video game. Keep everything else exactly the same: the camera angle and framing, the character's pose pushing through the brush, the dense mangrove trees, the warm golden dusk light and haze, the crosshair, and the HUD (bar at top-left, waypoint marker with distance at top, pistol icon and ammo count at top-right).",
+       "platePromptFile": "prompts/A5_plate.txt"
+      },
+      {
+       "file": "assets/A5_source.jpg",
+       "role": "Source frame",
+       "note": "The real frame from the cut at 4:49."
+      }
+     ],
+     "prompt": "Third-person gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A mangrove swamp at golden dusk with warm haze. The man in an olive green t-shirt and camouflage trousers pushes through the brush with a pistol in his right hand. Same game engine look with in-game physics and animation. The third-person camera stays behind him the whole time.\nThe video opens on the exact start frame with the same framing, only trees ahead and no creature in sight.\n0 to 2.5 seconds: he pushes forward through the mangroves. Ahead, between the trunks, in a drifting yellow-green haze, a skunk ape stands half hidden behind a tree, watching him. It is a hunched, man-sized creature, no taller than he is, lean and lanky, covered head to toe in long, stringy, matted dark brown-black fur with clumps of green moss and swamp weed tangled across its chest, shoulders and back. Its face is hidden behind hanging hair and it has long thin arms. It is not a gorilla and not a giant.\n2.5 to 5 seconds: he stops short and half raises the pistol but does not fire. The edges of the picture blur and sway slightly, as if he is dizzy. The creature turns, takes two loping steps and slips away behind the trees.\n5 to 8 seconds: he hurries to the spot where it stood. Nothing is there, only swaying branches and haze. He turns left and right, looking for it.\nOne continuous shot, no cuts. The game HUD (bar top-left, waypoint marker at top, pistol icon and ammo count top-right, crosshair) stays fixed on screen. No added text or captions. Sound: squelching footsteps, insects and frogs, a low distant animal call, branches rustling.",
+     "promptFile": "prompts/A5_v8_sighting.txt"
     },
     {
      "key": "A5_itgetsaway_seedance25_v3_480p",
@@ -1478,18 +1564,18 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
-     "key": "A8_bloodinthewater_magi2_3_1080p",
+     "key": "A8_bloodinthewater_magi2_4_1080p",
      "model": "MAGI-2",
-     "take": "3",
+     "take": "4",
      "variant": "Blood in the water",
      "status": "pick",
-     "file": "clips/A8_bloodinthewater_magi2_3_1080p.mp4",
-     "poster": "posters/A8_bloodinthewater_magi2_3_1080p.jpg",
+     "file": "clips/A8_bloodinthewater_magi2_4_1080p.mp4",
+     "poster": "posters/A8_bloodinthewater_magi2_4_1080p.jpg",
      "seconds": 8.1,
      "res": "1920x1080",
-     "bytes": 5967922,
+     "bytes": 5472834,
      "route": "native 1080p",
-     "review": "Native 1080p. The same real-style swim: flat body, breaststroke, bubbles, red trail. Three sharks come in, swing close and turn away without touching him. They stay smaller than in take 2, though two still cross in front of him and look bigger than the game's sharks for about a second. HUD holds.",
+     "review": "Native 1080p. He swims flat with a breaststroke, trailing blood, after two sharks that cruise ahead and never turn toward him. They stay small and distant, as in the team's capture. This follows the narration: \"there's two sharks right there... I am chasing them down, letting them know I'm bleeding, and they are still ignoring me.\" HUD holds.",
      "cost": "20 credits",
      "fps": "25",
      "assets": [
@@ -1499,8 +1585,8 @@ window.ALT_SHOTS = {
        "note": "Real frame from the shark test capture, used as it is."
       }
      ],
-     "prompt": "Third-person underwater gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Open blue sea a few metres below the surface. The player, a man in an olive green t-shirt and camouflage trousers, is small in the frame and the game camera follows from several metres behind and slightly above him, exactly as in the start frame. It never moves closer. Same game engine look with in-game swimming animation.\nThe whole time he swims forward the way the game animates underwater swimming: body stretched out flat and horizontal, face down, arms reaching forward together and sweeping out and back in a breaststroke, legs doing slow frog kicks, a thin stream of small bubbles rising from him. He never stands upright in the water and never treads water.\n0 to 2 seconds: a thin dark red cloud of blood starts to leak from his left shoulder and trails behind him as he swims, spreading and drifting like smoke.\n2 to 8 seconds: three sharks glide in from the blue ahead of him. Each shark is about one and a half times as long as he is tall, no bigger. They stay at his distance from the camera or farther away, on the far side of him. They never pass between him and the camera and never fill the frame. One at a time they swing in toward him to within arm's reach, then turn away at the last moment and circle back through the red trail. They never bite him and never touch him. He keeps swimming and glances at them once.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left, DIVE and SURFACE button prompts bottom-right) stays fixed on screen. No added text or captions. Sound: muffled underwater ambience, bubbles, slow strokes through water, a low heartbeat-like thump.",
-     "promptFile": "prompts/A8b_v3.txt"
+     "prompt": "Third-person underwater gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Open blue sea a few metres below the surface. The player, a man in an olive green t-shirt and camouflage trousers, is small in the frame and the game camera follows from several metres behind and slightly above him, exactly as in the start frame. It never moves closer. Same game engine look with in-game swimming animation.\nThe whole time he swims forward the way the game animates underwater swimming: body stretched out flat and horizontal, face down, arms reaching forward together and sweeping out and back in a breaststroke, legs doing slow frog kicks, a thin stream of small bubbles rising from him. He never stands upright in the water and never treads water.\n0 to 2 seconds: a thin dark red cloud of blood starts to leak from his left shoulder and trails behind him as he swims, spreading and drifting like smoke.\n2 to 8 seconds: two sharks, each about one and a half times as long as he is tall, cruise slowly through the blue a few metres ahead of him. They ignore him completely. He swims after them, trailing blood, trying to catch up. The sharks never turn toward him, never speed up and never come any closer: they just keep gliding calmly along and slowly drift away. They always stay farther from the camera than he is, and they never fill the frame.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left, DIVE and SURFACE button prompts bottom-right) stays fixed on screen. No added text or captions. Sound: muffled underwater ambience, bubbles, slow strokes through water.",
+     "promptFile": "prompts/A8b_v4.txt"
     },
     {
      "key": "A8_bloodinthewater_magi2_2_1080p",
@@ -1526,6 +1612,31 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Third-person underwater gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Open blue sea a few metres below the surface. The player, a man in an olive green t-shirt and camouflage trousers, is small in the frame and the game camera follows from several metres behind and slightly above him, exactly as in the start frame. It never moves closer. Same game engine look with in-game swimming animation.\nThe whole time he swims forward the way the game animates underwater swimming: body stretched out flat and horizontal, face down, arms reaching forward together and sweeping out and back in a breaststroke, legs doing slow frog kicks, a thin stream of small bubbles rising from him. He never stands upright in the water and never treads water.\n0 to 2 seconds: a thin dark red cloud of blood starts to leak from his left shoulder and trails behind him as he swims, spreading and drifting like smoke.\n2 to 8 seconds: three sharks, the same size as the ones in the start frame (about as long as he is tall, small in the frame), glide in from the blue. They follow him and circle through the red trail, one at a time swinging in to within arm's reach and then turning away at the last moment. They never bite him and never touch him. He keeps swimming and glances back at them once.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left, DIVE and SURFACE button prompts bottom-right) stays fixed on screen. No added text or captions. Sound: muffled underwater ambience, bubbles, slow strokes through water, a low heartbeat-like thump.",
      "promptFile": "prompts/A8b_v2.txt"
+    },
+    {
+     "key": "A8_bloodinthewater_magi2_3_1080p",
+     "model": "MAGI-2",
+     "take": "3",
+     "variant": "Blood in the water",
+     "status": "alt",
+     "file": "clips/A8_bloodinthewater_magi2_3_1080p.mp4",
+     "poster": "posters/A8_bloodinthewater_magi2_3_1080p.jpg",
+     "seconds": 8.1,
+     "res": "1920x1080",
+     "bytes": 5967922,
+     "route": "native 1080p",
+     "review": "Native 1080p. The same real-style swim: flat body, breaststroke, bubbles, red trail. Three sharks come in, swing close and turn away without touching him. They stay smaller than in take 2, though two still cross in front of him and look bigger than the game's sharks for about a second. HUD holds. Superseded by take 4: the narration says there are two sharks and that they ignore him.",
+     "cost": "20 credits",
+     "fps": "25",
+     "assets": [
+      {
+       "file": "assets/A8b_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the shark test capture, used as it is."
+      }
+     ],
+     "prompt": "Third-person underwater gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. Open blue sea a few metres below the surface. The player, a man in an olive green t-shirt and camouflage trousers, is small in the frame and the game camera follows from several metres behind and slightly above him, exactly as in the start frame. It never moves closer. Same game engine look with in-game swimming animation.\nThe whole time he swims forward the way the game animates underwater swimming: body stretched out flat and horizontal, face down, arms reaching forward together and sweeping out and back in a breaststroke, legs doing slow frog kicks, a thin stream of small bubbles rising from him. He never stands upright in the water and never treads water.\n0 to 2 seconds: a thin dark red cloud of blood starts to leak from his left shoulder and trails behind him as he swims, spreading and drifting like smoke.\n2 to 8 seconds: three sharks glide in from the blue ahead of him. Each shark is about one and a half times as long as he is tall, no bigger. They stay at his distance from the camera or farther away, on the far side of him. They never pass between him and the camera and never fill the frame. One at a time they swing in toward him to within arm's reach, then turn away at the last moment and circle back through the red trail. They never bite him and never touch him. He keeps swimming and glances at them once.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left, DIVE and SURFACE button prompts bottom-right) stays fixed on screen. No added text or captions. Sound: muffled underwater ambience, bubbles, slow strokes through water, a low heartbeat-like thump.",
+     "promptFile": "prompts/A8b_v3.txt"
     },
     {
      "key": "A8_bloodinthewater_seedance25_v1_1080p",
