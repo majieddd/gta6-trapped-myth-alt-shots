@@ -711,6 +711,31 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A7_soft.txt"
     },
     {
+     "key": "A7_geminiomniflash12_test_1080p",
+     "model": "Gemini Omni Flash 1.2",
+     "take": "test",
+     "variant": "",
+     "status": "alt",
+     "file": "clips/A7_geminiomniflash12_test_1080p.mp4",
+     "poster": "posters/A7_geminiomniflash12_test_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 5052713,
+     "route": "native 1080p",
+     "review": "Refused the original wording and the softer wording (flagged NSFW, refunded both times). With neutral wording that leaves the collapse out it renders cleanly: he lowers the bar, cannot finish the rep and rests it on his chest. HUD in place, native 1080p. It never shows him going down, so it does not cover what the note asks for.",
+     "cost": "26 credits",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A7_start.jpg",
+       "role": "Start frame",
+       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
+      }
+     ],
+     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 5 seconds: he tries to press it back up, strains, gets it halfway and cannot finish the rep. He lowers the barbell back onto his chest and rests it there.\n5 to 8 seconds: he stays lying on the bench catching his breath with his arms relaxed at his sides. The picture slowly fades toward grey and the camera drifts gently upward.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a metallic clank.",
+     "promptFile": "prompts/A7_neutral.txt"
+    },
+    {
      "key": "A7_googleveo31_test_720p",
      "model": "Google Veo 3.1",
      "take": "test",
@@ -889,25 +914,6 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.\n4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack.\n5 to 8 seconds: he does not move again. The picture drains of colour and tints dark red, the action slows to slow motion and the camera drifts slowly upward and away, like the death screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.",
      "promptFile": "prompts/A7_v1.txt"
-    },
-    {
-     "key": "A7_geminiomniflash12_test_none",
-     "model": "Gemini Omni Flash 1.2",
-     "take": "test",
-     "variant": "",
-     "status": "refused",
-     "file": null,
-     "review": "No clip. Flagged NSFW and refunded with the original wording and again with the softer wording.",
-     "cost": "0 credits (refunded)",
-     "assets": [
-      {
-       "file": "assets/A7_start.jpg",
-       "role": "Start frame",
-       "note": "Real frame from the team's bench press capture at REPS 0/10, used as it is."
-      }
-     ],
-     "prompt": "Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.\n0 to 2 seconds: he lowers the barbell slowly to his chest.\n2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble and give out.\n4 to 5 seconds: the barbell sinks back down and comes to rest across his chest. He lets go of the bar and his arms flop out to the sides.\n5 to 8 seconds: he lies still on the bench, beaten by the weight. The picture fades toward grey with a red tint and the camera drifts slowly upward and away, like the \"mission failed\" screen of a video game.\nThe on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background. One continuous shot, no cuts, no added text or captions. Sound: quiet gym ambience, a strained grunt, a heavy metallic clank, then a low muffled drone.",
-     "promptFile": "prompts/A7_soft.txt"
     }
    ]
   },
@@ -939,17 +945,17 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
-     "key": "A8_bloodinthewater_seedance25_v1_480p",
+     "key": "A8_bloodinthewater_seedance25_v1_1080p",
      "model": "Seedance 2.5",
      "take": "v1",
      "variant": "Blood in the water",
      "status": "pick",
-     "file": "clips/A8_bloodinthewater_seedance25_v1_480p.mp4",
-     "poster": "posters/A8_bloodinthewater_seedance25_v1_480p.jpg",
+     "file": "clips/A8_bloodinthewater_seedance25_v1_1080p.mp4",
+     "poster": "posters/A8_bloodinthewater_seedance25_v1_1080p.jpg",
      "seconds": 8.0,
-     "res": "854x480",
-     "bytes": 3196530,
-     "route": "native 480p",
+     "res": "1920x1080",
+     "bytes": 7545032,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
      "review": "Starts from a real frame of the shark test capture. A red cloud spreads around him and three sharks circle through it within arm's reach without biting. The HUD stays in place.",
      "cost": "",
      "fps": "24",
@@ -960,6 +966,11 @@ window.ALT_SHOTS = {
        "note": "Real frame from the shark test capture, used as it is."
       }
      ],
+     "original": {
+      "file": "clips/A8_bloodinthewater_seedance25_v1_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 3196530
+     },
      "prompt": "Third-person underwater gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame. A man in an olive green t-shirt and camouflage trousers swims in open blue sea below the surface, with sharks in the distance. Same game engine look with in-game physics and animation.\n0 to 2 seconds: a dark red cloud of blood spreads from his left shoulder into the water around him and hangs there, drifting and curling slowly like smoke.\n2 to 8 seconds: three large sharks glide in from the blue and circle him closely, passing within arm's reach and through the edges of the red cloud. Each time one noses toward him it turns away at the last moment. They never bite him and never touch him. He treads water in the middle of the cloud, turning to watch them.\nOne continuous shot, no cuts. The game HUD (bar top-left, compass at top, minimap bottom-left, DIVE and SURFACE button prompts bottom-right) stays fixed on screen. No added text or captions. Sound: muffled underwater ambience, bubbles, a low heartbeat-like thump, water rushing as the sharks pass.",
      "promptFile": "prompts/A8b_v1.txt"
     },
