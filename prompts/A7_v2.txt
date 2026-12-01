@@ -1,0 +1,7 @@
+Gameplay footage from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. A fixed high camera in a gym at night looks down at a man in an olive green t-shirt and camouflage trousers lying on a weight bench, holding a heavily loaded barbell at arm's length above his chest. Same game engine look with in-game physics and animation.
+0 to 2 seconds: he lowers the barbell slowly to his chest.
+2 to 4 seconds: he tries to press it back up. Halfway, his arms tremble violently and his elbows buckle.
+4 to 5 seconds: the barbell crashes down onto his chest. His hands slip off the bar, his arms drop limp to the sides and his legs go slack. He does not move again.
+5 to 6.5 seconds: the game's death screen begins: the picture drains to black and white and the action slows to slow motion.
+6.5 to 8 seconds: the picture snaps to a heavy red tint and the word "wasted" appears in the centre of the screen in the game's lowercase blocky light grey lettering, exactly as in the end frame, and holds.
+The on-screen counter stays at REPS 0 / 10 the whole time. The HUD (bar top-left, REPS counter and the LIFT and RERACK button prompts bottom-right) stays fixed on screen. The other people in the gym keep exercising in the background until the picture slows. One continuous shot, no cuts, no captions and no text other than the word "wasted". Sound: quiet gym ambience, a strained grunt, a heavy metallic thud, then a low muffled drone.
