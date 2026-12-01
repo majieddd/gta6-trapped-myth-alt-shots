@@ -1890,19 +1890,19 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A9_s2_entrance.txt"
     },
     {
-     "key": "A9_attheirhousethreeshots_seedance25_shot3retimed_1080p",
+     "key": "A9_attheirhousethreeshots_seedance25_shot3newlinesretimed_1080p",
      "model": "Seedance 2.5",
-     "take": "shot 3 (retimed)",
+     "take": "shot 3, new lines (retimed)",
      "variant": "At their house (three shots)",
      "status": "pick",
-     "file": "clips/A9_attheirhousethreeshots_seedance25_shot3retimed_1080p.mp4",
-     "poster": "posters/A9_attheirhousethreeshots_seedance25_shot3retimed_1080p.jpg",
-     "seconds": 15.6,
+     "file": "clips/A9_attheirhousethreeshots_seedance25_shot3newlinesretimed_1080p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_seedance25_shot3newlinesretimed_1080p.jpg",
+     "seconds": 14.8,
      "res": "1920x1080",
-     "bytes": 14425800,
+     "bytes": 9243147,
      "route": "native 1080p",
-     "review": "The Seedance take with its third line slowed by 25 percent, so the mouths keep moving until the cut's own line ends. The lines land at 4.2, 7.4 and 11.0 seconds: place it at 9:20.7 and lay the cut's audio over it.",
-     "cost": "No new generation (the Seedance take retimed)",
+     "review": "The new-lines take retimed word by word to the cut's audio, measured from its sound levels: the question at 4.2 seconds, \"Oh\" at 7.6 and held, \"up\" at 10.3, the shout from 11.3, door shut at 14.4. Place it at 9:20.7 and lay the cut's audio over it. The cut leaves about a second between the end of the last line and the end of the black slot, so the walk back and the door are sped up by a half to fit, and the door is only fully shut on the last frames. The cut's last line ends on \"now\", which this take does not say, so the mouths stop about a second before the cut's line ends.",
+     "cost": "No new generation (the new-lines take retimed)",
      "fps": "24",
      "assets": [
       {
@@ -1923,8 +1923,8 @@ window.ALT_SHOTS = {
        "note": "Frame from the cut at 9:40, used for the twins' faces, hair and shirts."
       }
      ],
-     "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The video opens on the exact start frame and the camera stays locked on this over-the-shoulder framing for the whole shot, with no cuts and no zoom. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look, lighting and in-game facial animation throughout.\nThe brothers speak exactly the lines given below, clearly, with their lips in sync with the words. The timing is strict.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\nAt exactly 4 seconds the brother in red leans forward and asks, \"Are you subscribed?\" He finishes by 5.4 seconds.\n5.4 to 7.5 seconds: they wait for his answer with raised eyebrows. The player slowly shakes his head.\nAt exactly 7.5 seconds both brothers raise one arm and point straight at the player, index fingers aimed at his chest and at the camera, and say together, slowly and drawn out so that it lasts until 10.8 seconds, \"Ohhh, you fucked uuuup.\"\nAt exactly 10.8 seconds, with no pause, still pointing at him, both say together, \"Get the heck out of here now!\" They finish by 13.5 seconds. Their arms only ever point forward at the player and the camera. No arm ever points sideways, back into the house or over a shoulder.\n13.5 to 15 seconds: both brothers step backward into the house. From inside, the brother in blue pushes the big black door shut with a slam. The door closes between them and the player, so the brothers are hidden inside. The last frame is the end frame: only the closed black door and the player's back.\nThe small YES and NO button prompts in the bottom-right corner stay on screen until 7.5 seconds and then disappear. The map in the bottom-left corner stays fixed. No added text, captions or subtitles. Sound: only the two brothers' voices, then a heavy door slam, with birds and a light breeze underneath.",
-     "promptFile": "prompts/A9_s3_seedance_v4.txt"
+     "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The video opens on the exact start frame and the camera stays locked on this over-the-shoulder framing for the whole shot, with no cuts and no zoom. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look, lighting and in-game facial animation throughout.\nThe brothers speak exactly the lines given below, word for word, clearly, with their lips in sync with the words. The timing is strict.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\nAt exactly 4 seconds the brother in red leans forward and asks, \"Are you subscribed?\" He finishes by 5.4 seconds.\n5.4 to 7.5 seconds: they wait for his answer with raised eyebrows. The player slowly shakes his head.\nAt exactly 7.5 seconds both brothers stretch one arm out straight at shoulder height, index finger pointing directly at the player's face and at the camera, and say together, in a slow taunting voice with a long pause after every word so that the four words last until 10.8 seconds, \"Oh, you fucked up.\" Four words only: oh, you, fucked, up.\nAt exactly 10.8 seconds, with no pause, both shout together, angry and loud, every word stressed so that it lasts until 13.4 seconds, \"Get the hell out of here!\" On each word they jab the pointing finger forward at the player. From 7.5 to 13.4 seconds each brother's pointing arm stays stretched out, level and aimed at the player and the camera, the index finger always aimed forward at him.\n13.4 to 15 seconds: both brothers lower their arms and take two small steps backward, staying just inside the doorway, close to the door and the same size in the picture. The brother in blue grabs the edge of the big black door and swings it shut hard with a slam. The door closes between them and the player, so the brothers are hidden inside. The last frame is the end frame: only the closed black door and the player's back.\nThe small YES and NO button prompts in the bottom-right corner stay on screen until 7.5 seconds and then disappear. The map in the bottom-left corner stays fixed. No added text, captions or subtitles. Sound: only the two brothers' voices, then a heavy door slam, with birds and a light breeze underneath.",
+     "promptFile": "prompts/A9_s3_seedance_v6.txt"
     },
     {
      "key": "A9_attheirhousethreeshots_magi2_allthreejoined_1080p",
@@ -2043,7 +2043,7 @@ window.ALT_SHOTS = {
      "res": "1920x1080",
      "bytes": 12423803,
      "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
-     "review": "Seedance 2.5 at 480p, upscaled to 1080p. The twins step into the doorway and look him over, the one in red asks \"Are you subscribed?\" at 4.2 seconds, both point straight at him and say \"Oh, you fucked up\" from 7.4 to 10.0, then \"Get the heck out of here now!\" from 11.0, step back inside and the door shuts on him. Their arms point forward at him the whole time. The first two lines are the real ones (checked by transcribing the clip). Seedance refused the real third line in every form tried (as text, as a phonetic spelling and as the cut's own audio), so that line is a stand-in for the mouth movement and the cut's audio goes over it. Softer than a native 1080p render, and the YES and NO prompts are small.",
+     "review": "Seedance 2.5 at 480p, upscaled to 1080p. The twins step into the doorway and look him over, the one in red asks \"Are you subscribed?\" at 4.2 seconds, both point straight at him and say \"Oh, you fucked up\" from 7.4 to 10.0, then \"Get the heck out of here now!\" from 11.0, step back inside and the door shuts on him. Their arms point forward at him the whole time. The first two lines are the real ones (checked by transcribing the clip). Seedance refused the real third line in every form tried (as text, as a phonetic spelling and as the cut's own audio), so that line is a stand-in for the mouth movement and the cut's audio goes over it. Softer than a native 1080p render, and the YES and NO prompts are small. Correction: a re-check of this take's audio heard its second line as \"Oh, you fucked you up\", not the \"Oh, you fucked up\" reported at first (the stretched spelling in the prompt was read as two words).",
      "cost": "45 credits at 480p plus 26 for the upscale (three short filter tests cost another 36)",
      "fps": "24",
      "assets": [
@@ -2072,6 +2072,85 @@ window.ALT_SHOTS = {
      },
      "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The video opens on the exact start frame and the camera stays locked on this over-the-shoulder framing for the whole shot, with no cuts and no zoom. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look, lighting and in-game facial animation throughout.\nThe brothers speak exactly the lines given below, clearly, with their lips in sync with the words. The timing is strict.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\nAt exactly 4 seconds the brother in red leans forward and asks, \"Are you subscribed?\" He finishes by 5.4 seconds.\n5.4 to 7.5 seconds: they wait for his answer with raised eyebrows. The player slowly shakes his head.\nAt exactly 7.5 seconds both brothers raise one arm and point straight at the player, index fingers aimed at his chest and at the camera, and say together, slowly and drawn out so that it lasts until 10.8 seconds, \"Ohhh, you fucked uuuup.\"\nAt exactly 10.8 seconds, with no pause, still pointing at him, both say together, \"Get the heck out of here now!\" They finish by 13.5 seconds. Their arms only ever point forward at the player and the camera. No arm ever points sideways, back into the house or over a shoulder.\n13.5 to 15 seconds: both brothers step backward into the house. From inside, the brother in blue pushes the big black door shut with a slam. The door closes between them and the player, so the brothers are hidden inside. The last frame is the end frame: only the closed black door and the player's back.\nThe small YES and NO button prompts in the bottom-right corner stay on screen until 7.5 seconds and then disappear. The map in the bottom-left corner stays fixed. No added text, captions or subtitles. Sound: only the two brothers' voices, then a heavy door slam, with birds and a light breeze underneath.",
      "promptFile": "prompts/A9_s3_seedance_v4.txt"
+    },
+    {
+     "key": "A9_attheirhousethreeshots_seedance25_shot3retimed_1080p",
+     "model": "Seedance 2.5",
+     "take": "shot 3 (retimed)",
+     "variant": "At their house (three shots)",
+     "status": "alt",
+     "file": "clips/A9_attheirhousethreeshots_seedance25_shot3retimed_1080p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_seedance25_shot3retimed_1080p.jpg",
+     "seconds": 15.6,
+     "res": "1920x1080",
+     "bytes": 14425800,
+     "route": "native 1080p",
+     "review": "The Seedance take with its third line slowed by 25 percent, so the mouths keep moving until the cut's own line ends. The lines land at 4.2, 7.4 and 11.0 seconds: place it at 9:20.7 and lay the cut's audio over it. Superseded on 2026-12-01 by the take with the line \"Get the hell out of here!\". Correction: a re-check of this take's audio heard its second line as \"Oh, you fucked you up\", not the \"Oh, you fucked up\" reported at first (the stretched spelling in the prompt was read as two words).",
+     "cost": "No new generation (the Seedance take retimed)",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A9_twins_door_start_v2.jpg",
+       "role": "Start frame (shot 3)",
+       "note": "The doorway still with its YES and NO prompts redrawn in the real game's style (Nano Banana 2.1), using the DIVE and SURFACE prompts of a real frame as the reference.",
+       "platePrompt": "Edit the first image with one small change in the bottom-right corner and nothing else. Replace the two boxed button prompts with prompts in exactly the style of the DIVE and SURFACE prompts in the bottom-right corner of the second image: no box and no background, just small white condensed uppercase text followed by a small round white button glyph, right-aligned, one above the other. The upper prompt reads YES followed by a round glyph with a cross in it, the lower prompt reads NO followed by a round glyph with a circle in it. Keep everything else exactly as it is: the two men in the doorway and their faces, the man in the foreground, the entrance hall, the door, the lighting, the framing and the map in the bottom-left corner.",
+       "platePromptFile": "prompts/A9_twins_door_prompts_fix.txt"
+      },
+      {
+       "file": "assets/A9_door_closed_end.jpg",
+       "role": "End frame (shot 3)",
+       "note": "Last frame of the earlier dialogue take: the closed front door and the player's back. Used so that the twins end up inside the house."
+      },
+      {
+       "file": "assets/A9_twins_ref.jpg",
+       "role": "Likeness reference",
+       "note": "Frame from the cut at 9:40, used for the twins' faces, hair and shirts."
+      }
+     ],
+     "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The video opens on the exact start frame and the camera stays locked on this over-the-shoulder framing for the whole shot, with no cuts and no zoom. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look, lighting and in-game facial animation throughout.\nThe brothers speak exactly the lines given below, clearly, with their lips in sync with the words. The timing is strict.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\nAt exactly 4 seconds the brother in red leans forward and asks, \"Are you subscribed?\" He finishes by 5.4 seconds.\n5.4 to 7.5 seconds: they wait for his answer with raised eyebrows. The player slowly shakes his head.\nAt exactly 7.5 seconds both brothers raise one arm and point straight at the player, index fingers aimed at his chest and at the camera, and say together, slowly and drawn out so that it lasts until 10.8 seconds, \"Ohhh, you fucked uuuup.\"\nAt exactly 10.8 seconds, with no pause, still pointing at him, both say together, \"Get the heck out of here now!\" They finish by 13.5 seconds. Their arms only ever point forward at the player and the camera. No arm ever points sideways, back into the house or over a shoulder.\n13.5 to 15 seconds: both brothers step backward into the house. From inside, the brother in blue pushes the big black door shut with a slam. The door closes between them and the player, so the brothers are hidden inside. The last frame is the end frame: only the closed black door and the player's back.\nThe small YES and NO button prompts in the bottom-right corner stay on screen until 7.5 seconds and then disappear. The map in the bottom-left corner stays fixed. No added text, captions or subtitles. Sound: only the two brothers' voices, then a heavy door slam, with birds and a light breeze underneath.",
+     "promptFile": "prompts/A9_s3_seedance_v4.txt"
+    },
+    {
+     "key": "A9_attheirhousethreeshots_seedance25_shot3newlines_1080p",
+     "model": "Seedance 2.5",
+     "take": "shot 3, new lines",
+     "variant": "At their house (three shots)",
+     "status": "alt",
+     "file": "clips/A9_attheirhousethreeshots_seedance25_shot3newlines_1080p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_seedance25_shot3newlines_1080p.jpg",
+     "seconds": 15.0,
+     "res": "1920x1080",
+     "bytes": 10567655,
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "review": "Seedance 2.5 at 480p, upscaled to 1080p, as generated with its own audio. The one in red asks \"Are you subscribed?\" at 4.1 seconds, both say \"Oh, you fucked up\" slowly from 7.3 to 9.9, then shout \"Get the hell out of here!\" from 10.6 to 12.6, back away into the house and the door shuts. Lines checked by transcribing the clip several times: one of four passes heard \"heck outta\" instead of \"hell out of\", so listen before relying on it. Both twins point at him with straight arms through both lines; the one in blue points with both hands, and both raise a finger upward for a moment during the shout. Known flaw, same as the earlier take: they back away into the hall faster than a walk. Softer than a native 1080p render.",
+     "cost": "45 credits at 480p plus 26 for the upscale",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A9_twins_door_start_v2.jpg",
+       "role": "Start frame (shot 3)",
+       "note": "The doorway still with its YES and NO prompts redrawn in the real game's style (Nano Banana 2.1), using the DIVE and SURFACE prompts of a real frame as the reference.",
+       "platePrompt": "Edit the first image with one small change in the bottom-right corner and nothing else. Replace the two boxed button prompts with prompts in exactly the style of the DIVE and SURFACE prompts in the bottom-right corner of the second image: no box and no background, just small white condensed uppercase text followed by a small round white button glyph, right-aligned, one above the other. The upper prompt reads YES followed by a round glyph with a cross in it, the lower prompt reads NO followed by a round glyph with a circle in it. Keep everything else exactly as it is: the two men in the doorway and their faces, the man in the foreground, the entrance hall, the door, the lighting, the framing and the map in the bottom-left corner.",
+       "platePromptFile": "prompts/A9_twins_door_prompts_fix.txt"
+      },
+      {
+       "file": "assets/A9_door_closed_end.jpg",
+       "role": "End frame (shot 3)",
+       "note": "Last frame of the earlier dialogue take: the closed front door and the player's back. Used so that the twins end up inside the house."
+      },
+      {
+       "file": "assets/A9_twins_ref.jpg",
+       "role": "Likeness reference",
+       "note": "Frame from the cut at 9:40, used for the twins' faces, hair and shirts."
+      }
+     ],
+     "original": {
+      "file": "clips/A9_attheirhousethreeshots_seedance25_shot3newlines_480p_original.mp4",
+      "label": "480p original",
+      "bytes": 3198664
+     },
+     "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The video opens on the exact start frame and the camera stays locked on this over-the-shoulder framing for the whole shot, with no cuts and no zoom. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look, lighting and in-game facial animation throughout.\nThe brothers speak exactly the lines given below, word for word, clearly, with their lips in sync with the words. The timing is strict.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\nAt exactly 4 seconds the brother in red leans forward and asks, \"Are you subscribed?\" He finishes by 5.4 seconds.\n5.4 to 7.5 seconds: they wait for his answer with raised eyebrows. The player slowly shakes his head.\nAt exactly 7.5 seconds both brothers stretch one arm out straight at shoulder height, index finger pointing directly at the player's face and at the camera, and say together, in a slow taunting voice with a long pause after every word so that the four words last until 10.8 seconds, \"Oh, you fucked up.\" Four words only: oh, you, fucked, up.\nAt exactly 10.8 seconds, with no pause, both shout together, angry and loud, every word stressed so that it lasts until 13.4 seconds, \"Get the hell out of here!\" On each word they jab the pointing finger forward at the player. From 7.5 to 13.4 seconds each brother's pointing arm stays stretched out, level and aimed at the player and the camera, the index finger always aimed forward at him.\n13.4 to 15 seconds: both brothers lower their arms and take two small steps backward, staying just inside the doorway, close to the door and the same size in the picture. The brother in blue grabs the edge of the big black door and swings it shut hard with a slam. The door closes between them and the player, so the brothers are hidden inside. The last frame is the end frame: only the closed black door and the player's back.\nThe small YES and NO button prompts in the bottom-right corner stay on screen until 7.5 seconds and then disappear. The map in the bottom-left corner stays fixed. No added text, captions or subtitles. Sound: only the two brothers' voices, then a heavy door slam, with birds and a light breeze underneath.",
+     "promptFile": "prompts/A9_s3_seedance_v6.txt"
     },
     {
      "key": "A9_attheirhousethreeshots_seedance25_shot3firstdraft_480p",
@@ -2104,6 +2183,43 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The video opens on the exact start frame and the camera stays locked on this over-the-shoulder framing for the whole shot, with no cuts and no zoom. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look, lighting and in-game facial animation throughout.\nThe brothers speak exactly the lines given below, clearly, with their lips in sync with the words.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\n4 to 5.4 seconds: the brother in red leans forward and asks, \"Are you subscribed?\"\n5.4 to 7.5 seconds: they wait for his answer with raised eyebrows. The player slowly shakes his head.\n7.5 to 10.8 seconds: both brothers raise an arm and point straight at the player, index fingers aimed at his chest, and say together, long and drawn out, \"Oh, you fucked up.\"\n10.8 to 13.8 seconds: still facing him, both say together, \"Get the heck out of here now!\" The brother in blue keeps his arm straight out with his finger aimed at the player. The brother in red waves him away with a flick of the hand toward the camera. Their arms only ever point forward, toward the player and the camera. Nobody points back into the house, sideways or over his own shoulder.\n13.8 to 15 seconds: the brother in blue grabs the edge of the big black door with one hand and slams it shut himself. The player is left facing the closed door.\nThe small YES and NO button prompts in the bottom-right corner and the map in the bottom-left corner stay fixed on screen. No added text, captions or subtitles. Sound: only the two brothers' voices, then a heavy door slam, with birds and a light breeze underneath.",
      "promptFile": "prompts/A9_s3_seedance_v3.txt"
+    },
+    {
+     "key": "A9_attheirhousethreeshots_seedance25_shot3newlinesfirsttry_480p",
+     "model": "Seedance 2.5",
+     "take": "shot 3, new lines (first try)",
+     "variant": "At their house (three shots)",
+     "status": "rejected",
+     "file": "clips/A9_attheirhousethreeshots_seedance25_shot3newlinesfirsttry_480p.mp4",
+     "poster": "posters/A9_attheirhousethreeshots_seedance25_shot3newlinesfirsttry_480p.jpg",
+     "seconds": 15.0,
+     "res": "854x480",
+     "bytes": 2743903,
+     "route": "native 480p",
+     "review": "Rejected. \"Get the hell out of here!\" came out right, but the line before it was heard as \"Oh, you fucked you up\" in five transcription passes, and the twins wagged a finger upward instead of pointing at him. The next take spelled the line plainly and asked for straight arms.",
+     "cost": "45 credits",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A9_twins_door_start_v2.jpg",
+       "role": "Start frame (shot 3)",
+       "note": "The doorway still with its YES and NO prompts redrawn in the real game's style (Nano Banana 2.1), using the DIVE and SURFACE prompts of a real frame as the reference.",
+       "platePrompt": "Edit the first image with one small change in the bottom-right corner and nothing else. Replace the two boxed button prompts with prompts in exactly the style of the DIVE and SURFACE prompts in the bottom-right corner of the second image: no box and no background, just small white condensed uppercase text followed by a small round white button glyph, right-aligned, one above the other. The upper prompt reads YES followed by a round glyph with a cross in it, the lower prompt reads NO followed by a round glyph with a circle in it. Keep everything else exactly as it is: the two men in the doorway and their faces, the man in the foreground, the entrance hall, the door, the lighting, the framing and the map in the bottom-left corner.",
+       "platePromptFile": "prompts/A9_twins_door_prompts_fix.txt"
+      },
+      {
+       "file": "assets/A9_door_closed_end.jpg",
+       "role": "End frame (shot 3)",
+       "note": "Last frame of the earlier dialogue take: the closed front door and the player's back. Used so that the twins end up inside the house."
+      },
+      {
+       "file": "assets/A9_twins_ref.jpg",
+       "role": "Likeness reference",
+       "note": "Frame from the cut at 9:40, used for the twins' faces, hair and shirts."
+      }
+     ],
+     "prompt": "Footage from an in-game dialogue scene of a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Over-the-shoulder camera from behind the player, a man in an olive green t-shirt, looking at two twin brothers standing in the open black front door of a modern mansion: one in a red palm-print shirt, one in a blue palm-print shirt. The video opens on the exact start frame and the camera stays locked on this over-the-shoulder framing for the whole shot, with no cuts and no zoom. The two brothers keep exactly the faces, hair and builds they have in the start frame. Same game engine look, lighting and in-game facial animation throughout.\nThe brothers speak exactly the lines given below, clearly, with their lips in sync with the words. The timing is strict.\n0 to 4 seconds: the brothers take one step forward into the doorway, look the player up and down and glance at each other. Nobody speaks.\nAt exactly 4 seconds the brother in red leans forward and asks, \"Are you subscribed?\" He finishes by 5.4 seconds.\n5.4 to 7.5 seconds: they wait for his answer with raised eyebrows. The player slowly shakes his head.\nAt exactly 7.5 seconds both brothers raise one arm and point straight at the player, index fingers aimed at his chest and at the camera, and say together, slowly and drawn out so that it lasts until 10.8 seconds, \"Ohhh, you fucked uuuup.\"\nAt exactly 10.8 seconds, with no pause, still pointing at him, both shout together, angry and loud, every word stressed so that it lasts until 13.5 seconds, \"Get the hell out of here!\" Their arms only ever point forward at the player and the camera. No arm ever points sideways, back into the house or over a shoulder.\n13.5 to 15 seconds: both brothers step backward into the house. From inside, the brother in blue pushes the big black door shut with a slam. The door closes between them and the player, so the brothers are hidden inside. The last frame is the end frame: only the closed black door and the player's back.\nThe small YES and NO button prompts in the bottom-right corner stay on screen until 7.5 seconds and then disappear. The map in the bottom-left corner stays fixed. No added text, captions or subtitles. Sound: only the two brothers' voices, then a heavy door slam, with birds and a light breeze underneath.",
+     "promptFile": "prompts/A9_s3_seedance_v5.txt"
     },
     {
      "key": "A9_earliertakesbluehousefromthecut_magi2_1_1080p",
