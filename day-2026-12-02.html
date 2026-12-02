@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Trapped Myth: shots made on 2 December 2026</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.day-list { display: grid; gap: 24px; padding: 24px 0 48px; }
+.day-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.day-head { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; margin-bottom: 4px; }
+.day-time { background: var(--accent); color: var(--accent-ink); font-weight: 700; border-radius: 999px; padding: 2px 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.day-card h2 { margin: 0; font-size: clamp(20px, 3vw, 26px); line-height: 1.2; }
+.day-tag { color: var(--muted); font-size: 13px; }
+.day-cols { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); margin-top: 12px; }
+@media (min-width: 960px) { .day-cols { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.day-text h3 { margin: 14px 0 4px; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.day-text h3:first-child { margin-top: 0; }
+.day-text p { margin: 0 0 6px; }
+.day-text ul { margin: 0; padding-left: 20px; }
+.day-text li { margin: 2px 0; }
+.day-text .t { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.day-clips { display: grid; gap: 16px; }
+.day-clip video { width: 100%; height: auto; display: block; border-radius: 8px; background: #000; aspect-ratio: 16 / 9; }
+.day-clip .cap { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 8px; font-size: 14px; }
+.day-clip .cap strong { font-weight: 600; }
+.day-clip .cap .muted, .day-more .muted { color: var(--muted); }
+.day-btn { display: inline-block; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); border-radius: 8px; padding: 4px 12px; text-decoration: none; font-size: 14px; }
+.day-btn:hover { border-color: var(--accent); }
+.day-more { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 14px; }
+.day-more summary { cursor: pointer; color: var(--muted); }
+.day-more ul { margin: 8px 0 0; padding-left: 20px; }
+.day-pending { border-left: 4px solid var(--warn); background: var(--panel-2); border-radius: 0 8px 8px 0; padding: 10px 14px; }
+.day-sum { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0 0 4px; }
+.day-sum div { display: flex; gap: 6px; align-items: baseline; }
+.day-sum dt { color: var(--muted); font-size: 13px; }
+.day-sum dd { margin: 0; font-weight: 600; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">DK_GTA6_TRAPPED_MYTH, SECOND CUT (V4)</p>
+    <h1>Shots made on 2 December 2026</h1>
+    <p class="lede">The picks from that day in the order they fall in the second cut, each with where it goes, what it shows and the moments inside the clip. Other takes from the same day are listed under each one.</p>
+    <p class="notice"><strong>All clips on this page are AI-generated inserts.</strong> They were made on Higgsfield to match the look of the game. They are not game captures.</p>
+    <dl class="day-sum" id="sum"></dl>
+    <p><a href="index.html">All shots and every take, with prompts and reference images</a></p>
+  </div>
+</header>
+
+<main class="wrap day-list" id="list"></main>
+
+<footer class="wrap foot">
+  <p>Timecodes are positions in the second cut (V4). Times inside a clip are seconds from its first frame. Spoken lines were checked by transcript and sound level, not by ear.</p>
+</footer>
+
+<script src="shots.js"></script>
+<script>
+(function () {
+  var DAY = [
+    {
+      time: '0:02',
+      title: 'Red hulk towers over Jason',
+      shot: null,
+      tag: 'Intro teaser, asked for in the second review at 0:02',
+      where: 'Replaces the red hulk teaser at 0:02 to 0:04, where he is small and far away.',
+      what: 'The red hulk faces the camera and towers over a kneeling Jason, with hands bigger than Jason\'s head and a deeper red, and nothing else in the yard. He is modelled on the game\'s own mutated farmer.',
+      pending: 'No clip yet. The start and end frames are made and one take is rendered, but the video service is holding that take until the account holder confirms a rights prompt.',
+      picks: [], more: []
+    },
+    {
+      time: '0:05',
+      title: 'Lucia possessed, a purple horned demon',
+      shot: 'A11',
+      tag: 'Intro teaser, asked for in the second review at 0:05',
+      where: 'Replaces or follows the possession teaser at 0:04 to 0:06. The myth itself runs from about 13:35.',
+      what: 'The team\'s own frame of the ritual room. The floating man is now a violet demon with ram horns, and violet smoke lifts Lucia off the floor and turns her to the camera with glowing eyes. No speech.',
+      moments: [
+        ['0.0', 'the demon hangs in the air, Lucia watches with her back to the camera'],
+        ['1.5', 'its eyes flare and the smoke strikes her'],
+        ['3.0', 'she leaves the floor and starts to turn'],
+        ['4.5', 'she faces the camera with glowing eyes and holds to the end (6.2)']
+      ],
+      tip: 'For a two-second teaser, 3.0 to 5.0 carries the lift and the turn.',
+      picks: ['A11_magi2_1_1080p'], more: []
+    },
+    {
+      time: '0:12',
+      title: 'Mandy in her bikini, Jason in frame',
+      shot: 'A10',
+      tag: 'Intro, asked for in the second review at 0:12 (a "Mandy" pop-up with an arrow is asked for at 0:11)',
+      where: 'Replaces the pregnant Mandy shot in the intro at 0:10 to 0:13.',
+      what: 'The fence scene with Mandy in the leopard-print bikini she wears in the game, her belly in view from the first frame, and Jason behind her by the pickup. Nobody speaks.',
+      moments: [
+        ['0.0', 'she strokes her belly and smiles at Lucia'],
+        ['2.0', 'she jerks her thumb back at Jason'],
+        ['2.5', 'he shrugs with his palms up'],
+        ['3.0', 'Lucia throws her hands out, to the end (5.0)']
+      ],
+      tip: 'The belly reads from frame one, so any two seconds work. The thumb and the shrug sit between 2.0 and 3.5.',
+      picks: ['A10_mandyinherbikinijasoninframegameplay_kling40_1_1080p'], more: []
+    },
+    {
+      time: 'after 0:13',
+      title: 'Close-up: Lucia says "What the fuck?"',
+      shot: 'A10',
+      tag: 'Requested directly, not a review note. Cuts in straight after the Mandy shot',
+      where: 'Straight after the Mandy shot in the intro, or wherever the pregnancy gag lands. Same yard, and its corner prompt (MANDY only) follows on from the three prompts of the Mandy shot.',
+      what: 'A five-second close-up built from real close-ups of Lucia\'s face. She stares down, looks up, says the line and holds the stunned look. Two versions: Kling 4.0 as generated, and MAGI-2 with the line dubbed in from the Kling take.',
+      moments: [
+        ['Kling 1.0 to 2.0', 'the line'],
+        ['Kling 2.0 to 5.0', 'stunned look, mouth open'],
+        ['MAGI-2 2.0 to 3.0', 'the line (dubbed)'],
+        ['MAGI-2 3.0 to 5.2', 'stunned look']
+      ],
+      tip: 'Tightest cut around the line: Kling 0.8 to 2.3, MAGI-2 1.8 to 3.2.',
+      picks: ['A10_closeupofluciasayingthelinegameplay_kling40_2_1080p', 'A10_closeupofluciasayingthelinegameplay_magi2_2reallinedubbedin_1080p'],
+      more: [
+        ['A10_closeupofluciasayingthelinegameplay_magi2_1_1080p', 'bigger reaction, face exaggerated for half a second'],
+        ['A10_closeupofluciasayingthelinegameplay_magi2_2_1080p', 'the MAGI-2 take as generated, she says "funk"'],
+        ['A10_closeupofluciasayingthelinegameplay_kling40_1_1080p', 'rejected, her head leaves the frame']
+      ]
+    },
+    {
+      time: '6:33',
+      title: 'Bigfoot bursts out in the swamp',
+      shot: 'A5',
+      tag: 'Requested directly. Answers the second review at 6:35 (footage too murky) and 6:46 (make the reveal a jump scare)',
+      where: 'Replaces the murky swamp footage at 6:33 to 6:41, before the shack at 6:41 and the barn kill at 6:44.',
+      what: 'A clear swamp shot that opens on the scare: the creature is already bursting out in front of him. Its look comes from real frames of the game\'s creature, so it matches the barn shot. No speech.',
+      moments: [
+        ['0.0', 'cut in here: the creature is mid-lunge and the roar starts at once'],
+        ['1.5', 'the roar ends, it drops and turns away'],
+        ['2.0', 'it lopes off along the path'],
+        ['4.5', 'it stops by a tree with its back to him, to the end (6.2)']
+      ],
+      tip: 'Cut into frame one from the dusk footage or the title for the jump scare.',
+      picks: ['A5_itburstsoutintheswampjumpscare_magi2_3_1080p'],
+      more: [
+        ['A5_itburstsoutintheswampjumpscare_magi2_2_1080p', 'same shot with a yellow-green daze over the first 1.5 seconds'],
+        ['A5_itburstsoutintheswampjumpscare_magi2_1_1080p', 'rejected, the creature at the scare is not the game\'s']
+      ]
+    }
+  ];
+
+  var takes = {};
+  (window.ALT_SHOTS.shots || []).forEach(function (s) {
+    s.takes.forEach(function (t) { takes[t.key] = t; });
+  });
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function mb(bytes) { return (bytes / 1048576).toFixed(1) + ' MB'; }
+  function label(t) { return t.model + ', take ' + t.take; }
+
+  var list = document.getElementById('list');
+  var nClips = 0, nPicks = 0, missing = [];
+
+  DAY.forEach(function (d) {
+    var card = el('article', 'day-card');
+    var head = el('div', 'day-head');
+    head.appendChild(el('span', 'day-time', d.time));
+    head.appendChild(el('h2', null, d.title));
+    card.appendChild(head);
+    card.appendChild(el('p', 'day-tag', d.tag));
+
+    var cols = el('div', 'day-cols');
+    var text = el('div', 'day-text');
+    text.appendChild(el('h3', null, 'Where it goes'));
+    text.appendChild(el('p', null, d.where));
+    text.appendChild(el('h3', null, 'What it shows'));
+    text.appendChild(el('p', null, d.what));
+    if (d.moments) {
+      text.appendChild(el('h3', null, 'Inside the clip (seconds)'));
+      var ul = el('ul');
+      d.moments.forEach(function (m) {
+        var li = el('li');
+        li.appendChild(el('span', 't', m[0]));
+        li.appendChild(document.createTextNode('  ' + m[1]));
+        ul.appendChild(li);
+      });
+      text.appendChild(ul);
+    }
+    if (d.tip) text.appendChild(el('p', 'day-tag', d.tip));
+    if (d.shot) {
+      var p = el('p');
+      var a = el('a', null, 'Prompts, start and end frames and every take of this shot');
+      a.href = 'index.html#' + d.shot;
+      p.appendChild(a);
+      text.appendChild(p);
+    }
+    cols.appendChild(text);
+
+    var clips = el('div', 'day-clips');
+    if (d.pending) clips.appendChild(el('p', 'day-pending', d.pending));
+    d.picks.forEach(function (k) {
+      var t = takes[k];
+      if (!t) { missing.push(k); return; }
+      nClips++; nPicks++;
+      var box = el('div', 'day-clip');
+      var v = document.createElement('video');
+      v.controls = true; v.preload = 'none'; v.playsInline = true;
+      v.poster = t.poster; v.src = t.file;
+      box.appendChild(v);
+      var cap = el('div', 'cap');
+      cap.appendChild(el('strong', null, label(t)));
+      cap.appendChild(el('span', 'muted', t.seconds.toFixed(1) + ' s, ' + t.res + ', ' + mb(t.bytes)));
+      var dl = el('a', 'day-btn', 'Download');
+      dl.href = t.file; dl.setAttribute('download', '');
+      cap.appendChild(dl);
+      box.appendChild(cap);
+      clips.appendChild(box);
+    });
+    if (d.more.length) {
+      var det = el('details', 'day-more');
+      det.appendChild(el('summary', null, 'Other takes from the same day (' + d.more.length + ')'));
+      var ul2 = el('ul');
+      d.more.forEach(function (m) {
+        var t = takes[m[0]];
+        if (!t) { missing.push(m[0]); return; }
+        nClips++;
+        var li = el('li');
+        var a = el('a', null, label(t));
+        a.href = t.file;
+        li.appendChild(a);
+        li.appendChild(el('span', 'muted', '  ' + t.seconds.toFixed(1) + ' s, ' + mb(t.bytes) + ': ' + m[1]));
+        ul2.appendChild(li);
+      });
+      det.appendChild(ul2);
+      clips.appendChild(det);
+    }
+    cols.appendChild(clips);
+    card.appendChild(cols);
+    list.appendChild(card);
+  });
+
+  var sum = document.getElementById('sum');
+  [['Shots', String(DAY.length)], ['Picks to use', String(nPicks)], ['Takes that day', String(nClips)], ['Waiting', '1 (red hulk)']].forEach(function (r) {
+    var d = el('div');
+    d.appendChild(el('dt', null, r[0]));
+    d.appendChild(el('dd', null, r[1]));
+    sum.appendChild(d);
+  });
+  window.DAY_CHECK = { cards: DAY.length, picks: nPicks, clips: nClips, missing: missing };
+})();
+</script>
+</body>
+</html>
