@@ -62,6 +62,10 @@ blockquote.note cite { display: block; margin-top: 6px; color: var(--muted); fon
 
 .label { margin: 14px 0 4px; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
 .shot p { margin: 0 0 8px; }
+.splice { padding: 4px 20px 14px; }
+.splice video { width: 100%; max-width: 960px; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; display: block; }
+.splice-cap { margin: 8px 0 0; max-width: 960px; font-size: 14px; }
+.splice-row { margin-top: 8px; }
 .flag { margin: 8px 0 0; padding: 8px 12px; border: 1px solid var(--warn); border-radius: 8px; color: #ffd98a; font-size: 14px; }
 
 .refs { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; margin-top: 6px; }

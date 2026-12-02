@@ -173,6 +173,27 @@
     info.appendChild(right);
     card.appendChild(info);
 
+    if (shot.splice) {
+      var sp = el('div', 'splice');
+      sp.appendChild(el('p', 'label', 'Example splice: how the inserts cut in'));
+      var sv = document.createElement('video');
+      sv.controls = true;
+      sv.preload = 'none';
+      sv.playsInline = true;
+      sv.poster = shot.splice.poster;
+      sv.src = shot.splice.file;
+      sp.appendChild(sv);
+      if (shot.splice.cap) sp.appendChild(el('p', 'splice-cap', shot.splice.cap));
+      var bits = [];
+      if (shot.splice.range) bits.push('Cut ' + shot.splice.range);
+      bits.push(shot.splice.seconds + ' s', shot.splice.res, fmtSize(shot.splice.bytes));
+      sp.appendChild(el('div', 'meta', bits.join(' \u00b7 ')));
+      var srow = el('div', 'splice-row');
+      srow.appendChild(link(shot.splice.file, 'Download MP4', 'dl', true));
+      sp.appendChild(srow);
+      card.appendChild(sp);
+    }
+
     var takes = shot.takes || [];
     if (!takes.length) {
       card.appendChild(el('div', 'no-clip', 'No clip yet for this shot.'));

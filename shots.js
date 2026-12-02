@@ -1859,6 +1859,15 @@ window.ALT_SHOTS = {
      "cap": "8:40 at the door"
     }
    ],
+   "splice": {
+    "file": "splices/A9_example_splice.mp4",
+    "poster": "splices/A9_example_splice.jpg",
+    "seconds": 50.0,
+    "res": "1920x1080",
+    "bytes": 32626371,
+    "range": "8:51 to 9:41",
+    "cap": "A stretch of the cut with the three picked inserts in place, made as an example for the editor: shot 1 from 8:56.9 (its opening slowed to fill the slot), shot 2 at 9:10.1 and the twins at 9:20.7. The cut's own audio runs underneath, the facecam box stays on top, and each insert carries an AI INSERT tag in the corner."
+   },
    "takes": [
     {
      "key": "A9_attheirhousethreeshots_magi2_shot1_1080p",
@@ -1932,7 +1941,7 @@ window.ALT_SHOTS = {
      "seconds": 14.8,
      "res": "1920x1080",
      "bytes": 9243147,
-     "route": "native 1080p",
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise), then retimed on this machine",
      "review": "The new-lines take retimed word by word to the cut's audio, measured from its sound levels: the question at 4.2 seconds, \"Oh\" at 7.6 and held, \"up\" at 10.3, the shout from 11.3, door shut at 14.4. Place it at 9:20.7 and lay the cut's audio over it. The cut leaves about a second between the end of the last line and the end of the black slot, so the walk back and the door are sped up by a half to fit, and the door is only fully shut on the last frames. The cut's last line ends on \"now\", which this take does not say, so the mouths stop about a second before the cut's line ends.",
      "cost": "No new generation (the new-lines take retimed)",
      "fps": "24",
@@ -2116,7 +2125,7 @@ window.ALT_SHOTS = {
      "seconds": 15.6,
      "res": "1920x1080",
      "bytes": 14425800,
-     "route": "native 1080p",
+     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise), then retimed on this machine",
      "review": "The Seedance take with its third line slowed by 25 percent, so the mouths keep moving until the cut's own line ends. The lines land at 4.2, 7.4 and 11.0 seconds: place it at 9:20.7 and lay the cut's audio over it. Superseded on 2026-12-01 by the take with the line \"Get the hell out of here!\". Correction: a re-check of this take's audio heard its second line as \"Oh, you fucked you up\", not the \"Oh, you fucked up\" reported at first (the stretched spelling in the prompt was read as two words).",
      "cost": "No new generation (the Seedance take retimed)",
      "fps": "24",
@@ -2503,7 +2512,7 @@ window.ALT_SHOTS = {
      "seconds": 8.1,
      "res": "1920x1080",
      "bytes": 8907248,
-     "route": "native 1080p",
+     "route": "native 1080p, spoken line replaced in an audio edit",
      "review": "MAGI-2 take 1 with its spoken line replaced by the \"What the fuck?\" from the Kling take, laid in at 4.97 seconds where her mouth starts. The picture is untouched. Her face is turned to the camera on the line, which the Kling take lacks. The mouth was generated saying \"hell\", so the last word does not match exactly, and the voice is the Kling take's.",
      "cost": "No new generation (audio edit of MAGI-2 take 1)",
      "fps": "25",
@@ -2542,7 +2551,7 @@ window.ALT_SHOTS = {
      "seconds": 8.0,
      "res": "1920x1080",
      "bytes": 7860302,
-     "route": "480p draft, upscaled to 1080p with FLUX.3 Upscale (Precise)",
+     "route": "480p render, scaled to 1080p on this machine (the Higgsfield upscaler refused this clip)",
      "review": "As generated, scaled from 480p to 1080p on this machine. Seedance refused the prompt with the real line (flagged, credits refunded), so this take says \"What the hell?!\" at 5.0 to 6.0 seconds. Lucia walks in at 2.5 seconds, looks down at the belly, lifts her hands and says the line. The Higgsfield upscaler refused this clip (flagged, credits refunded), so there is no sharpened 1080p version: a native 720p render would cost 56 credits and a native 1080p render 128.",
      "cost": "24 credits at 480p",
      "fps": "24",
@@ -2586,7 +2595,7 @@ window.ALT_SHOTS = {
      "seconds": 8.0,
      "res": "1920x1080",
      "bytes": 7920937,
-     "route": "native 1080p",
+     "route": "480p render, scaled to 1080p on this machine, spoken line replaced in an audio edit",
      "review": "Seedance v1 with its spoken line replaced by the \"What the fuck?\" from the Kling take, slowed 15 percent to cover her mouth movement from 5.0 to 5.9 seconds. The picture is the 480p render scaled to 1080p on this machine, so it is soft.",
      "cost": "No new generation (audio edit of Seedance v1)",
      "fps": "24",
