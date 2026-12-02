@@ -1,0 +1,23 @@
+Recreate the first image, a third-person gameplay frame from a photorealistic open-world video game, as a sharp, clean 16:9 frame, and keep everything in it exactly as it is. One change only: a red wrestling mask now lies on top of the low dresser inside the closet.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to recreate. It is small and soft, so render it sharp, but change nothing in it: the same room, the same man, the same pose, the same camera angle, the same framing, the same button prompt.
+Image 2: the same closet a moment earlier in better quality. Use it only for the detail of the closet: the top shelf, the rail, the hanging clothes, the backpack and the dresser. Ignore the picture-in-picture box with a person in its bottom-left corner and the name above it.
+Image 3: the mask to add, seen worn in an illustration. Take from it ONLY the mask: its red colour, its white patterns, its eye openings, its nose panel and its trim. Ignore the person and the background.
+Image 4: the same mask again, small. Use it to confirm the pattern on the front.
+Image 5: a wrestling mask of this kind as the game itself renders it. Use it for the material: soft stretch fabric with printed panels and stitched seams, sharp real-time game rendering. Ignore its colours, the menu text and the curtains.
+
+KEEP EXACTLY (from image 1)
+The bedroom corner: pink flamingo wallpaper on the left wall, the dark cap hanging on its hook, the brown handbag and the white handbag in the bottom-left corner, the corner of a lampshade at the left edge, the plain beige wall and the light switch on the right, the pink patterned curtain at the right edge.
+The closet with its white frame: on the top shelf the peach-coloured bag, the dark patterned box and the dark bag; the chrome rail with the hanging dark jacket, teal hoodie and dark blue shirts; the cool blue light on its back wall; the black backpack standing at the right; the low wooden dresser with drawers below.
+The man: in the same place and the same pose, standing at the closet seen from behind and slightly from his left, his head turned a little to the right. Short grey-brown hair, short beard, glasses, olive-green t-shirt, camouflage trousers.
+The camera: the same high third-person angle and the same framing.
+The button prompt at the bottom centre: the round triangle button glyph, the small teal hanger icon and the word WARDROBE in white capitals, in the same place and the same size, letter for letter. No other text anywhere.
+
+THE ONE CHANGE: THE RED MASK ON THE DRESSER
+The mask lies on the top of the low dresser inside the closet, in the open space at the front of the dresser top, to the left of the backpack. Nobody is wearing it. It is an empty fabric mask lying on its back with its face turned up and tipped toward the camera, slightly collapsed, with soft folds.
+Its design matches images 3 and 4 exactly: a bright red wrestling mask that covers the whole head, with white flame-like wing shapes sweeping up and back from the two white-rimmed almond-shaped eye openings, a jagged white wing along each cheek, a small gold emblem on the cheek, a darker pink-red pointed panel running down over the nose like a beak, and white trim along the bottom edge.
+It is about the size of the man's head. The closet light falls on it and it casts a soft shadow on the dresser top. It is the brightest and most eye-catching object in the closet. The purple headphones stay on the dresser top beside it.
+
+RENDERING
+The same game: sharp real-time rendering with deep focus, clean edges, no blur, no film grain, no compression blocks, no cinematic colour grade.
