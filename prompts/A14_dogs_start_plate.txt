@@ -1,0 +1,16 @@
+Edit the first image, a third-person gameplay frame from a photorealistic open-world video game, and keep everything exactly as it is: the man in the dark cap, olive-green t-shirt and camouflage trousers sitting on the jet ski with his back to the camera, the second jet ski at the left edge, the foaming water, the sandy beach with its wet dark sand and rocks, the line of trees, the upturned white and blue boat on its wooden props with the beach ball under it, the evening sunlight and the sky, the camera position and framing, and the same sharp real-time game rendering with deep focus. Two changes only.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to edit. Image 2: a close view of the two dogs that are already on this beach in image 1. Use it for what the dogs of this beach look like: small to medium, lean, short-haired dogs, one dark brown and one grey-tan.
+
+CHANGE 1: A PACK OF DOGS RUNS AT HIM
+About fifteen dogs are now charging down the beach toward the man on the jet ski. They come out of the trees and from behind the upturned boat and run across the sand toward the camera in a loose spread-out pack, at full gallop, with their ears back, mouths open and tongues out, kicking up little sprays of sand.
+They are dogs of the same kind as the two in image 2: small to medium, lean, short-haired. Their colours are mixed: dark brown, black, sandy, grey-tan and a few with white patches on the chest or paws. Each dog is different from the others. They are ordinary dogs, each with four legs, one head and one tail, drawn correctly.
+Depth: the nearest three dogs are already halfway down the beach, about eight metres from the man, and are the largest in the frame. Others follow behind them in the middle of the beach, and the last few are small in the distance, just coming out from under the boat and from between the tree trunks. The two dogs that were on the beach in image 1 are now part of the pack and run with it.
+Every dog casts a shadow on the sand in the same direction as the other shadows in the frame.
+
+CHANGE 2: REMOVE THE WATERMARK
+Remove the faint lettering in the bottom-right corner of the frame and fill the spot with the dark wet sand that is around it.
+
+KEEP THE HUD AND THE SUBTITLE
+The minimap in the bottom-left corner stays exactly as it is, with its distance text, its markers and its letter N. The subtitle line at the bottom centre stays exactly as it is, in the same place and the same size, letter for letter, with the speaker's name in green. Do not add, remove or change any other text.

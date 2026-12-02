@@ -1,0 +1,16 @@
+Edit the first image, a third-person gameplay frame from a photorealistic open-world video game, and keep everything exactly as it is: the same beach, trees, upturned boat with its beach ball, second jet ski, water, evening sunlight and sky, the same camera position and framing, the same minimap and subtitle line, and the same sharp real-time game rendering with deep focus. Two changes only: the pack of dogs has come much closer, and the man reacts.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to edit, about three seconds earlier. Image 2: a close view of two dogs of this beach. Use it only to keep the dogs true: small to medium, lean, short-haired.
+
+CHANGE 1: THE PACK HAS REACHED HIM
+It is the same pack of dogs as in image 1, the same individual dogs with the same colours and markings, about three seconds later. They have run down the beach and the front of the pack has reached the water.
+The nearest five dogs are now at the water's edge right in front of the jet ski, big in the frame: two of them are already splashing into the shallow foam beside the jet ski, and the others are bounding over the wet dark sand with their mouths open and tongues out.
+Behind them the rest of the pack is strung out across the lower half of the beach, still galloping toward him and kicking up sand. Two or three stragglers are still far back near the boat.
+Every dog is an ordinary dog with four legs, one head and one tail, drawn correctly, and every dog casts a shadow in the same direction as the other shadows in the frame. No dog is on the jet ski.
+
+CHANGE 2: THE MAN
+He stays on the jet ski in the same place, seen from behind in his dark cap, olive-green t-shirt and camouflage trousers. He leans back on the seat with his shoulders raised and has lifted his left hand off the handlebar, palm out toward the dogs.
+
+KEEP THE HUD AND THE SUBTITLE
+The minimap in the bottom-left corner and the subtitle line at the bottom centre stay exactly as they are in image 1, in the same place and the same size, letter for letter. Do not add, remove or change any other text.
