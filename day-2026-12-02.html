@@ -63,12 +63,18 @@
     {
       time: '0:02',
       title: 'Red hulk towers over Jason',
-      shot: null,
+      shot: 'A15',
       tag: 'Intro teaser, asked for in the second review at 0:02',
       where: 'Replaces the red hulk teaser at 0:02 to 0:04, where he is small and far away.',
-      what: 'The red hulk faces the camera and towers over a kneeling Jason, with hands bigger than Jason\'s head and a deeper red, and nothing else in the yard. He is modelled on the game\'s own mutated farmer.',
-      pending: 'No clip yet. The start and end frames are made and one take is rendered, but the video service is holding that take until the account holder confirms a rights prompt.',
-      picks: [], more: []
+      what: 'The red hulk faces the camera and towers over a kneeling Jason, with hands bigger than his head and a deeper red, and nothing else in the yard. He grabs Jason by the head, lifts him and roars. He is modelled on the mutated farmer of the game itself. No speech.',
+      moments: [
+        ['0.0', 'he towers over the kneeling man with both hands open'],
+        ['1.2', 'his hands close on the head of the kneeling man'],
+        ['2.5', 'he straightens and lifts him off the ground'],
+        ['3.8', 'he roars, to the end (5.0)']
+      ],
+      tip: 'For a two-second teaser, 0.0 to 2.0 carries the towering and the grab, and 3.0 to 5.0 the lift and the roar.',
+      picks: ['A15_kling40_1_1080p'], more: []
     },
     {
       time: '0:05',
@@ -301,7 +307,7 @@
   });
 
   var sum = document.getElementById('sum');
-  [['Shots', String(DAY.length)], ['Picks to use', String(nPicks)], ['Takes that day', String(nClips)], ['Waiting', '1 (red hulk)']].forEach(function (r) {
+  [['Shots', String(DAY.length)], ['Picks to use', String(nPicks)], ['Takes that day', String(nClips)], ['Generators', 'MAGI-2 and Kling 4.0']].forEach(function (r) {
     var d = el('div');
     d.appendChild(el('dt', null, r[0]));
     d.appendChild(el('dd', null, r[1]));
