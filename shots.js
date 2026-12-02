@@ -3607,7 +3607,7 @@ window.ALT_SHOTS = {
      "bytes": 6196869,
      "route": "native 1080p at 25 fps, first 4 seconds conformed on this machine to 29.97 fps, exactly 120 frames, speed unchanged",
      "review": "Exactly 4 seconds at the cut's 29.97 frames per second: 120 frames, measured on the file. The pack is on the beach and running at him from the first frame. More dogs come out from under the boat and from the trees until there are more than twenty, he throws his left hand up at about frame 60 (2.0 seconds), the leaders reach the wet sand at about frame 90 and one dog splashes into the water beside the jet ski from frame 100 to the end. The dogs keep four legs and their own colours on every sampled frame, and the beach, the boat, the minimap and the subtitle line hold. The two leading dogs gain little ground in the first two seconds, because the camera eases back as they come. First take, not retaken. Sound: surf and a rising chorus of barking from 1.6 seconds, no speech.",
-     "cost": "10 credits (4 seconds, native 1080p), plus 4 for two stills. The conform is a local edit.",
+     "cost": "10 credits (4 seconds, native 1080p), plus 3 for two stills. The conform is a local edit.",
      "fps": "29.97",
      "assets": [
       {
