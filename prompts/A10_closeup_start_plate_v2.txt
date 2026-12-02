@@ -1,0 +1,25 @@
+Make a new frame of the exact moment shown in the first image, seen from a new camera position: a tight close-up of the dark-haired woman's face. It must read as the next camera angle of the same gameplay capture of the same photorealistic open-world video game: the same place, the same daylight, the same two characters, the same sharp real-time game rendering with in-game character models and in-game skin shading. Deep focus: the background stays sharp enough that every object in it is recognisable. No film grain, no cinematic colour grade, no lens flare, no heavy background blur, no photo-studio look.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the scene at this moment (wide gameplay frame). Take from it the place, the light, her hair, her clothes, her skin tone and the button prompt in the corner.
+Image 2: the same scene a few seconds earlier from behind her. Take from it the look of her hair from the side and the left half of the place: the turquoise house wall, the porch, the yellow armchair.
+Images 3 and 4: her face from the front. Images 5 and 6: her face in three-quarter view. Image 7: her right profile. Image 8: her left profile. Images 3 to 8 show the same character of the same game. Take from them ONLY her face, ears, neck tattoos, earrings and necklace. Ignore their hairstyles and hair colours, the purple top, the salon rooms, the people behind her and every piece of menu text.
+Image 9: an earlier version of this close-up that is correct in everything except the angle of her head: it shows her almost in profile. Keep its rendering, its light, her hair, her skin, her tattoos, her jewellery, her top and the button prompt exactly, and turn the view so that her face is seen in three-quarter view as described below.
+
+CAMERA AND FRAMING
+The camera stands at her eye level about one metre from her, almost directly in front of her and only a little to her right, between her and the white fence. Close-up: she is framed from the collarbones to just above the top of her hair. Her head fills about two thirds of the frame height and sits slightly left of centre. Her face is turned only about 35 degrees away from the camera: a three-quarter view like images 5 and 6, NOT a profile. Both eyes are fully visible, and so are both eyebrows, the far cheek and both corners of her mouth. The bridge of her nose does not hide the far eye. Her nose points toward the right side of the frame. Her right cheek, right ear and the right side of her neck are the near side. Her shoulders are turned a little to the right. Level horizon, no tilt, no fisheye.
+
+HER FACE (must match images 3 to 8 exactly, not prettier, not younger, not smoother)
+Thick, dark, strongly arched eyebrows with a sharp outer tail. Large light-brown hazel eyes with dark upper lashes and a thin dark eyeliner wing. A straight nose with a soft rounded tip. Full lips in a muted mauve-pink. High cheekbones, a firm jaw and a rounded chin. Warm tan skin with visible pores and faint freckles across the nose and cheeks. The same proportions between eyes, nose and mouth as in image 3.
+
+HAIR, JEWELLERY, TATTOOS, CLOTHES
+Hair exactly as in images 1 and 2: dark brown, wavy, worn down to the shoulders, parted off-centre, a few loose strands by the cheek. Large thin gold hoop earrings and two small rings high on the ear, as in image 7. On the centre of her throat the violet snowflake-shaped tattoo from images 3 and 4. On the right side of her neck below the ear the red rose tattoo with green leaves from image 7, partly covered by her hair. A thin gold chain with the small script nameplate from images 3 and 4. The white ribbed tank top from image 1 with the red stripe and the blue stripe across the chest, and the black bra strap on her shoulder.
+
+EXPRESSION
+She has just seen something she cannot believe. Her eyes are wide and look down and to the right of the camera, at something out of frame at belly height. Her eyebrows are starting to rise. Her lips are pressed together, about to speak. Chin slightly pulled back. No smile.
+
+BACKGROUND (the same place as images 1 and 2, seen from the new angle, in the same hazy bright daylight)
+Behind her from left to right: the turquoise clapboard wall of the house with its white corner trim and white porch post, the mustard-yellow armchair on the grey wooden porch, the white wooden rails, then on the right the dark green tree, the green carport canopy and the white fence running away from the camera, as in image 9. Nobody else is in the frame.
+
+HUD
+In the bottom-right corner keep the single button prompt exactly as it is in image 1, same size, same place, same style, letter for letter: the word MANDY in white capitals followed by the round L2 button glyph. No other text, no subtitles, no minimap, no watermark anywhere in the frame.

@@ -1,0 +1,19 @@
+Edit the first image, a third-person gameplay frame from a photorealistic open-world video game, and keep everything exactly as it is: the same mangrove swamp with the same trees, roots, bushes, mud and water, the same low golden evening light and warm haze, the same camera position behind the man, the same sharp real-time game rendering with deep focus, and the same HUD. Three changes only.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to edit. Images 2 to 6 all show the same creature of the same game, the swamp ape that the player hunts. Image 2: the creature from the front, standing hunched. Image 3: the creature from the side. Image 4: the creature lunging, showing its fur, arms and clawed hands. Image 5: its head and face from close up. Image 6: the creature from the front under green light. Take from images 2 to 6 ONLY the creature. Ignore the rooms, the lights, the other people, the weapons and every piece of HUD text in them.
+
+CHANGE 1: ADD THE CREATURE
+The creature from images 2 to 6 now stands in the swamp about seven metres ahead of the man, on the muddy ground between the two large mangrove trunks slightly right of the centre of the frame. It is fully visible from head to feet and about as tall as the man, its feet planted in the mud, lit by the same golden evening light as the trees around it.
+Its look must match images 2 to 6 exactly: a man-sized, heavy, hunched ape-like figure with rounded shoulders and long arms that hang past its knees. Its whole body is covered in long, coarse, stringy dark brown fur that hangs in matted ropes. Clumps of bright green moss and swamp weed are tangled into the fur across its chest, shoulders and back. Long pale grey-green strands hang from its arms and flanks. Its head sits low between the shoulders with a dark, leathery, ape-like face half hidden under long hair, small deep-set eyes and no visible neck. Large dark hands with long curved claws. Big dark hairy feet. It is not a gorilla, not a bear and not a man in clean fur: it looks wet, dirty and overgrown.
+Its pose: it has stopped while moving away, its body half turned from the camera, and it looks back over its right shoulder straight at the man. Its arms hang loose and one hand rests against the trunk beside it.
+A thin yellow-green mist hangs low around its legs and drifts between the trunks near it.
+
+CHANGE 2: THE MAN
+The man stays the same person in the same clothes: short brown hair, olive-green t-shirt, camouflage trousers, dark boots, seen from behind in the same place in the frame. He has stopped walking. He now stands with his feet apart and holds a black pistol in both hands with his arms stretched out, aimed at the creature. His head is turned toward the creature.
+
+CHANGE 3: NOTHING ELSE MOVES
+Every tree, root, bush and patch of water stays where it is in image 1. No new objects, no other animals, no other people.
+
+HUD
+Keep every HUD element of image 1 exactly as it is, same size, same place, same style: the thin health bar with its round icon in the top-left corner, the small white compass arrow at the top centre with the blue location pin and the text 0.41 mi under it, the white numbers 7 66 with the pistol icon in the top-right corner, and the small white crosshair in the middle of the frame. Do not add, remove or change any text.
