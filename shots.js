@@ -2408,9 +2408,10 @@ window.ALT_SHOTS = {
    "title": "Pregnant Mandy, Lucia walks in",
    "note": "a shot of Mandy looking pregnant with Lucia walking into the scene looking at her saying \"What the fuck?\"",
    "timeline": "Not placed in the cut yet. The cut shows Mandy's house and yard from 8:29 to 8:52 (\"There's a myth that your neighbor Mandy is a secret serial...\") without Mandy herself, and Lucia from 1:13 to 1:30.",
-   "plan": "Cutscene framing with no HUD. Mandy stands by her fence, heavily pregnant, rubbing her belly. Lucia walks in from the right, sees the belly, stops short and says the line. Mandy shrugs.",
+   "plan": "Gameplay look: the game's third-person camera behind the player, real locations, the game's own prompts and minimap where the source frame has them. Main version: at the first meeting in her yard, Mandy in the outfit she wears there, heavily pregnant, holds up a pregnancy test and the player recoils with the line. Other versions have Lucia walk up to a pregnant Mandy at her fence, in a room of the Vice City Hospital and on Ocean Beach.",
    "flags": [
-    "Mandy's look comes from a reference image supplied by the team, Lucia's from the cut at 1:13. The supplied image is not on this page."
+    "Rebuilt from real gameplay frames after the first round was judged not to look like the game or its characters. Each start frame is a real frame of the game with the characters edited. The source frames come from other people's videos and are linked in the asset notes, not republished.",
+    "In the fence, hospital and beach versions Mandy has her later-game look (blue hoodie, braid) and the corner prompts WHAT THE FUCK? and CONGRATULATIONS are invented dialogue options in the style of the game's real prompts."
    ],
    "refs": [
     {
@@ -2424,18 +2425,208 @@ window.ALT_SHOTS = {
    ],
    "takes": [
     {
-     "key": "A10_kling40_1_1080p",
+     "key": "A10_apregnancytestfirstmeetinglookgameplay_kling40_1_1080p",
      "model": "Kling 4.0",
      "take": "1",
-     "variant": "",
+     "variant": "A pregnancy test, first-meeting look (gameplay)",
      "status": "pick",
-     "file": "clips/A10_kling40_1_1080p.mp4",
-     "poster": "posters/A10_kling40_1_1080p.jpg",
+     "file": "clips/A10_apregnancytestfirstmeetinglookgameplay_kling40_1_1080p.mp4",
+     "poster": "posters/A10_apregnancytestfirstmeetinglookgameplay_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 5378669,
+     "route": "native 1080p",
+     "review": "Kling 4.0 from a real gameplay frame of the first meeting with Mandy, with Jason as the player as in that scene. From the first frame she holds a pregnancy test up to him with her bare pregnant belly in full view, in the white knotted crop top and denim shorts she wears at that meeting, hair down. She says \"I'm pregnant!\" at 0.4 seconds; he puts his hands to his head and says \"What the fuck?!\" between 1.0 and 3.8 seconds (both checked by transcript); she laughs and pats her belly and the neighbour on the right shakes his head. Any two seconds from the start carry the whole gag. Flaws: the test itself is small on screen, so the belly does the work at a glance; his line is drawn out longer than asked; there is no HUD, because the real frame of this scene has none apart from a subtitle that was removed.",
+     "cost": "18.75 credits (5 seconds, native 1080p), plus 4 for two stills",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A10_test_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a real gameplay frame of the first meeting with Mandy (source frame: youtube.com/watch?v=kB5MeJWLH_U at 0:11, not republished here). The yard, the player and the bystander are the real ones. Mandy keeps the outfit and hair from that frame and is made heavily pregnant, holding up a pregnancy test. Her face was checked against a close-up from the same video (at 1:32) and against the image the team supplied.",
+       "platePrompt": "Edit the first image, which is a real gameplay frame, and keep it exactly as it is except for the two changes below: same blue house with the white porch fence, same yellow house, chain-link fence, potted plants, gravel with red petals, the same man in the white tank top, camouflage shorts and backwards grey cap seen from behind in the foreground, the same man in the dark t-shirt and sunglasses standing on the right, same daylight, same camera position and framing, and the same sharp real-time game rendering with deep focus (no background blur, no film grain, no cinematic colour grade).\nChange 1, the blonde woman: she is the same person in exactly the same outfit as in this frame (the white knotted crop top, the denim shorts, the sandals, the watch, her wavy dark-blonde hair worn down), and her face must match the second and third images exactly (the same character of the same game: the same strong arched eyebrows, heavy-lidded eyes, straight nose, full lips and jawline, not smoothed or made younger). She now stands one step closer to the man in the foreground, facing him and the camera, and she is heavily pregnant, about eight months: a large round bare pregnant belly between the knotted crop top and the low waistband of the denim shorts, impossible to miss. Her left hand rests on the side of the belly. With her right hand she holds a white plastic pregnancy test up at shoulder height, at arm's length toward the man, with its result window facing the camera and two clear pink lines in it. She looks at him with a big proud smile.\nChange 2: remove the subtitle text at the bottom of the frame. No text anywhere.",
+       "platePromptFile": "prompts/A10_test_start_plate.txt"
+      },
+      {
+       "file": "assets/A10_test_end.jpg",
+       "role": "End frame",
+       "note": "The start frame edited with Nano Banana 2.1: the player throws his hands up, Mandy laughs and pats her belly, still holding the test.",
+       "platePrompt": "Edit the first image, a gameplay frame, and keep everything exactly as it is: the same pregnant blonde woman with the same face, hair, body and clothes, the same white pregnancy test, the same houses, fences, plants and gravel, the same man in the dark t-shirt on the right, the same daylight, the same camera position and the same sharp real-time game rendering with deep focus. Two changes only.\nChange 1: the man in the white tank top and backwards grey cap in the foreground, still seen from behind, has taken half a step back and thrown both hands up beside his head with the fingers spread, in shock.\nChange 2: the pregnant woman still holds the pregnancy test up toward him and now pats her bare round belly with her other hand, laughing with her mouth open. Her face stays exactly the same person (the second image).\nNo text anywhere.",
+       "platePromptFile": "prompts/A10_test_end_plate.txt"
+      }
+     ],
+     "prompt": "Third-person gameplay footage captured from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. A sunny yard between a blue wooden house and a yellow wooden house. Real-time game rendering with deep focus, in-game character animation and facial animation. The camera is the game's third-person follow camera behind the man in the white tank top and backwards grey cap: it stays where it is and sways only slightly. No cuts, no zoom, no slow motion.\n0 to 1.5 seconds: the heavily pregnant blonde woman in the white knotted crop top and denim shorts holds a white pregnancy test up toward the man and wiggles it, her other hand on her big bare round belly, with a big proud smile. She says brightly, \"I'm pregnant!\"\nAt exactly 1.6 seconds the man in the white tank top, seen from behind, recoils half a step, throws both hands up beside his head and says, stunned and loud, \"What the fuck?\" He finishes by 2.8 seconds. Three words only.\n2.8 to 5 seconds: she laughs and pats her belly, still holding the test up. The man stays frozen with his hands up. The man in the dark t-shirt on the right slowly shakes his head. The last frame is the end frame.\nEveryone keeps exactly the faces, hair, bodies and clothes they have in the start and end frames. The pregnancy test stays the same white plastic stick the whole time. No added text, captions, subtitles, HUD or watermark. Sound: the two spoken lines, her laugh, gravel underfoot, birds, a light breeze, distant traffic.",
+     "promptFile": "prompts/A10_test_v1.txt"
+    },
+    {
+     "key": "A10_atmandysfencehoodielookgameplay_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "At Mandy's fence, hoodie look (gameplay)",
+     "status": "alt",
+     "file": "clips/A10_atmandysfencehoodielookgameplay_kling40_1_1080p.mp4",
+     "poster": "posters/A10_atmandysfencehoodielookgameplay_kling40_1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 7190654,
+     "route": "native 1080p",
+     "review": "Kling 4.0 from a real gameplay frame of Mandy at her fence on a later visit, so she wears her blue hoodie and braid, not the outfit from the first meeting. The camera is the third-person camera behind Lucia on the porch. She walks to the fence, sees the belly, leans in with both hands out and says \"What the... fuck?\" between 1.0 and 3.3 seconds, the last word landing as its own beat (checked by transcript). The WHAT THE FUCK? and CONGRATULATIONS prompts drop out at about 5 seconds and MANDY stays. Flaws: the line comes earlier than the 4 seconds asked for; Lucia leans further over the fence than a game character would; a low sound from 3.8 to 6.9 seconds is labelled as music by the transcriber and has not been listened to.",
+     "cost": "30 credits (8 seconds, native 1080p), plus 6 for three stills",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A10_yard_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a real gameplay frame of Mandy at her fence (source frame: youtube.com/watch?v=TDjFSCO9Vng at 0:14, not republished here). The player is swapped for Lucia, Mandy is made pregnant and the two dialogue prompts are reworded. Lucia's face and outfit come from real in-game frames (youtube.com/watch?v=qr80v6Gz3As at 14:15 and youtube.com/watch?v=G_20UiAgazk at 2:05, not republished here) and from the cut at 1:13.",
+       "platePrompt": "Edit the first image, which is a real gameplay frame, and keep it exactly as it is except for the three changes below: same turquoise house and porch, yellow armchair, white fence, black pickup under the green carport, yellow house, plants, owl statue, chain-link fence, daylight, camera position and framing, and the same sharp real-time game rendering with deep focus (no background blur, no film grain, no cinematic colour grade).\nChange 1, the player character: replace the blond man in the black tank top with the woman shown in the second, third and fourth images, who is the other playable character of the same game. She stands where he stood, at the same size, seen from behind and from her right side in the same third-person gameplay camera view, with her body and head turned toward the blonde woman so that the right side of her face is visible in profile. Keep her exactly as in the references: the face from the third image (strong dark eyebrows, brown eyes, full lips, gold hoop earrings, the small tattoo on the front of her throat, thin gold necklace), dark brown wavy shoulder-length hair worn down as in the fourth image, and from the second image the white knotted tank top with red and blue chest stripes, the light denim cut-off shorts and the grey canvas sneakers. No cap, no sunglasses, no headband.\nChange 2, the blonde woman: she is the same person, and her face must match the fifth and sixth images exactly (the same character of the same game: the same strong arched eyebrows, heavy-lidded eyes, straight nose, full lips and jawline, not smoothed or made younger). She keeps the same dark-blonde hair pulled back loosely into a messy braid over her shoulder with loose strands around her face, the same blue zip hoodie, the same blue shorts and the same yellow phone, but she is now heavily pregnant, about eight months. She stands upright behind the white fence instead of leaning on it. The hoodie hangs open over a large round pregnant belly in a tight white tank top, clearly visible above the top rail of the fence. One hand rests on the belly and the other holds the yellow phone at her side. She looks at the dark-haired woman with a small smile.\nChange 3, the button prompts in the bottom-right corner: keep their exact style (small white condensed uppercase text, right-aligned, each followed by its white button glyph). The top one now reads WHAT THE FUCK? followed by the round glyph with a cross. The second one now reads CONGRATULATIONS followed by the glyph with a square. The third one still reads MANDY followed by the L2 glyph. Remove the subtitle text in the lower middle of the frame. No other text anywhere.",
+       "platePromptFile": "prompts/A10_yard_start_plate.txt"
+      },
+      {
+       "file": "assets/A10_yard_end.jpg",
+       "role": "End frame",
+       "note": "The start frame edited with Nano Banana 2.1: Lucia at the fence with her hands out, Mandy rubbing her belly, the two dialogue prompts gone.",
+       "platePrompt": "Edit the first image, a gameplay frame, and keep everything exactly as it is: the same two women with the same faces, hair, bodies and clothes, the same porch, fence, houses, pickup, plants and daylight, the same camera position and the same sharp real-time game rendering with deep focus. Three changes only.\nChange 1: the dark-haired woman in the white knotted tank top and denim shorts has walked up to the white fence and stopped one step from it. She now stands side-on to the camera, facing the blonde woman, so her face is seen in clear right profile (the face in the second image). She stares down at the pregnant belly in disbelief: eyebrows raised, mouth open, both hands thrown out in front of her with the palms up.\nChange 2: the pregnant blonde woman in the open blue hoodie (her face stays exactly as it is, matching the third image) rubs her round belly with one hand and looks back at her with a slow smug smile, one shoulder slightly shrugged.\nChange 3: in the bottom-right corner remove the top two button prompts. Only the MANDY prompt with its L2 glyph stays, in the same place and style. No other text anywhere.",
+       "platePromptFile": "prompts/A10_yard_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "prompt": "Third-person gameplay footage captured from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. Real-time game rendering with deep focus, in-game character animation and facial animation. The camera is the game's third-person follow camera behind the dark-haired woman: it keeps its distance and sways only slightly as she moves. No cuts, no zoom, no slow motion.\n0 to 2 seconds: the dark-haired woman in the white knotted tank top and denim shorts walks across the wooden porch toward the white fence. Behind the fence the blonde woman in the open blue hoodie stands upright, heavily pregnant, one hand on her round belly, looking at her.\n2 to 4 seconds: the dark-haired woman notices the belly, stops short one step from the fence, leans her head forward and stares at it. The right side of her face stays toward the camera.\nAt exactly 4 seconds she throws both hands out, palms up, and says, stunned and loud, \"What the fuck?\" She finishes by 5.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only. While she speaks, the top two button prompts in the bottom-right corner disappear and the MANDY prompt stays.\n5.2 to 8 seconds: the pregnant blonde woman gives a slow smug smile, shrugs one shoulder and rubs her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. The button prompts are part of the game's HUD: they stay fixed in the corner and their letters never change shape. No added text, captions, subtitles or watermark. Sound: sneakers on wooden boards, the one spoken line, birds, a light breeze, distant traffic.",
+     "promptFile": "prompts/A10_yard_v2.txt"
+    },
+    {
+     "key": "A10_atthebeachhoodielookgameplay_kling40_2_1080p",
+     "model": "Kling 4.0",
+     "take": "2",
+     "variant": "At the beach, hoodie look (gameplay)",
+     "status": "alt",
+     "file": "clips/A10_atthebeachhoodielookgameplay_kling40_2_1080p.mp4",
+     "poster": "posters/A10_atthebeachhoodielookgameplay_kling40_2_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 6053060,
+     "route": "native 1080p",
+     "review": "Kling 4.0 from a real gameplay frame on Ocean Beach, with that frame's minimap. Lucia walks up, stops two steps from Mandy and says \"What the fuck?!\" between 2.6 and 4.4 seconds (checked by transcript); Mandy laughs and rubs her belly. Nothing pops in or out on the sand this time. Flaws: the two dialogue prompts drop out at about 2 seconds, before the line; Mandy has the later-game hoodie look, not the first-meeting look.",
+     "cost": "30 credits (8 seconds, native 1080p)",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A10_beach_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a real gameplay frame on Ocean Beach (source frame: youtube.com/watch?v=DQqv-E4guu8 at 13:40, not republished here). The player is swapped for Lucia, the tourist for a pregnant Mandy, and the GREET and TAUNT prompts are reworded. The minimap is the real one from that frame.",
+       "platePrompt": "Edit the first image, which is a real gameplay frame on a beach, and keep it exactly as it is except for the three changes below: same white sand, turquoise sea, boats, beachgoers in the background, towels, cloudy sky and daylight, same camera position and framing, the same minimap in the bottom-left corner, and the same sharp real-time game rendering with deep focus (no background blur, no film grain, no cinematic colour grade).\nChange 1, the player character: replace the man in the green shirt and grey cap in the foreground with the woman shown in the second, third and fourth images, who is the other playable character of the same game. She stands where he stood, at the same size, seen from behind and from her right side in the same third-person gameplay camera view, with her head turned toward the other person so that the right side of her face is visible in profile. Keep her exactly as in the references: the face from the third image (strong dark eyebrows, brown eyes, full lips, gold hoop earrings, the small tattoo on the front of her throat, thin gold necklace), dark brown wavy shoulder-length hair worn down as in the fourth image, and from the second image the white knotted tank top with red and blue chest stripes, the light denim cut-off shorts and the grey canvas sneakers. No cap, no sunglasses, no headband.\nChange 2: replace the man in swim shorts standing in front of her with the blonde woman from the fifth and sixth images, a character of the same game. She stands where he stood, facing the camera, barefoot in the sand. Her face must match the fifth and sixth images exactly (the same strong arched eyebrows, heavy-lidded eyes, straight nose, full lips and jawline, not smoothed or made younger), with her dark-blonde hair pulled back loosely into a messy braid over her shoulder and loose strands around her face. She wears her blue zip hoodie open over a tight white tank top, with blue shorts. She is heavily pregnant, about eight months: a large round belly under the white tank top, one hand resting on it, the other holding her yellow phone at her side. She looks at the dark-haired woman with a small smile.\nChange 3, the button prompts in the bottom-right corner: keep their exact style (small white condensed uppercase text, right-aligned, each followed by its white button glyph). The top one now reads WHAT THE FUCK? followed by the round glyph with a cross. The second one now reads CONGRATULATIONS followed by the glyph with a square. The third one now reads MANDY followed by the L2 glyph. No other text anywhere. Keep the minimap exactly as it is.",
+       "platePromptFile": "prompts/A10_beach_start_plate.txt"
+      },
+      {
+       "file": "assets/A10_beach_end.jpg",
+       "role": "End frame",
+       "note": "The start frame edited with Nano Banana 2.1: Lucia closer with her hands out, Mandy rubbing her belly, the two dialogue prompts gone.",
+       "platePrompt": "Edit the first image, a gameplay frame on a beach, and keep everything exactly as it is: the same two women with the same faces, hair, bodies and clothes, the same sand, sea, boats, beachgoers and sky, the same camera position, the same minimap in the bottom-left corner and the same sharp real-time game rendering with deep focus. Three changes only.\nChange 1: the dark-haired woman in the white knotted tank top and denim shorts has walked two steps closer and stopped. She is still seen from behind and from her right side, with the right side of her face visible in profile (the face in the second image). She stares down at the pregnant belly in disbelief: eyebrows raised, mouth open, both hands thrown out in front of her with the palms up.\nChange 2: the pregnant blonde woman in the open blue hoodie rubs her round belly with one hand and looks back at her with a slow smug smile, one shoulder slightly shrugged.\nChange 3: in the bottom-right corner remove the top two button prompts. Only the MANDY prompt with its L2 glyph stays, in the same place and style. No other text anywhere. Keep the minimap exactly as it is.",
+       "platePromptFile": "prompts/A10_beach_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "prompt": "Third-person gameplay footage captured from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. A busy white-sand beach by a turquoise sea in daylight. Real-time game rendering with deep focus, in-game character animation and facial animation. The camera is the game's third-person follow camera behind the dark-haired woman: it keeps its distance and sways only slightly as she moves. No cuts, no zoom, no slow motion.\n0 to 2 seconds: the dark-haired woman in the white knotted tank top and denim shorts walks across the sand toward the blonde woman in the open blue hoodie, who stands barefoot facing her, heavily pregnant, one hand on her round belly. Beachgoers move in the background and small waves roll in.\n2 to 4 seconds: the dark-haired woman notices the belly and stops short two steps away from her. She stays at that distance for the rest of the shot and never touches her. She leans her head forward and stares at the belly. The right side of her face stays toward the camera.\nAt exactly 4 seconds she throws both hands out, palms up, and says, stunned and loud, \"What the fuck?\" She finishes by 5.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only. While she speaks, the top two button prompts in the bottom-right corner disappear and the MANDY prompt stays.\n5.2 to 8 seconds: the pregnant blonde woman gives a slow smug smile, shrugs one shoulder and rubs her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. The minimap in the bottom-left corner and the button prompts are part of the game's HUD: they stay fixed in their corners and their letters never change shape. The towels, bags and people on the sand stay exactly where they are in the start frame: no object appears on the sand and none disappears. No added text, captions, subtitles or watermark. Sound: footsteps in sand, the one spoken line, waves, gulls, distant beach chatter.",
+     "promptFile": "prompts/A10_beach_v2.txt"
+    },
+    {
+     "key": "A10_atthebeachhoodielookgameplay_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "At the beach, hoodie look (gameplay)",
+     "status": "rejected",
+     "file": "clips/A10_atthebeachhoodielookgameplay_kling40_1_1080p.mp4",
+     "poster": "posters/A10_atthebeachhoodielookgameplay_kling40_1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 6657681,
+     "route": "native 1080p",
+     "review": "Rejected. A black cooler box appears on the sand at about 1 second and is gone by 4 seconds, and Lucia walks right up against Mandy before stepping back. Take 2 fixed both.",
+     "cost": "30 credits (8 seconds, native 1080p), plus 4 for two stills",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A10_beach_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a real gameplay frame on Ocean Beach (source frame: youtube.com/watch?v=DQqv-E4guu8 at 13:40, not republished here). The player is swapped for Lucia, the tourist for a pregnant Mandy, and the GREET and TAUNT prompts are reworded. The minimap is the real one from that frame.",
+       "platePrompt": "Edit the first image, which is a real gameplay frame on a beach, and keep it exactly as it is except for the three changes below: same white sand, turquoise sea, boats, beachgoers in the background, towels, cloudy sky and daylight, same camera position and framing, the same minimap in the bottom-left corner, and the same sharp real-time game rendering with deep focus (no background blur, no film grain, no cinematic colour grade).\nChange 1, the player character: replace the man in the green shirt and grey cap in the foreground with the woman shown in the second, third and fourth images, who is the other playable character of the same game. She stands where he stood, at the same size, seen from behind and from her right side in the same third-person gameplay camera view, with her head turned toward the other person so that the right side of her face is visible in profile. Keep her exactly as in the references: the face from the third image (strong dark eyebrows, brown eyes, full lips, gold hoop earrings, the small tattoo on the front of her throat, thin gold necklace), dark brown wavy shoulder-length hair worn down as in the fourth image, and from the second image the white knotted tank top with red and blue chest stripes, the light denim cut-off shorts and the grey canvas sneakers. No cap, no sunglasses, no headband.\nChange 2: replace the man in swim shorts standing in front of her with the blonde woman from the fifth and sixth images, a character of the same game. She stands where he stood, facing the camera, barefoot in the sand. Her face must match the fifth and sixth images exactly (the same strong arched eyebrows, heavy-lidded eyes, straight nose, full lips and jawline, not smoothed or made younger), with her dark-blonde hair pulled back loosely into a messy braid over her shoulder and loose strands around her face. She wears her blue zip hoodie open over a tight white tank top, with blue shorts. She is heavily pregnant, about eight months: a large round belly under the white tank top, one hand resting on it, the other holding her yellow phone at her side. She looks at the dark-haired woman with a small smile.\nChange 3, the button prompts in the bottom-right corner: keep their exact style (small white condensed uppercase text, right-aligned, each followed by its white button glyph). The top one now reads WHAT THE FUCK? followed by the round glyph with a cross. The second one now reads CONGRATULATIONS followed by the glyph with a square. The third one now reads MANDY followed by the L2 glyph. No other text anywhere. Keep the minimap exactly as it is.",
+       "platePromptFile": "prompts/A10_beach_start_plate.txt"
+      },
+      {
+       "file": "assets/A10_beach_end.jpg",
+       "role": "End frame",
+       "note": "The start frame edited with Nano Banana 2.1: Lucia closer with her hands out, Mandy rubbing her belly, the two dialogue prompts gone.",
+       "platePrompt": "Edit the first image, a gameplay frame on a beach, and keep everything exactly as it is: the same two women with the same faces, hair, bodies and clothes, the same sand, sea, boats, beachgoers and sky, the same camera position, the same minimap in the bottom-left corner and the same sharp real-time game rendering with deep focus. Three changes only.\nChange 1: the dark-haired woman in the white knotted tank top and denim shorts has walked two steps closer and stopped. She is still seen from behind and from her right side, with the right side of her face visible in profile (the face in the second image). She stares down at the pregnant belly in disbelief: eyebrows raised, mouth open, both hands thrown out in front of her with the palms up.\nChange 2: the pregnant blonde woman in the open blue hoodie rubs her round belly with one hand and looks back at her with a slow smug smile, one shoulder slightly shrugged.\nChange 3: in the bottom-right corner remove the top two button prompts. Only the MANDY prompt with its L2 glyph stays, in the same place and style. No other text anywhere. Keep the minimap exactly as it is.",
+       "platePromptFile": "prompts/A10_beach_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "prompt": "Third-person gameplay footage captured from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. A busy white-sand beach by a turquoise sea in daylight. Real-time game rendering with deep focus, in-game character animation and facial animation. The camera is the game's third-person follow camera behind the dark-haired woman: it keeps its distance and sways only slightly as she moves. No cuts, no zoom, no slow motion.\n0 to 2 seconds: the dark-haired woman in the white knotted tank top and denim shorts walks across the sand toward the blonde woman in the open blue hoodie, who stands barefoot facing her, heavily pregnant, one hand on her round belly. Beachgoers move in the background and small waves roll in.\n2 to 4 seconds: the dark-haired woman notices the belly, stops short two steps away, leans her head forward and stares at it. The right side of her face stays toward the camera.\nAt exactly 4 seconds she throws both hands out, palms up, and says, stunned and loud, \"What the fuck?\" She finishes by 5.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only. While she speaks, the top two button prompts in the bottom-right corner disappear and the MANDY prompt stays.\n5.2 to 8 seconds: the pregnant blonde woman gives a slow smug smile, shrugs one shoulder and rubs her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. The minimap in the bottom-left corner and the button prompts are part of the game's HUD: they stay fixed in their corners and their letters never change shape. No added text, captions, subtitles or watermark. Sound: footsteps in sand, the one spoken line, waves, gulls, distant beach chatter.",
+     "promptFile": "prompts/A10_beach_v1.txt"
+    },
+    {
+     "key": "A10_atthehospitalgameplay_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "At the hospital (gameplay)",
+     "status": "alt",
+     "file": "clips/A10_atthehospitalgameplay_kling40_1_1080p.mp4",
+     "poster": "posters/A10_atthehospitalgameplay_kling40_1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 5632558,
+     "route": "native 1080p",
+     "review": "Kling 4.0 from a real gameplay frame of a room in the Vice City Hospital, with that frame's minimap. Lucia walks in, turns to the bed, leans in with her hands out and says \"What the fuck?\" at 2.8 to 4.3 seconds (checked by transcript). Mandy sits on the edge of the bed in a hospital gown under her blue hoodie, with her braid, patting a very large belly, and lifts a hand in a shrug near the end. Flaws: Lucia first walks a few steps toward the window with her back to the camera before she turns; Mandy's hospital gown is invented, since there is no reference of her in a hospital; she has the later-game hoodie look, not the first-meeting look.",
+     "cost": "30 credits (8 seconds, native 1080p), plus 4 for two stills",
+     "fps": "24",
+     "assets": [
+      {
+       "file": "assets/A10_hospital_start.jpg",
+       "role": "Start frame",
+       "note": "Built with Nano Banana 2.1 from a real gameplay frame of a room in the Vice City Hospital (source frame: youtube.com/watch?v=H_HVq9U4uUA at 3:15, not republished here). The player is swapped for Lucia, the cleaner is removed and a pregnant Mandy sits on the bed. The minimap is the real one from that frame.",
+       "platePrompt": "Edit the first image, which is a real gameplay frame of a hospital room, and keep it exactly as it is except for the three changes below: same room, hospital bed with the green blanket, white cabinet, television, sofa, window, wooden door, wall chart, monitor and wall equipment, same daylight, same camera position and framing, the same minimap in the bottom-left corner, and the same sharp real-time game rendering with deep focus (no background blur, no film grain, no cinematic colour grade).\nChange 1, the player character: replace the man in the white tank top with the woman shown in the second, third and fourth images, who is the other playable character of the same game. She stands where he stood, at the same size, seen from behind and from her right side in the same third-person gameplay camera view, with her head turned toward the bed so that the right side of her face is visible in profile. Keep her exactly as in the references: the face from the third image (strong dark eyebrows, brown eyes, full lips, gold hoop earrings, the small tattoo on the front of her throat, thin gold necklace), dark brown wavy shoulder-length hair worn down as in the fourth image, and from the second image the white knotted tank top with red and blue chest stripes, the light denim cut-off shorts and the grey canvas sneakers. No cap, no sunglasses, no headband.\nChange 2: remove the woman with the mop by the window completely.\nChange 3: the blonde woman from the fifth and sixth images, a character of the same game, now sits on the near edge of the hospital bed, facing the camera, feet on the floor. Her face must match the fifth and sixth images exactly (the same strong arched eyebrows, heavy-lidded eyes, straight nose, full lips and jawline, not smoothed or made younger), with her dark-blonde hair pulled back loosely into a messy braid over her shoulder and loose strands around her face. She wears her blue zip hoodie open over a pale blue hospital gown, with a hospital wristband. She is heavily pregnant, about nine months: a very large round belly under the gown, one hand resting on it, the other hand propping her up on the mattress. She looks at the dark-haired woman with a tired little smile.\nDo not add any text. Keep the minimap exactly as it is.",
+       "platePromptFile": "prompts/A10_hospital_start_plate.txt"
+      },
+      {
+       "file": "assets/A10_hospital_end.jpg",
+       "role": "End frame",
+       "note": "The start frame edited with Nano Banana 2.1: Lucia closer to the bed with her hands out, Mandy patting her belly.",
+       "platePrompt": "Edit the first image, a gameplay frame of a hospital room, and keep everything exactly as it is: the same two women with the same faces, hair, bodies and clothes, the same room, bed, furniture and daylight, the same camera position, the same minimap in the bottom-left corner and the same sharp real-time game rendering with deep focus. Two changes only.\nChange 1: the dark-haired woman in the white knotted tank top and denim shorts has walked two steps closer to the bed and stopped. She is still seen from behind and from her right side, with the right side of her face visible in profile (the face in the second image). She stares down at the pregnant belly in disbelief: eyebrows raised, mouth open, both hands thrown out in front of her with the palms up.\nChange 2: the pregnant blonde woman sitting on the edge of the bed pats her very large round belly with one hand and looks back at her with a slow smug smile, one shoulder slightly shrugged.\nDo not add any text. Keep the minimap exactly as it is.",
+       "platePromptFile": "prompts/A10_hospital_end_plate.txt"
+      },
+      {
+       "file": "assets/A10_lucia_ref.jpg",
+       "role": "Reference",
+       "note": "Lucia as she appears in the cut at 1:13, used as the reference for the end frame."
+      }
+     ],
+     "prompt": "Third-person gameplay footage captured from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. A hospital room in daylight. Real-time game rendering with deep focus, in-game character animation and facial animation. The camera is the game's third-person follow camera behind the dark-haired woman: it keeps its distance and sways only slightly as she moves. No cuts, no zoom, no slow motion.\n0 to 2 seconds: the dark-haired woman in the white knotted tank top and denim shorts walks into the room toward the hospital bed. On the edge of the bed sits the blonde woman with the braid, in a blue hoodie over a hospital gown, heavily pregnant, one hand on her very large round belly, looking at her.\n2 to 4 seconds: the dark-haired woman notices the belly, stops short two steps from the bed, leans her head forward and stares at it. The right side of her face stays toward the camera.\nAt exactly 4 seconds she throws both hands out, palms up, and says, stunned and loud, \"What the fuck?\" She finishes by 5.2 seconds. Only she speaks, clearly, with her lips in sync with the words. Three words only.\n5.2 to 8 seconds: the pregnant blonde woman gives a slow smug smile, shrugs one shoulder and pats her belly. The dark-haired woman keeps staring at the belly with her hands out. The last frame is the end frame.\nBoth women keep exactly the faces, hair, bodies and clothes they have in the start and end frames. The minimap in the bottom-left corner is part of the game's HUD and stays fixed and unchanged. No added text, captions, subtitles or watermark. Sound: sneakers on a hard floor, the one spoken line, a quiet heart monitor beep, air conditioning hum, muffled hospital corridor.",
+     "promptFile": "prompts/A10_hospital_v1.txt"
+    },
+    {
+     "key": "A10_earliertakescutscenelook_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Earlier takes (cutscene look)",
+     "status": "alt",
+     "file": "clips/A10_earliertakescutscenelook_kling40_1_1080p.mp4",
+     "poster": "posters/A10_earliertakescutscenelook_kling40_1_1080p.jpg",
      "seconds": 8.0,
      "res": "1920x1080",
      "bytes": 7816030,
      "route": "native 1080p",
-     "review": "The only generator that accepted the real line. Lucia walks in from the right at 1.5 seconds, stops right beside Mandy and stares down at the belly, says \"What the fuck?\" at 4.8 to 5.6 seconds (checked by transcript), then turns with her hands out while Mandy laughs. Flaws: Lucia stands closer than two steps and is seen from the side with her hair over her face while she speaks, so her mouth is hardly visible on the line.",
+     "review": "The only generator that accepted the real line. Lucia walks in from the right at 1.5 seconds, stops right beside Mandy and stares down at the belly, says \"What the fuck?\" at 4.8 to 5.6 seconds (checked by transcript), then turns with her hands out while Mandy laughs. Flaws: Lucia stands closer than two steps and is seen from the side with her hair over her face while she speaks, so her mouth is hardly visible on the line. Superseded on 2026-12-01 by the gameplay-look takes: this round was judged not to look like the game or its characters (cutscene framing, no HUD, Mandy and Lucia built from a single image each).",
      "cost": "30 credits (8 seconds, native 1080p)",
      "fps": "24",
      "assets": [
@@ -2463,13 +2654,13 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A10_mandy_v1.txt"
     },
     {
-     "key": "A10_magi2_1_1080p",
+     "key": "A10_earliertakescutscenelook_magi2_1_1080p",
      "model": "MAGI-2",
      "take": "1",
-     "variant": "",
+     "variant": "Earlier takes (cutscene look)",
      "status": "alt",
-     "file": "clips/A10_magi2_1_1080p.mp4",
-     "poster": "posters/A10_magi2_1_1080p.jpg",
+     "file": "clips/A10_earliertakescutscenelook_magi2_1_1080p.mp4",
+     "poster": "posters/A10_earliertakescutscenelook_magi2_1_1080p.jpg",
      "seconds": 8.1,
      "res": "1920x1080",
      "bytes": 8842466,
@@ -2502,13 +2693,13 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A10_mandy_v1_hell.txt"
     },
     {
-     "key": "A10_magi2_1reallinedubbedin_1080p",
+     "key": "A10_earliertakescutscenelook_magi2_1reallinedubbedin_1080p",
      "model": "MAGI-2",
      "take": "1 (real line dubbed in)",
-     "variant": "",
+     "variant": "Earlier takes (cutscene look)",
      "status": "alt",
-     "file": "clips/A10_magi2_1reallinedubbedin_1080p.mp4",
-     "poster": "posters/A10_magi2_1reallinedubbedin_1080p.jpg",
+     "file": "clips/A10_earliertakescutscenelook_magi2_1reallinedubbedin_1080p.mp4",
+     "poster": "posters/A10_earliertakescutscenelook_magi2_1reallinedubbedin_1080p.jpg",
      "seconds": 8.1,
      "res": "1920x1080",
      "bytes": 8907248,
@@ -2541,13 +2732,13 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A10_mandy_v1_hell.txt"
     },
     {
-     "key": "A10_seedance25_v1_1080p",
+     "key": "A10_earliertakescutscenelook_seedance25_v1_1080p",
      "model": "Seedance 2.5",
      "take": "v1",
-     "variant": "",
+     "variant": "Earlier takes (cutscene look)",
      "status": "alt",
-     "file": "clips/A10_seedance25_v1_1080p.mp4",
-     "poster": "posters/A10_seedance25_v1_1080p.jpg",
+     "file": "clips/A10_earliertakescutscenelook_seedance25_v1_1080p.mp4",
+     "poster": "posters/A10_earliertakescutscenelook_seedance25_v1_1080p.jpg",
      "seconds": 8.0,
      "res": "1920x1080",
      "bytes": 7860302,
@@ -2577,7 +2768,7 @@ window.ALT_SHOTS = {
       }
      ],
      "original": {
-      "file": "clips/A10_seedance25_v1_480p_original.mp4",
+      "file": "clips/A10_earliertakescutscenelook_seedance25_v1_480p_original.mp4",
       "label": "480p original",
       "bytes": 2541567
      },
@@ -2585,13 +2776,13 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A10_mandy_v1_hell.txt"
     },
     {
-     "key": "A10_seedance25_v1reallinedubbedin_1080p",
+     "key": "A10_earliertakescutscenelook_seedance25_v1reallinedubbedin_1080p",
      "model": "Seedance 2.5",
      "take": "v1 (real line dubbed in)",
-     "variant": "",
+     "variant": "Earlier takes (cutscene look)",
      "status": "alt",
-     "file": "clips/A10_seedance25_v1reallinedubbedin_1080p.mp4",
-     "poster": "posters/A10_seedance25_v1reallinedubbedin_1080p.jpg",
+     "file": "clips/A10_earliertakescutscenelook_seedance25_v1reallinedubbedin_1080p.mp4",
+     "poster": "posters/A10_earliertakescutscenelook_seedance25_v1reallinedubbedin_1080p.jpg",
      "seconds": 8.0,
      "res": "1920x1080",
      "bytes": 7920937,
