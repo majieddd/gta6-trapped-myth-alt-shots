@@ -1,0 +1,19 @@
+Underwater third-person gameplay footage captured from a photorealistic modern open-world action video game, continuing exactly from the start frame and ending exactly on the end frame. One continuous four-second shot inside a round aquarium tank: a man swims across the tank, a huge orca surges out of the murk behind him, takes him in its jaws and carries him off. Real-time game rendering with the soft, murky underwater look of the start frame. No cuts, no zoom, no slow motion.
+
+THE MAN. Dark short hair, an olive-green t-shirt, camouflage trousers and dark boots. He swims underwater with his back to the camera. He keeps exactly the look he has in the start frame.
+
+THE ORCA. One very large orca, far bigger than the man: a glossy black body, a white oval patch behind each eye, a white chin and belly, a grey saddle patch behind a tall black dorsal fin, broad paddle-shaped flippers and a wide tail. It looks exactly as it does in the end frame on every frame in which it is visible, softened by the murky water like everything else. There is only one orca.
+
+SETTING. A round aquarium tank with a curved wall of dark window panels, murky purple-blue water full of drifting specks and a pale sandy floor. The tank stays exactly as in the start frame.
+
+CAMERA. The game's third-person follow camera behind the swimmer. It holds its place and drifts only slightly. The framing at the end equals the framing at the start.
+
+ACTION, SECOND BY SECOND. Everything happens fast.
+0 to 0.5 seconds: the man swims forward with a breaststroke kick. Behind him, on the left, a huge dark shape surges out of the murk with its mouth opening: the orca.
+0.5 to 1.2 seconds: with one powerful stroke of its tail the orca reaches him and closes its jaws around his middle from the side. Bubbles burst from them.
+1.2 to 2.5 seconds: the orca shakes him hard from side to side, twice. A thick dark red cloud billows through the water around its head and streams of bubbles rise. The red glow at the edges of the picture deepens and the health bar in the top-left corner drains to empty.
+2.5 to 4 seconds: the orca levels out and glides to the right with slow strokes of its tail, carrying the man in its jaws, with the red cloud trailing behind it. The last frame is the end frame.
+
+SOUND. Muffled underwater ambience and the low rush of moving water. A deep whoosh as the orca arrives, a heavy thud and a burst of bubbles as it takes him, churning water as it shakes, a single long whale call, then bubbles fading. No music, no spoken words, no narrator.
+
+HUD. The HUD of the start frame is part of the game and stays fixed for the whole shot: the heart and lungs bars in the top-left corner, the compass bar with the location pin and the text 334 ft at the top centre, the stars and the three round icons in the top-right corner, the minimap in the bottom-left corner and the prompts DIVE and SURFACE in the bottom-right corner. Their letters and numbers never change shape. Only the health bar empties. No added text, no captions, no subtitles, no watermark.

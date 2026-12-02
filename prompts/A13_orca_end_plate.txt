@@ -1,0 +1,14 @@
+Edit the first image, an underwater third-person gameplay frame from a photorealistic open-world video game, and keep everything exactly as it is: the same round aquarium tank with its curved wall of dark window panels, the same murky purple-blue water with drifting specks, the same sandy floor, the same red damage glow around the edges of the picture, the same camera position and framing, the same soft underwater look with its slight colour fringing, and the same HUD. Two changes only.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to edit. Image 2: the same tank a moment earlier with the orca beside the swimmer. Take from it the orca: its size next to the man, its black body, the white patch behind its eye, its white chin and belly and the grey saddle behind its tall fin, and how the murky water softens it. Images 3 and 4: the same orca of the same game in clearer water, close up. Use them only for the shape of its head, mouth, fins and markings. Ignore the other swimmer, the bright water and the button prompts in images 3 and 4.
+
+CHANGE 1: THE ORCA HAS HIM IN ITS JAWS
+The orca from image 2 is now in the middle of the frame, seen from its side with its head pointing to the right. It is huge next to the man, as in image 2: its head alone is as long as his whole upper half. Its mouth is clamped around the man's middle. The man hangs crosswise in its jaws: his head, shoulders and arms trail out of one side of its mouth and his legs in the camouflage trousers trail out of the other side. He still wears the olive-green t-shirt and camouflage trousers.
+A thick dark red cloud billows through the water around the orca's mouth and trails behind it, with streams of bubbles rising from it. The orca's tail is bent in mid stroke. Its black-and-white markings match image 2 exactly and it has the same soft, murky underwater look as everything else in the frame.
+
+CHANGE 2: THE DAMAGE
+The red glow around the edges of the picture is deeper and reaches further toward the middle. The health bar at the top-left, next to the heart icon, is empty: a dark bar with no red left in it.
+
+HUD (everything else stays exactly as in image 1, same size, same place, letter for letter)
+Top-left: the heart icon with its bar and the lungs icon with its teal bar under it. Top centre: the blue compass bar with the letters S, W and N, the round marker and the green location pin with the text 334 ft. Top-right: the row of stars with the two on the right lit, and the three round red icons under them. Bottom-left: the minimap. Bottom-right: the prompts DIVE with the R1 glyph and SURFACE with the X glyph. Do not add, remove or change any other text.
