@@ -1,0 +1,17 @@
+Edit the first image, a gameplay frame, and keep everything exactly as it is: the dark-haired woman in the white tank top and denim shorts in the foreground with her back to the camera, the porch, the white fence, the two houses, the black pickup under the green canopy, the plants, the daylight, the camera position and framing, the button prompts, and the same sharp real-time game rendering with deep focus (no background blur, no film grain, no cinematic colour grade). Two changes only.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to edit. Images 2, 3 and 4: the blonde woman, the same character of the same game, wearing her bikini in another scene. Take from them the bikini and her necklaces, and use them to keep her face and hair true. Ignore the kitchen, the night light, the man, the subtitles and the button prompts in them.
+Image 5: the man to add, standing, in his white tank top and camouflage shorts. Take from it his build and his clothes. Ignore the other man, the house, the night light and the subtitle.
+Image 6: the same man's face up close. Take from it his face and his hair. Ignore the room, the woman behind him and the menu text.
+
+CHANGE 1: THE PREGNANT BLONDE WOMAN WEARS HER BIKINI
+She stays exactly where she is behind the white fence, in the same pose with one hand resting on her belly, with the same face, the same loose wavy dark-blonde hair and the same small smile, looking at the dark-haired woman. She is still heavily pregnant, about eight months: a large round pregnant belly, impossible to miss, clearly visible above the top rail of the fence.
+Instead of the crop top and the shorts she now wears the bikini from images 2, 3 and 4: a triangle bikini top in mint-green leopard print with a thin pink trim and a small gold ring at its centre, tied behind her neck, and the matching leopard-print bikini bottoms with thin pink side strings, sitting low under her belly. Thin layered gold necklaces, as in image 4. A wristwatch and thin bracelets as before.
+
+CHANGE 2: ADD THE MAN IN THE BACKGROUND
+A man now stands in the background on the driveway beside the black pickup under the green canopy, behind the blonde woman and to her right, about four metres further from the camera than she is. He is clearly smaller in the frame than she is and stands partly in the shade of the canopy, so that the eye goes to her first and finds him second.
+He is the man from images 5 and 6: shaggy dark-blond hair, short stubble, a tanned athletic build, a white sleeveless tank top with a faded print, camouflage cargo shorts and a wristwatch. He faces the camera, rubs the back of his neck with one hand and gives an awkward half smile, looking toward the dark-haired woman.
+
+HUD
+The three button prompts in the bottom-right corner stay exactly as they are in image 1, letter for letter and in the same order: WHAT THE FUCK? then CONGRATULATIONS then MANDY, each with its button glyph. Do not add, remove or change any other text.

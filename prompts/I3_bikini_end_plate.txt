@@ -1,0 +1,16 @@
+Edit the first image, a gameplay frame, and keep everything exactly as it is: the same three people with the same faces, hair, bodies and clothes, the same porch, white fence, houses, black pickup under the green canopy, plants and daylight, the same camera position and framing, the same button prompts, and the same sharp real-time game rendering with deep focus. Three small changes of pose only. Nobody has moved from where they stand.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to edit. Image 2: the blonde woman's face and bikini in the game itself. Image 3: the man's face in the game itself. Use images 2 and 3 only to keep the two faces true. Ignore everything else in them.
+
+CHANGE 1: THE PREGNANT BLONDE WOMAN
+She stays behind the fence in her mint-green leopard-print bikini with her large round pregnant belly in clear view above the top rail. One hand still rests on her belly. Her other hand is now raised beside her shoulder with the thumb pointing back over her shoulder at the man behind her. She grins at the dark-haired woman.
+
+CHANGE 2: THE MAN IN THE BACKGROUND
+He stays beside the black pickup under the green canopy, the same size in the frame and partly in the shade. He now holds both hands up in front of him at chest height with the palms turned up, his shoulders lifted in a shrug, with a sheepish grin.
+
+CHANGE 3: THE DARK-HAIRED WOMAN IN THE FOREGROUND
+She stays where she is with her back to the camera. Both her hands are now thrown out in front of her with the palms up, and her head is turned slightly toward the man.
+
+HUD
+The three button prompts in the bottom-right corner stay exactly as they are in image 1, letter for letter and in the same order: WHAT THE FUCK? then CONGRATULATIONS then MANDY, each with its button glyph. Do not add, remove or change any other text.
