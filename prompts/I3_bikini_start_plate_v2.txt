@@ -1,0 +1,20 @@
+Edit the first image, a gameplay frame, and keep everything exactly as it is: the dark-haired woman in the white tank top and denim shorts in the foreground with her back to the camera, the pregnant blonde woman in the leopard-print bikini with one hand on her belly, the man in the white tank top beside the black pickup, all three faces, hair, bodies, clothes and positions, the turquoise house, the yellow house with blue shutters, the black pickup under the green canopy, the yellow chair, the potted plants, the chain-link fence on the right, the daylight, the camera position and framing, the button prompts, and the same sharp real-time game rendering with deep focus (no background blur, no film grain, no cinematic colour grade). One change only.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to edit.
+Image 2: the same blonde woman in the same bikini in another scene of the same game, seen in full. Take from it only the bikini bottoms and the shape of her hips and legs. Ignore the room, the light and everything else in it.
+Image 3: her face up close in the game. Use it only to keep her face and hair true. Ignore everything else in it.
+
+THE ONE CHANGE: THE WHITE RAILING BETWEEN THE TWO WOMEN IS GONE
+Remove the white wooden porch railing in the middle of the frame, all of it: the two horizontal rails that cross in front of the blonde woman's hips and thighs, the diagonal stair handrail in front of her legs, and the white posts they are fixed to (the tall post behind the dark-haired woman's shoulder, the post beside the palm plant, and the two short stair posts in the foreground, including the one the dark-haired woman's left hand rests on). No rail, post or bar of any kind remains between the camera and the blonde woman.
+Keep the short white fence at the far left edge of the frame beside the yellow chair, and keep the chain-link fence on the right.
+
+WHAT IS SEEN INSTEAD
+The wooden porch now ends in an open edge, with two low wooden steps leading down to the pale concrete driveway.
+The blonde woman stands exactly where she stood, at the same size, in the same pose, and is now seen in full from head to feet with nothing in front of her: her large round pregnant belly, the matching mint-green leopard-print bikini bottoms with thin pink side strings sitting low under her belly, her bare legs in natural proportion to her body, and her feet in flat sandals on the concrete, with a soft shadow on the ground beside her.
+Where the rails used to be, the lower part of the black pickup (bumper, grille, front wheel) and the concrete driveway are now visible.
+The dark-haired woman's left hand, which rested on the stair post, now hangs relaxed at her side. Nothing else about her changes.
+The potted plants stay in the lower right corner. No leaf overlaps the blonde woman: if the tall croton plant with the orange and green leaves would cover her legs, slide that one pot a little to the right.
+
+HUD
+The three button prompts in the bottom-right corner stay exactly as they are in image 1, letter for letter and in the same order: WHAT THE FUCK? then CONGRATULATIONS then MANDY, each with its button glyph. Do not add, remove or change any other text.
