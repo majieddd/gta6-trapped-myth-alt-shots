@@ -76,6 +76,9 @@ h4 { font-size: 17px; line-height: 1.35; }
 .clip-heading h4 { margin: 0; font-size: 16px; line-height: 1.35; font-weight: 720; color: #214a88; }
 .clip-heading p { font-size: 12px; color: #5e6e84; margin: 2px 0 0; }
 .duration { font: 500 12px var(--mono); color: #50627a; background: #eef2f7; border-radius: 5px; padding: 3px 5px; white-space: nowrap; }
+.clip-panel audio { display: block; width: calc(100% - 28px); height: 40px; margin: 12px 14px 0; }
+.clip-links { display: flex; justify-content: flex-end; padding: 4px 14px 0; font-size: 13px; }
+.clip-links a { color: #2c578e; text-decoration-color: #bccee3; text-underline-offset: 3px; }
 .said { margin: 0; padding: 16px 18px 18px 40px; position: relative; font-size: 16px; line-height: 1.6; color: #2c3b50; }
 .said::before { content: "\201C"; position: absolute; left: 14px; top: 6px; font: 700 34px/1 Georgia, serif; color: #a9bce9; }
 .clip-foot { padding: 0 18px 12px 40px; font-size: 12px; color: #6b7b90; }

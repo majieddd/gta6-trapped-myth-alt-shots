@@ -169,7 +169,7 @@ const NOTES = [
     said: ['When I open up the first shipping container, it should end up in that trippy place. I open it, and then it\'s the trippy place.'] },
   { n: 40, tab: 'scenes', scene: 'Break the mermaid out of her tank', who: '', title: 'Start with him already at the tank',
     change: 'Open the myth with the player already standing at the mermaid\'s tank.',
-    ref: 'Mermaid tank myth, first shot', t: [['51:55', '52:00']],
+    ref: 'Mermaid tank myth, first shot', t: [['51:51', '52:01']],
     said: ['If you break the mermaid out of the tank, you should just have it to where he\'s already standing there.'] },
   { n: 41, tab: 'scenes', scene: 'Abducted by an alien, you turn into an alien', who: '', title: 'Use different abduction footage',
     change: 'This shot looks too much like another one in the cut. Use different footage, such as the reworked UFO abduction shot from note 19, so it looks different.',
@@ -222,9 +222,17 @@ const $ = s => document.querySelector(s);
 const pad = n => String(n).padStart(2, '0');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const secs = t => t.split(':').reduce((a, b) => a * 60 + Number(b), 0);
+const HAS_CLIPS = typeof CLIPS !== 'undefined';
 const dur = n => {
-  const s = n.t.reduce((a, [x, y]) => a + secs(y) - secs(x), 0);
+  const s = HAS_CLIPS && CLIPS[n.n] ? CLIPS[n.n] : n.t.reduce((a, [x, y]) => a + secs(y) - secs(x), 0);
   return s >= 60 ? `${Math.floor(s / 60)}m ${pad(s % 60)}s` : `${s}s`;
+};
+const audio = n => {
+  if (!HAS_CLIPS || !CLIPS[n.n]) return '';
+  const file = `clips/${pad(n.n)}.mp3`;
+  const name = `V6 note ${pad(n.n)} - ${n.title.replace(/["\\/:*?<>|]/g, '')}.mp3`;
+  return `<audio controls preload="none" src="${file}" aria-label="Audio of note ${pad(n.n)} from the review call"></audio>
+      <div class="clip-links"><a href="${file}" download="${esc(name)}">Download clip</a></div>`;
 };
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
@@ -252,6 +260,7 @@ function body(n) {
     <div class="correction-copy"><p class="copy-label">The change</p><p class="change-text">${esc(n.change)}</p><p class="scene-ref">${esc(n.ref)}</p>${status}</div>
     <div class="correction-media"><section class="clip-panel walkthrough" aria-label="What was said in the review">
       <header class="clip-heading"><div><h4>In the review</h4><p>Review call · ${times}</p></div><span class="duration">${dur(n)}</span></header>
+      ${audio(n)}
       <blockquote class="said">${n.said.map(esc).join('<br><br>')}</blockquote>
       <p class="clip-foot">Auto transcript of the call, lightly cleaned</p>
     </section></div>
