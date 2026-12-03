@@ -217,6 +217,11 @@ const TABS = [
   { id: 'ai', label: 'AI notes', sub: 'Shots that need an AI-made or AI-edited insert.', pick: n => n.ai },
   { id: 'waiting', label: 'Waiting on', sub: 'Notes that need a recording or a clip before they can be done.', pick: n => n.wait, group: n => n.wait.who },
 ];
+const HAS_FIO = typeof FRAMEIO !== 'undefined';
+if (HAS_FIO) {
+  TABS.push({ id: 'frameio', label: 'Frame.io comments', sub: 'The comments proposed for the V6 cut on Frame.io, at the time each one would sit. Not posted yet.',
+    count: () => FRAMEIO.length + FRAMEIO_GENERAL.length });
+}
 
 const $ = s => document.querySelector(s);
 const pad = n => String(n).padStart(2, '0');
@@ -277,14 +282,102 @@ function card(n, t) {
   return `<article class="correction-card" id="${id}"><header class="correction-header">${num}${title}<a class="permalink" href="#${t}/${pad(n.n)}" aria-label="Link to note ${pad(n.n)}">#${pad(n.n)}</a></header>${body(n)}</article>`;
 }
 
+// Frame.io comments tab
+const byN = k => NOTES.find(x => x.n === k);
+const tc = s => {
+  const w = Math.floor(s);
+  const f = Math.min(29, Math.round((s - w) * 30));
+  return `${pad(Math.floor(w / 3600))}:${pad(Math.floor(w / 60) % 60)}:${pad(w % 60)};${pad(f)}`;
+};
+const mss = s => `${Math.floor(s / 60)}:${pad(Math.floor(s % 60))}`;
+const fioAll = () => HAS_FIO ? [...FRAMEIO, ...FRAMEIO_GENERAL] : [];
+const fioWhere = c => c.at === undefined ? 'No timecode' : tc(c.at) + (c.to ? ` to ${tc(c.to)}` : '');
+
+function fioCard(c, i) {
+  const id = pad(i);
+  const src = c.notes.map(byN);
+  const lead = src[0];
+  const place = lead.tab === 'scenes' ? lead.scene : HOME[lead.tab];
+  let meta = `<span>${esc(place)}</span><span>From note${src.length > 1 ? 's' : ''} ${c.notes.map(pad).join(', ')}</span>`;
+  if (src.some(n => n.ai)) meta += '<span class="tag ai">AI insert</span>';
+  src.filter(n => n.wait).forEach(n => { meta += `<span class="tag wait">Waiting on ${esc(n.wait.who)}</span>`; });
+  if (src.some(n => n.check)) meta += '<span class="tag check">Check by ear</span>';
+  if (c.touch) meta += `<span class="tag touch">Near Frame.io #${c.touch.k}</span>`;
+  const num = c.at === undefined
+    ? '<span class="correction-number fio-when"><small>Whole</small><b>cut</b></span>'
+    : `<span class="correction-number fio-when"><small>V6 at</small><b>${mss(c.at)}</b></span>`;
+  const title = `<div class="correction-title"><div class="correction-meta">${meta}</div><h3>${esc(c.title)}</h3></div>`;
+  let status = '';
+  if (c.touch) {
+    const e = FRAME_EXISTING.find(x => x.k === c.touch.k);
+    status += `<p class="action-status touch"><b>Frame.io #${c.touch.k}${e ? ` at ${e.tc}` : ''}:</b> ${esc(c.touch.how)}</p>`;
+  }
+  src.filter(n => n.wait).forEach(n => { status += `<p class="action-status"><b>Waiting on ${esc(n.wait.who)}:</b> ${esc(n.wait.text)}.</p>`; });
+  src.filter(n => n.check).forEach(n => { status += `<p class="action-status check"><b>Check by ear (note ${pad(n.n)}):</b> ${esc(n.check)}</p>`; });
+  const links = src.map(n => `<li><a href="#${n.tab}/${pad(n.n)}"><b>${pad(n.n)}</b>${esc(n.title)}</a></li>`).join('');
+  const body = `<div class="correction-body">
+    <div class="correction-copy"><p class="copy-label">Comment to post</p><p class="fio-text">${esc(c.text)}</p>
+      <div class="fio-row"><code class="fio-tc">${fioWhere(c)}</code><button type="button" class="ctrl fio-copy" data-copy="${i - 1}">Copy comment</button></div>${status}</div>
+    <div class="correction-media"><section class="clip-panel walkthrough" aria-label="Where this comes from in the review">
+      <header class="clip-heading"><div><h4>From the review</h4><p>Audio of note ${pad(lead.n)}${src.length > 1 ? `, plus ${src.length - 1} more below` : ''}</p></div><span class="duration">${dur(lead)}</span></header>
+      ${audio(lead)}
+      <ul class="fio-src">${links}</ul>
+    </section></div>
+  </div>`;
+  const cid = `card-frameio-${id}`;
+  if (view === 'list') {
+    return `<article class="correction-card compact-card" id="${cid}"><details><summary>${num}${title}<span class="expand-indicator" aria-hidden="true">+</span></summary>${body}</details></article>`;
+  }
+  return `<article class="correction-card" id="${cid}"><header class="correction-header">${num}${title}<a class="permalink" href="#frameio/${id}" aria-label="Link to comment ${id}">#${id}</a></header>${body}</article>`;
+}
+
+function fioText() {
+  const lines = ['GTA 6 Myths V6: proposed Frame.io comments (not posted yet)', ''];
+  FRAMEIO.forEach(c => lines.push(`${fioWhere(c)}  ${c.text}  [${c.notes.length > 1 ? 'notes' : 'note'} ${c.notes.join(', ')}]`));
+  lines.push('', 'General, no timecode');
+  FRAMEIO_GENERAL.forEach(c => lines.push(`- ${c.text}  [${c.notes.length > 1 ? 'notes' : 'note'} ${c.notes.join(', ')}]`));
+  return lines.join('\n');
+}
+
+function renderFrameio(t) {
+  const all = fioAll();
+  const jump = `<label class="jump-label">Jump to a comment<select data-jump aria-label="Jump to a numbered comment"><option value="">Choose a comment</option>${all.map((c, i) => `<option value="#frameio/${pad(i + 1)}">${pad(i + 1)} · ${c.at === undefined ? 'whole cut' : mss(c.at)} · ${esc(c.title)}</option>`).join('')}</select></label>`;
+  const intro = `<div class="fio-note"><b>Nothing has been posted to Frame.io yet.</b> ${FRAMEIO.length} comments sit at a point on the V6 timeline (shown as Frame.io's timecode) and ${FRAMEIO_GENERAL.length} are general, for the whole cut. Each one links back to its review note and the audio of it. Comments near one of the ${FRAME_EXISTING.length} already on the cut say so.
+    <div class="fio-tools"><a class="ctrl" href="${FRAME_SHARE}" target="_blank" rel="noopener">Open V6 on Frame.io</a><button type="button" class="ctrl fio-copy" data-copy="all">Copy all comments</button></div></div>`;
+  const existing = `<details class="parked fio-existing"><summary>Already on Frame.io (${FRAME_EXISTING.length})</summary><table class="fio-table"><tbody>${FRAME_EXISTING.map(e => `<tr><td>#${e.k}</td><td>${e.tc}</td><td>${esc(e.text)}</td></tr>`).join('')}</tbody></table></details>`;
+  let cards = '<div class="section-divider"><span>On the timeline</span><strong>In the order V6 plays</strong></div>';
+  FRAMEIO.forEach((c, i) => { cards += fioCard(c, i + 1); });
+  cards += '<div class="section-divider"><span>General</span><strong>No timecode, for the whole cut</strong></div>';
+  FRAMEIO_GENERAL.forEach((c, i) => { cards += fioCard(c, FRAMEIO.length + i + 1); });
+  const skip = FRAMEIO_SKIP.map(s => `<li>Note${s.notes.length > 1 ? 's' : ''} ${s.notes.map(pad).join(', ')}: ${esc(s.why)}</li>`).join('');
+  cards += `<div class="parked"><h3>No comment of their own</h3><ul class="fio-skip">${skip}<li>The myths watched with no change asked get no comment.</li></ul></div>`;
+  $('#panel').innerHTML = `<header class="sec-head"><div><h2>${t.label}</h2><p>${t.sub}</p></div>${jump}</header>${intro}${existing}<div class="correction-list">${cards}</div>`;
+}
+
+function copyText(text, btn) {
+  const done = () => { const was = btn.textContent; btn.textContent = 'Copied'; btn.classList.add('done'); setTimeout(() => { btn.textContent = was; btn.classList.remove('done'); }, 1500); };
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { if (document.execCommand('copy')) done(); } catch (e) { /* copy blocked */ }
+    ta.remove();
+  };
+  try {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback);
+    else fallback();
+  } catch (e) { fallback(); }
+}
+
 function renderTabs() {
-  $('#tabs').innerHTML = TABS.map(t => `<button data-tab="${t.id}" aria-current="${t.id === tab ? 'page' : 'false'}" class="${t.id === tab ? 'chosen' : ''}">${t.label} <small>${NOTES.filter(t.pick).length}</small></button>`).join('');
+  $('#tabs').innerHTML = TABS.map(t => `<button data-tab="${t.id}" aria-current="${t.id === tab ? 'page' : 'false'}" class="${t.id === tab ? 'chosen' : ''}">${t.label} <small>${t.count ? t.count() : NOTES.filter(t.pick).length}</small></button>`).join('');
 }
 
 function renderPanel() {
   const q = $('#query').value.trim().toLowerCase();
   if (q) return renderSearch(q);
   const t = TABS.find(x => x.id === tab);
+  if (t.id === 'frameio') return renderFrameio(t);
   const list = NOTES.filter(t.pick);
   if (t.group) {
     const order = [...new Set(list.map(t.group))];
@@ -306,8 +399,11 @@ function renderPanel() {
 
 function renderSearch(q) {
   const hits = NOTES.filter(n => [n.title, n.change, n.scene, n.who, n.ref, n.said.join(' '), pad(n.n)].join(' ').toLowerCase().includes(q));
-  const rows = hits.map(n => `<a class="correction-hit" href="#${n.tab}/${pad(n.n)}"><span class="hit-number">${pad(n.n)}</span><div><h3>${esc(n.title)}</h3><p>${esc(n.scene)}${n.who ? ' · ' + esc(n.who) : ''}</p></div><span class="hit-go">Open</span></a>`).join('');
-  $('#panel').innerHTML = `<h2 class="result-heading">${hits.length} ${hits.length === 1 ? 'note matches' : 'notes match'}</h2>${hits.length ? `<div class="result-list">${rows}</div>` : '<p class="empty">No note matches that search.</p>'}`;
+  let rows = hits.map(n => `<a class="correction-hit" href="#${n.tab}/${pad(n.n)}"><span class="hit-number">${pad(n.n)}</span><div><h3>${esc(n.title)}</h3><p>${esc(n.scene)}${n.who ? ' · ' + esc(n.who) : ''}</p></div><span class="hit-go">Open</span></a>`).join('');
+  const fio = fioAll().map((c, i) => ({ c, i: i + 1 })).filter(({ c }) => [c.title, c.text].join(' ').toLowerCase().includes(q));
+  rows += fio.map(({ c, i }) => `<a class="correction-hit" href="#frameio/${pad(i)}"><span class="hit-number">${c.at === undefined ? 'All' : mss(c.at)}</span><div><h3>${esc(c.title)}</h3><p>Frame.io comment ${pad(i)} · from note${c.notes.length > 1 ? 's' : ''} ${c.notes.map(pad).join(', ')}</p></div><span class="hit-go">Open</span></a>`).join('');
+  const total = hits.length + fio.length;
+  $('#panel').innerHTML = `<h2 class="result-heading">${total} ${total === 1 ? 'match' : 'matches'}</h2>${total ? `<div class="result-list">${rows}</div>` : '<p class="empty">Nothing matches that search.</p>'}`;
 }
 
 function renderViews() {
@@ -329,8 +425,15 @@ function route() {
     if (el) {
       const d = el.querySelector('details');
       if (d) d.open = true;
-      el.scrollIntoView({ block: 'start' });
-      if (document.fonts) document.fonts.ready.then(() => el.scrollIntoView({ block: 'start' }));
+      // jump, not glide: a smooth scroll that a later font load interrupts can stop short of the card
+      const jump = () => {
+        const root = document.documentElement;
+        root.style.scrollBehavior = 'auto';
+        el.scrollIntoView({ block: 'start' });
+        root.style.scrollBehavior = '';
+      };
+      jump();
+      if (document.fonts) document.fonts.ready.then(jump);
       el.classList.add('lit');
       setTimeout(() => el.classList.remove('lit'), 1600);
     }
@@ -348,6 +451,12 @@ $('#panel').addEventListener('change', e => {
   if (e.target.matches('[data-jump]') && e.target.value) location.hash = e.target.value;
 });
 $('#panel').addEventListener('click', e => {
+  const b = e.target.closest('button[data-copy]');
+  if (b) {
+    const k = b.dataset.copy;
+    copyText(k === 'all' ? fioText() : fioAll()[Number(k)].text, b);
+    return;
+  }
   const a = e.target.closest('a.correction-hit');
   if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); }
 });

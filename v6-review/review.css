@@ -129,3 +129,31 @@ footer { display: flex; justify-content: space-between; gap: 12px; border-top: 1
   .clip-foot { padding-left: 34px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* Frame.io comments tab */
+.fio-note { padding: 15px 18px; background: #fff; border: 1px solid var(--faint); border-left: 3px solid var(--blue); border-radius: 9px; font-size: 15px; line-height: 1.55; color: #2c3b50; }
+.fio-note a { color: #2c578e; text-decoration-color: #bccee3; text-underline-offset: 3px; }
+.fio-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 11px; }
+.fio-tools a.ctrl { text-decoration: none; }
+.correction-number.fio-when { flex-basis: 86px; }
+.correction-number.fio-when b { font-size: 19px; }
+.fio-text { font-size: 18px; line-height: 1.55; color: var(--ink); margin: 8px 0 12px; padding: 12px 14px; background: #f7f9fc; border: 1px solid #dce3ec; border-radius: 8px; }
+.fio-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.fio-tc { font: 600 14px var(--mono); color: #234fc6; background: #eef3ff; border-radius: 5px; padding: 4px 7px; }
+.ctrl.fio-copy { background: #fff; cursor: pointer; font-family: inherit; }
+.ctrl.fio-copy.done { color: #1f6b3a; border-color: #9cc9ab; }
+.correction-meta .tag.touch { color: #213f7a; background: #e6eefc; }
+.action-status.touch { border-left-color: #4f7fd6; background: #eef3ff; color: #213f7a; }
+.fio-src { list-style: none; margin: 0; padding: 12px 14px 14px; display: grid; gap: 7px; font-size: 15px; line-height: 1.4; }
+.fio-src a { color: #2c578e; text-decoration-color: #bccee3; text-underline-offset: 3px; }
+.fio-src b { font: 650 14px var(--mono); color: #41648e; margin-right: 6px; }
+.fio-existing summary { cursor: pointer; font-weight: 700; font-size: 16px; }
+.fio-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 8px; }
+.fio-table td { padding: 6px 10px 6px 0; vertical-align: top; border-top: 1px solid #eef1f5; }
+.fio-table td:first-child, .fio-table td:nth-child(2) { font: 600 13px var(--mono); color: #50627a; white-space: nowrap; }
+.fio-skip { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+@media (max-width: 760px) {
+  .correction-number.fio-when { flex-basis: 70px; }
+  .correction-number.fio-when b { font-size: 16px; }
+  .fio-text { font-size: 16px; }
+  .fio-table td:nth-child(2) { display: none; }
+}
