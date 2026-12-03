@@ -15,7 +15,7 @@ const NOTES = [
     ref: 'Throughout V6', t: [['6:27', '6:36'], ['7:30', '8:13']],
     said: ['My recommendation is don\'t put it on the top left corner. I would give it a little bit of breathing space.', 'I honestly like it there. I think right there is going to be the best.'] },
   { n: 4, tab: 'overall', scene: 'Whole cut', who: 'Reaction cam', title: 'Put the reaction cam on the right',
-    change: 'Our face cam goes bottom right, because the top left has to stay clear for the health bars and wanted stars. Mock up both layouts (myth left with cam right, and flipped) to compare.',
+    change: 'Our face cam goes bottom right, because the top left has to stay clear for the health bars and wanted stars. On the call he asked to see both layouts (myth left with cam right, and flipped), then settled on this one (note 5).',
     ref: 'Throughout V6', t: [['8:13', '9:51']],
     said: ['Maybe bottom right. Top left, we need to see the stars.', 'And then how it would look if we flipped it, to where the myth is on the right and the cam reaction is on the left.'] },
   { n: 5, tab: 'overall', scene: 'Whole cut', who: 'Layout', title: 'Use this layout as the template for every myth',
@@ -95,7 +95,7 @@ const NOTES = [
     ref: 'Fall damage myth, the 10,000 foot fall', t: [['19:40', '19:52']],
     said: ['I would say to make that a stronger laugh track, a little bit louder when I fall.'] },
   { n: 23, tab: 'scenes', scene: 'Every NPC has a secret life', who: 'Shawn', title: 'Add the "few hours" voiceover',
-    change: 'Add Alex\'s voiceover before the check-back line, roughly: "Shawn\'s gonna be following them for a few hours, so we\'re gonna check back on this one later." There was a line before "check back later". The recording is on the website.',
+    change: 'Use Alex\'s full voiceover line in place of the short check-back line, roughly: "Shawn\'s gonna be following them for a few hours, so we\'re gonna check back on this one later." There was a line before "check back later". The recording is on the website.',
     ref: 'NPC secret life, before "we\'ll check back on this one later"', t: [['21:28', '22:04'], ['23:22', '23:35']],
     said: ['We should include the line of me saying Shawn\'s gonna be following them for a few hours, so we\'re gonna check back on this one later.'] },
   { n: 24, tab: 'scenes', scene: 'Every NPC has a secret life', who: 'Shawn', title: 'Show Shawn picking who to follow',
@@ -124,23 +124,22 @@ const NOTES = [
     wait: { who: 'Alex', text: 'the re-recorded jet line' },
     said: ['For my scene of me stealing a jet in GTA 6, I\'m gonna voice that over too.'] },
   { n: 30, tab: 'scenes', scene: 'Feed bodies to alligators', who: 'Alex', title: 'Let the alligator scene play out',
-    change: 'Use the original footage of the alligator running at the cop and eating him, and let it play instead of cutting away. The current cut was skipping an open inventory screen.',
+    change: 'Use the original footage of the alligator running at the cop who is shooting at Alex and eating him, and let it play instead of cutting away. It had been cut because Alex\'s inventory was open; keep it anyway.',
     ref: 'Alligator myth, before he eats the cop', t: [['31:18', '33:43']],
     said: ['Just let that scene play out instead of it cutting, you know what I mean?'] },
   { n: 31, tab: 'scenes', scene: 'Sacrifice humans to summon the devil', who: 'Alex and Tanner', title: 'Add the ending where Alex burns the demon',
-    change: 'The scene ends on Tanner\'s scare. Add the ending from Alex\'s second take: back downstairs the demon comes alive, Alex throws fire at it, it dies, and he says "myth confirmed". It is about five seconds and can stay raw. If the take can\'t be found, the current ending is fine.',
-    ref: 'Summon the devil, after Tanner\'s scare', t: [['34:37', '36:52']],
+    change: 'Before Tanner\'s scare, let the scene play on with the ending from Alex\'s second take: back downstairs the demon comes alive, Alex throws fire at it, it dies, and he says "myth confirmed". The scene still ends on Tanner\'s scare. It is about five seconds and can stay raw. If the take can\'t be found, the current ending is fine.',
+    ref: 'Summon the devil, just before Tanner\'s scare', t: [['34:37', '36:52']],
     wait: { who: 'Editor', text: 'find Alex\'s second take' },
     said: ['You would have to show the devil coming alive, and then me burning up the devil, and then me saying myth confirmed.', 'And if you can\'t find it, it\'s fine.'] },
-  { n: 32, tab: 'scenes', scene: 'Sacrifice humans to summon the devil', who: 'Tanner', title: 'Bleep Tanner\'s swearing with a ding',
+  { n: 32, tab: 'scenes', scene: 'Sacrifice humans to summon the devil', who: 'Alex', title: 'Bleep Alex\'s swearing with a ding',
     change: 'Bleep "You motherf*ckers!" with a ding.',
-    ref: 'Summon the devil, end of Tanner\'s scare', t: [['37:43', '38:08']],
+    ref: 'Summon the devil, Alex\'s shout when Tanner scares him', t: [['37:43', '38:08']],
     said: ['You mother... ding!', 'That is funny.'] },
   { n: 33, tab: 'scenes', scene: 'Taking pictures makes people fight you', who: 'Kat', title: 'Add Kat\'s "myth confirmed"',
     change: 'Kat will record a "myth confirmed" voiceover for this scene.',
-    ref: 'Taking pictures myth', t: [['39:35', '39:53']],
+    ref: 'Taking pictures myth, on its "myth confirmed" graphic', t: [['39:35', '39:53']],
     wait: { who: 'Kat', text: 'the "myth confirmed" voiceover' },
-    check: 'Hard to hear which scene. It was said right after the photo myth and the Lucia call; the photo myth is Kat\'s and ends without a verdict.',
     said: ['I\'m gonna mention myth confirmed. So Kat will say myth confirmed for that scene.'] },
   { n: 34, tab: 'scenes', scene: 'Tanks are indestructible', who: 'Alex', title: 'Start the tank a second earlier',
     change: 'Start on the wide shot of Alex running up to the tank, about a second before he jumps on.',
@@ -159,9 +158,8 @@ const NOTES = [
     ref: 'Bigfoot, as Alan turns the corner', t: [['46:30', '47:05']], ai: true,
     said: ['What if you AI that shot of him standing there right when he turns the corner? Just AI it and then cut to the other shot.'] },
   { n: 38, tab: 'scenes', scene: 'Every NPC has a secret life', who: 'Shawn', title: 'Cut back to gameplay after "keep following her"',
-    change: 'After Shawn\'s "I\'m just gonna keep following her", cut back to the gameplay instead of the current shot.',
+    change: 'While Shawn says "You know what, I\'m just gonna keep following her", show the gameplay instead of the camera shot of him.',
     ref: 'NPC secret life, "I\'m just gonna keep following her"', t: [['47:28', '47:50']],
-    check: 'Hard to hear in the recording. Check this one against the call before changing it.',
     said: ['It should cut back to the gameplay instead of this shot here.'] },
   { n: 39, tab: 'scenes', scene: 'Travel to other dimensions', who: 'Alan', title: 'Open the first container straight into the trippy place',
     change: 'Opening the first shipping container should go straight into the trippy place, with nothing in between.',
@@ -178,7 +176,7 @@ const NOTES = [
   { n: 42, tab: 'scenes', scene: 'Murman', who: '', title: 'Drop the "Bubba wants you" line',
     change: 'Cut the "Bubba wants you" line and go straight to "Hey, I\'m leaving, I\'m out of here."',
     ref: 'Murman, before "Hey, I\'m leaving"', t: [['55:26', '55:42']],
-    check: 'Hard to hear in the recording. Check this one against the call before changing it.',
+    check: 'Hard to hear in the recording. In V6 the line just before "Hey, I\'m leaving" (10:58) transcribes as "yeah, but once you show", most likely "Bubba wants you". Listen there before cutting it.',
     said: ['Without the Bubba wants you... yeah, that\'s it.'] },
   { n: 43, tab: 'scenes', scene: 'Hiding underwater makes the cops lose you', who: 'Alan', title: 'Have Alan die underwater',
     change: 'Alan dies back on land, which looks wrong for an underwater myth. Make him die underwater: the slow-motion death with the red tint can be placed there.',
@@ -303,11 +301,16 @@ function fioCard(c, i) {
   src.filter(n => n.wait).forEach(n => { meta += `<span class="tag wait">Waiting on ${esc(n.wait.who)}</span>`; });
   if (src.some(n => n.check)) meta += '<span class="tag check">Check by ear</span>';
   if (c.touch) meta += `<span class="tag touch">Near Frame.io #${c.touch.k}</span>`;
+  if (c.reply) meta += `<span class="tag touch">Reply under Frame.io #${c.reply}</span>`;
   const num = c.at === undefined
     ? '<span class="correction-number fio-when"><small>Whole</small><b>cut</b></span>'
     : `<span class="correction-number fio-when"><small>V6 at</small><b>${mss(c.at)}</b></span>`;
   const title = `<div class="correction-title"><div class="correction-meta">${meta}</div><h3>${esc(c.title)}</h3></div>`;
   let status = '';
+  if (c.reply) {
+    const e = FRAME_EXISTING.find(x => x.k === c.reply);
+    status += `<p class="action-status touch"><b>Post as a reply under #${c.reply}${e ? ` at ${e.tc}` : ''}</b>${e ? `, which says: ${esc(e.text)}` : ''}.</p>`;
+  }
   if (c.touch) {
     const e = FRAME_EXISTING.find(x => x.k === c.touch.k);
     status += `<p class="action-status touch"><b>Frame.io #${c.touch.k}${e ? ` at ${e.tc}` : ''}:</b> ${esc(c.touch.how)}</p>`;
@@ -317,7 +320,7 @@ function fioCard(c, i) {
   const links = src.map(n => `<li><a href="#${n.tab}/${pad(n.n)}"><b>${pad(n.n)}</b>${esc(n.title)}</a></li>`).join('');
   const body = `<div class="correction-body">
     <div class="correction-copy"><p class="copy-label">Comment to post</p><p class="fio-text">${esc(c.text)}</p>
-      <div class="fio-row"><code class="fio-tc">${fioWhere(c)}</code><button type="button" class="ctrl fio-copy" data-copy="${i - 1}">Copy comment</button></div>${status}</div>
+      <div class="fio-row"><code class="fio-tc">${c.reply ? `Reply under #${c.reply}` : fioWhere(c)}</code><button type="button" class="ctrl fio-copy" data-copy="${i - 1}">Copy comment</button></div>${status}</div>
     <div class="correction-media"><section class="clip-panel walkthrough" aria-label="Where this comes from in the review">
       <header class="clip-heading"><div><h4>From the review</h4><p>Audio of note ${pad(lead.n)}${src.length > 1 ? `, plus ${src.length - 1} more below` : ''}</p></div><span class="duration">${dur(lead)}</span></header>
       ${audio(lead)}
@@ -333,7 +336,7 @@ function fioCard(c, i) {
 
 function fioText() {
   const lines = ['GTA 6 Myths V6: proposed Frame.io comments (not posted yet)', ''];
-  FRAMEIO.forEach(c => lines.push(`${fioWhere(c)}  ${c.text}  [${c.notes.length > 1 ? 'notes' : 'note'} ${c.notes.join(', ')}]`));
+  FRAMEIO.forEach(c => lines.push(`${c.reply ? `Reply under #${c.reply}` : fioWhere(c)}  ${c.text}  [${c.notes.length > 1 ? 'notes' : 'note'} ${c.notes.join(', ')}]`));
   lines.push('', 'General, no timecode');
   FRAMEIO_GENERAL.forEach(c => lines.push(`- ${c.text}  [${c.notes.length > 1 ? 'notes' : 'note'} ${c.notes.join(', ')}]`));
   return lines.join('\n');
@@ -342,7 +345,7 @@ function fioText() {
 function renderFrameio(t) {
   const all = fioAll();
   const jump = `<label class="jump-label">Jump to a comment<select data-jump aria-label="Jump to a numbered comment"><option value="">Choose a comment</option>${all.map((c, i) => `<option value="#frameio/${pad(i + 1)}">${pad(i + 1)} · ${c.at === undefined ? 'whole cut' : mss(c.at)} · ${esc(c.title)}</option>`).join('')}</select></label>`;
-  const intro = `<div class="fio-note"><b>Nothing has been posted to Frame.io yet.</b> ${FRAMEIO.length} comments sit at a point on the V6 timeline (shown as Frame.io's timecode) and ${FRAMEIO_GENERAL.length} are general, for the whole cut. Each one links back to its review note and the audio of it. Comments near one of the ${FRAME_EXISTING.length} already on the cut say so.
+  const intro = `<div class="fio-note"><b>Nothing has been posted to Frame.io yet.</b> ${FRAMEIO.length} comments sit at a point on the V6 timeline (shown as Frame.io's timecode) and ${FRAMEIO_GENERAL.length} are general, for the whole cut. Each one links back to its review note and the audio of it. ${FRAMEIO.filter(c => c.reply).length} go in as replies under comments already on the cut, and comments near one of the others say so.
     <div class="fio-tools"><button type="button" class="ctrl fio-copy" data-copy="all">Copy all comments</button></div></div>`;
   const existing = `<details class="parked fio-existing"><summary>Already on Frame.io (${FRAME_EXISTING.length})</summary><table class="fio-table"><tbody>${FRAME_EXISTING.map(e => `<tr><td>#${e.k}</td><td>${e.tc}</td><td>${esc(e.text)}</td></tr>`).join('')}</tbody></table></details>`;
   let cards = '<div class="section-divider"><span>On the timeline</span><strong>In the order V6 plays</strong></div>';
