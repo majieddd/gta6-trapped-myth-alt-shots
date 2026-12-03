@@ -343,7 +343,7 @@ function renderFrameio(t) {
   const all = fioAll();
   const jump = `<label class="jump-label">Jump to a comment<select data-jump aria-label="Jump to a numbered comment"><option value="">Choose a comment</option>${all.map((c, i) => `<option value="#frameio/${pad(i + 1)}">${pad(i + 1)} · ${c.at === undefined ? 'whole cut' : mss(c.at)} · ${esc(c.title)}</option>`).join('')}</select></label>`;
   const intro = `<div class="fio-note"><b>Nothing has been posted to Frame.io yet.</b> ${FRAMEIO.length} comments sit at a point on the V6 timeline (shown as Frame.io's timecode) and ${FRAMEIO_GENERAL.length} are general, for the whole cut. Each one links back to its review note and the audio of it. Comments near one of the ${FRAME_EXISTING.length} already on the cut say so.
-    <div class="fio-tools"><a class="ctrl" href="${FRAME_SHARE}" target="_blank" rel="noopener">Open V6 on Frame.io</a><button type="button" class="ctrl fio-copy" data-copy="all">Copy all comments</button></div></div>`;
+    <div class="fio-tools"><button type="button" class="ctrl fio-copy" data-copy="all">Copy all comments</button></div></div>`;
   const existing = `<details class="parked fio-existing"><summary>Already on Frame.io (${FRAME_EXISTING.length})</summary><table class="fio-table"><tbody>${FRAME_EXISTING.map(e => `<tr><td>#${e.k}</td><td>${e.tc}</td><td>${esc(e.text)}</td></tr>`).join('')}</tbody></table></details>`;
   let cards = '<div class="section-divider"><span>On the timeline</span><strong>In the order V6 plays</strong></div>';
   FRAMEIO.forEach((c, i) => { cards += fioCard(c, i + 1); });

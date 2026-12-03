@@ -3,7 +3,7 @@
 // to post), optional touch: { k, how } when an existing Frame.io comment sits on the same moment.
 // Times come from a word-level transcript of the V6 audio and contact sheets of the cut; Frame.io shows them as
 // HH:MM:SS;FF at 29.97 fps drop frame, which tracks real time.
-const FRAME_SHARE = 'https://next.frame.io/share/e0a26abd-8565-4507-ad57-bf3d6cb3b8f4/view/b35f3731-4f2f-4ffc-a0ee-23004e15eacf?p=1';
+// The Frame.io share link stays off this page: the site is public and a share link opens the unreleased cut.
 
 const FRAME_EXISTING = [
   { k: 8, tc: '00:00:01;25', text: 'A montage visual on every word of the opening line' },
