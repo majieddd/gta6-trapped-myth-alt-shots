@@ -1,0 +1,14 @@
+Edit the first image, a third-person gameplay frame, and keep everything exactly as it is: the man in the dark grey t-shirt on the left with his back to the camera, the green-lit garage with the white shelf, the green tarps, the wire shelves, the stepladder, the tripod, the hose and the work lamp, the light, the camera position and framing, and every HUD element. One change only: the creature on the right is brought closer to the real creature of the game in images 2, 3 and 4.
+
+WHAT EACH IMAGE IS FOR
+Image 1: the frame to edit. Images 2, 3 and 4: the real creature of the same game, standing in this same garage, from the front, from the side and with its head up close. Take from them only the creature's shape, head, fur and moss. Ignore the people, the rifle and the HUD in them.
+
+THE ONE CHANGE: THE CREATURE
+It stays where it stands, on the same spot on the floor, facing the man, with the light behind it. Three things about it change:
+1. Its height and posture: it is hunched forward with rounded shoulders and its head sunk low between them, so that the top of its head is level with the top of the man's head, no higher. Its long arms hang down past its knees.
+2. Its head and face: long, wet, stringy dark hair hangs down from the top of its head over its forehead and face like a curtain, and its face is in deep shadow behind that hair. Only a dark, leathery, ape-like muzzle shows faintly through the strands. No beard, no clear human nose or brow, no visible eyes, no teeth.
+3. Its fur: as in images 2 to 4, long, coarse, matted ropes of dark brown fur hang from its whole body, with clumps of bright green moss and swamp weed across its chest and shoulders and long pale grey-green strands hanging from its arms and flanks. It looks wet, dirty and overgrown.
+It is not a gorilla, not a bear and not a man in a costume. There is only one of it.
+
+HUD
+Keep every HUD element of image 1 exactly as it is, letter for letter. Do not add, remove or change any text.

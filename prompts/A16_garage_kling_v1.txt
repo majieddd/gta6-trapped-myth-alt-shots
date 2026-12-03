@@ -1,0 +1,21 @@
+A man walks into a dark garage, breaks into a run to the right and pulls up short in front of a hunched, moss-covered swamp creature standing under a green work lamp: three seconds of unedited third-person gameplay captured straight off the console from a photorealistic modern open-world action video game. The shot continues exactly from the start frame and ends exactly on the end frame. One continuous shot, no cut.
+
+SUBJECTS (identity must be preserved). The man is the player character, seen from behind for the whole shot: short dark hair, a dark grey t-shirt, dark trousers. He keeps exactly the body, hair and clothes he has in the start and end frames. The creature is the game's swamp creature exactly as in the end frame: man-sized, hunched forward with rounded shoulders and its head sunk low, long arms hanging past its knees with clawed hands, covered in long, wet, matted ropes of dark brown fur with clumps of bright green moss on its chest and shoulders and pale grey-green strands hanging from its arms. Long stringy hair hangs over its face, which stays in deep shadow: no visible eyes, no teeth. It is not a gorilla, not a bear and not a man in a costume. There is only one of it.
+
+SETTING (must be preserved). A cluttered garage lit green: a white shelf on the left, green tarps, wire shelves, a white stepladder, a tripod, buckets, a coiled green hose on the floor, hoses hanging from the ceiling, plank walls and one hard green-white work lamp at the back that throws the creature into silhouette. Nothing appears or disappears and nobody else enters the frame.
+
+HOW THEY MOVE (VIDEO GAME CHARACTERS, NOT FILMED ACTORS). The man moves with the game's own canned walk, run and stop animations: each starts at once and plays at full game speed, a little stiff, with no slow easing and no floaty drifting. His feet plant on the floor with every step. The creature does not walk: it stands on the same spot with its feet planted, swaying slightly with its breathing, and its head lifts a little as the man arrives.
+
+CAMERA. The game's own third-person follow camera, behind the man at shoulder height. It follows him forward through the doorway into the garage and swings to the right with him as he turns and runs, so that the back of the garage, the lamp and the creature come into view on the right. Then it settles behind him at the framing of the end frame. No cuts, no zoom, no orbit around the front of the man, no rack focus.
+
+ACTION WITH TIMING.
+0 to 0.8 s: the man walks forward through the doorway into the garage; the hanging sheet on the right slides out of the frame as the camera follows him in.
+0.8 to 1.8 s: he turns to the right and breaks into a run; the camera swings right with him and the green-lit back of the garage opens up, showing the creature standing under the lamp.
+1.8 to 2.4 s: he stops short with a jolt a few steps from it, his arms coming up slightly from his sides; the camera settles.
+2.4 to 3 s: both hold still, the man frozen, the creature hunched and swaying slightly. The last frame is the end frame.
+
+LOOK. Real-time game rendering at 30 frames per second: every frame hard and distinct, no motion blur, everything in focus, slightly soft console capture. Not a film, not a trailer, not a cutscene: no depth of field, no lens flare, no film grain, no colour grade.
+
+AUDIO. Nobody speaks. Footsteps on concrete, the hum of the lamp, one low animal growl from the creature at the end. No subtitles and no background music.
+
+HUD. Every element of the game's HUD stays fixed on the screen for the whole shot and keeps its exact shape: the stamina bar with its round icon in the top-left corner, the compass line with its letters at the top, the knife icon in the top-right corner, the minimap in the bottom-left corner and the EAT, DROP and CHIPS prompts in the bottom-right corner.
