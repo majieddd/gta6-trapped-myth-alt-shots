@@ -3865,6 +3865,49 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/A16_garage_kling_v1.txt"
     }
    ]
+  },
+  {
+   "id": "A17",
+   "comment": null,
+   "timecode": "",
+   "origin": "request with a supplied frame, 2026-12-03",
+   "cite": "Asked for on 2026-12-03 with a start frame supplied",
+   "title": "The red hulk lifts Lucia off the ground",
+   "note": "Requested as: the supplied frame is the start frame, the giant red hulk holds Lucia with his giant hands and lifts her up off the ground. The shot is 2 seconds long.",
+   "timeline": "The supplied frame shows the red hulk kneeling and hugging Lucia in front of the barn, with the red damage glow at the edges of the screen.",
+   "plan": "Start on the supplied frame, unchanged apart from the resize. He lets go of the hug, takes her by the waist with both giant hands and lifts her off the ground in one heave, her bare feet swinging in the air. Generated as 3 seconds (the generator's minimum) and delivered as exactly 2 seconds (60 frames) at the cut's 29.97 frames per second.",
+   "flags": [
+    "The first frame is the team's own capture as supplied, so the insert starts on real footage. He is the game's mutated farmer; lifting Lucia is an invention for the edit.",
+    "Made from the start frame and the prompt alone: the end frame made for it (him holding her up at the height of his face) was refused by the video service's upload filter, so the framing at the end could not be fixed. In this take he lifts her higher than asked, and her head leaves the top of the frame from about 1.1 seconds."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "A17_theredhulkliftsluciagameplay_kling40_22s_1080p",
+     "model": "Kling 4.0",
+     "take": "2 (2 s)",
+     "variant": "The red hulk lifts Lucia (gameplay)",
+     "status": "pick",
+     "file": "clips/A17_theredhulkliftsluciagameplay_kling40_22s_1080p.mp4",
+     "poster": "posters/A17_theredhulkliftsluciagameplay_kling40_22s_1080p.jpg",
+     "seconds": 2.0,
+     "res": "1920x1080",
+     "bytes": 2531225,
+     "route": "native 1080p",
+     "review": "Starts on the supplied frame. He loosens the hug and his giant red hands slide down to her waist by about 0.6 seconds, he heaves her up off the ground at about 0.8 to 1.1 seconds, and from then to the end he holds her up with both hands around her while her bare feet swing well above the ground. Exactly 2 seconds: this cut plays every generated frame as one frame of the edit (60 frames at 29.97, no repeated frames). Weak points: he lifts her higher than asked, so her head and face leave the top of the frame from about 1.1 seconds and only her body, his hands and his upturned face are seen; his face looks less swollen, closer to an ordinary bearded man, around 0.6 to 0.9 seconds; the camera is locked on every frame (measured), as in every take made from a start frame and a prompt alone. The HUD (both bars, all six stars, Focus buffed) stays on the same pixels throughout. Sound: a gasp, no words (checked by transcript, not by ear). AI-generated insert, not real gameplay.",
+     "cost": "11.25 credits (3 seconds generated, the generator's minimum, native 1080p). Take 1 (11.25) and two stills for an end frame the upload filter refused (4) came before it.",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/A17_hulk_lucia_start.jpg",
+       "role": "Start frame",
+       "note": "The frame supplied for this shot, from the team's own capture: the red hulk kneeling and hugging Lucia in front of the barn. Used as it is, only resized from 2000x1125 to 1920x1080."
+      }
+     ],
+     "prompt": "A giant red-skinned brute kneeling outside a barn stops hugging a small dark-haired woman, takes her by the waist with his huge hands and lifts her up off the ground until her face is level with his: three seconds of unedited third-person gameplay captured straight off the console from a photorealistic modern open-world action video game. The shot continues exactly from the start frame. One continuous shot, no cut.\n\nSUBJECTS (identity must be preserved). The giant is the game's mutated farmer exactly as in the start frame, for every frame of the shot: enormous, with swollen red skin streaked with glowing purple veins, a heavy brow, curly brown hair, a thick beard, a torn blue denim vest and ripped grey jeans, barefoot. His face never changes into an ordinary man's face. His hands are huge, thick-fingered and red, each bigger than her head. The woman keeps exactly her face, her long straight dark hair, her white short-sleeved top, her dark blue shorts and her bare legs. There are only these two characters.\n\nSETTING (must be preserved). A sunny yard in front of a barn: the corrugated metal wall, the orange door with its handle, the grey electrical box, the dark open doorway on the left with the cart wheel, the concrete apron and the floor with dry leaves, hard afternoon sunlight with long shadows, and a red damage glow along the edges of the picture. Nothing appears or disappears.\n\nHOW THEY MOVE (VIDEO GAME CHARACTERS, NOT FILMED ACTORS). Each move is one of the game's own canned animations: it starts at once and plays at full game speed, heavy and a little stiff, with no slow easing and no floaty drifting. He stays kneeling on one knee on the same spot for the whole shot and never stands up. The lift is a single strong heave with his arms bent in front of his chest: she rises until her face is level with his face and no higher. She is never lifted above his head. Her legs hang loose and swing a little once her feet leave the ground.\n\nCAMERA. The game's own third-person camera at the same distance as in the start frame. It keeps both of them in full view for the whole shot: her head, her face and both of his giant hands stay inside the frame at all times, with space above her head. It is never perfectly locked: it drifts a few pixels and corrects, as if a thumbstick is barely touched. No dolly, no zoom, no orbit, no rack focus.\n\nACTION WITH TIMING.\n0 to 0.6 s: he loosens the hug and his arms slide down her back until his giant hands grip her around the waist, one on each side, both hands in plain view.\n0.6 to 1.6 s: in one heavy heave he lifts her up in front of his chest until her face is level with his face; her bare feet leave the ground and swing; startled, she puts both hands on his shoulders and looks into his face.\n1.6 to 3 s: he holds her there, at the height of his own face, with his arms bent and straining and his hands around her waist, her feet dangling well above the ground and her shadow on the floor below them. Both hold still, his arms trembling slightly with the weight.\n\nLOOK. Real-time game rendering at 30 frames per second: every frame hard and distinct, no motion blur, everything in focus, slightly soft console capture. Not a film, not a trailer, not a cutscene: no depth of field, no lens flare, no film grain, no colour grade.\n\nAUDIO. Nobody speaks, no words. A deep strained grunt from the giant as he lifts, a short startled gasp from her, wind in the yard. No subtitles and no background music.\n\nHUD. Every element of the game's HUD stays fixed on the screen for the whole shot and keeps its exact shape: the pink health bar and the purple focus bar with their round icons in the top-left corner, the row of six stars in the top-right corner (four dim grey stars and two white outlined stars), and the small face icon with the words Focus buffed and the round eye icon on the right.",
+     "promptFile": "prompts/A17_hulk_lucia_kling_v3.txt"
+    }
+   ]
   }
  ]
 };
